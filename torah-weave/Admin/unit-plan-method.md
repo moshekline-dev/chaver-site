@@ -10,7 +10,19 @@ There are two levels of commentary. The plan is the first: "a shorter 1 or 2 pag
 
 ## What the session reads at its start
 
-Three pages, in this order. First `reading-the-author.md`, which stands beside this page: how the Torah's author works, where the Torah is going, and the habit of reading that Claude has to put down. Then this page. Then the page prepared for the unit. Nothing else, unless Moshe points to it. (Moshe, 29 Nov: "I don't think we needed to do a lot of reading outside of the unit itself, other than things that I suggested.")
+Five pages, in this order (changed 29 November 2026, at the close of the chevruta on Exodus Unit 4, when Moshe asked "Will you refer to this unit the next time we do a unit to see an example"):
+
+1. `reading-the-author.md`, which stands beside this page: how the Torah's author works, where the Torah is going, and the habit of reading that Claude has to put down.
+2. This page.
+3. `unit-plans-collection.md`, which also stands beside this page: the plan of every unit finished so far, a few lines each.
+4. The most recent finished short commentary, in full, as the model of the form. The collection page names it. At present it is `torah-weave\Exodus\exodus-unit-4\exodus-unit-4-short-commentary.md`.
+5. The page prepared for the unit.
+
+Nothing else, unless Moshe points to it.
+
+Moshe calls the plan of a unit "the short commentary" or "the short version commentary". A chat that he opens with those words is a unit-plan chat and reads these five pages.
+
+A copy of `reading-the-author.md` is kept in the project's documents as `claude/reading-the-author.md` (Moshe, 29 Nov 2026: "So shouldn't the document that you put in the repo be there?"), so that it can be read even when no folder is connected. The file in the repo is the master. Whoever changes it refreshes the copy in the same step, so that the two do not drift apart. (Moshe, 29 Nov: "I don't think we needed to do a lot of reading outside of the unit itself, other than things that I suggested.")
 
 ## The folders the session needs
 
@@ -30,7 +42,9 @@ It is kept in the plan folder as `plan\<book>-commentary\<book>-unit-<n>-PREPARE
 
 *Changed 29 November 2026, after the first unit-plan chat (Exodus Unit 4). As first written, Moshe spoke first and Claude tried what he said against the table "with a check that could fail". In practice that turned his concepts into claims on trial and sent Claude through the unit word by word. His words: "You're hanging on to words, looking for where the text says something, not thinking."*
 
-One unit in a session. Claude comes having read the three pages and **proposes the whole plan first**, as a student does. Moshe corrects it.
+One unit in a session. Claude comes having read the five pages and **proposes the whole plan first**, as a student does. Moshe corrects it.
+
+What the chevruta is for, in his words at the close of Exodus Unit 4 (29 Nov 2026): "we worked hard on it and got to a deeper level of understanding than we had in the beginning. And that is the purpose of the Chavruta on each unit." The first proposal is where the work starts, not what it is expected to end as.
 
 A concept is not tested by whether the unit's words state it. By his own account the concepts of a unit's rows and columns are not in its words at all. A concept is weighed by how much of the unit it holds together without forcing. Claude disagrees by offering a concept that holds more, never by pointing to a word that is missing. Shared words are looked at last, to place the lines exactly.
 
@@ -54,7 +68,8 @@ One page: the plan, in the form of his charts (the models are his Deuteronomy Un
 
 Where it is kept follows the structure that already exists (Moshe, 29 Nov 2026: "We already have a structure, a folder structure, where things are supposed to be saved", `C:\GitHub\chaver-site\torah-weave`):
 
-- The plan belongs in the unit's own folder in the repo, `torah-weave\<Book>\<book>-unit-<n>\`, beside the unit's text page and its commentary page. Its name there and its form as a page of the site are Moshe's to say. Until he has said, the plan is drafted where the drafts of the commentary are, in `plan\<book>-commentary\`, and nothing is put into a unit's folder without his word. He reviews and pushes; Claude does not run git.
+- The short commentary is drafted in `plan\<book>-commentary\`. When the chevruta is done and Moshe says so, it goes into the unit's own folder in the repo as `torah-weave\<Book>\<book>-unit-<n>\<book>-unit-<n>-short-commentary.md`, beside the unit's text page and its commentary page, in markdown and not linked from anywhere. The first is Exodus Unit 4 (Moshe, 29 Nov 2026: "Unit 4 we can now put into the repo in its proper position"). Its form as a page of the site is still his to say. Nothing is put into a unit's folder without his word. He reviews and pushes; Claude does not run git.
+- In the same step the unit gets its entry in `unit-plans-collection.md`, and that page's line naming the model is changed to the new unit.
 - What Claude proposed and how Moshe corrected it is a worked case. It goes into the unit's record file, and the cases that teach most are added to `reading-the-author.md`.
 - His words from the session, dated, are working record and not for the site. They go into a file for the unit in `plan\<book>-commentary\`, as the study records do. The status file gets two lines that point to it, and no more.
 

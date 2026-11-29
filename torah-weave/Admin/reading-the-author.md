@@ -165,6 +165,36 @@ Moshe: "The beginning of a calendar, a brand new calendar, the first time that t
 
 **What Claude should have known.** He had written it twice. The Sixth Book: "The initiation of the national calendar marks the initiation of the nation." *Before Chapter and Verse*: the nation "is founded on the acceptance of a common deity and calendar." A session that had read section 3 of this page would have recognised the concept when he said it, and would have known which step on the road this unit is: the family of Genesis becomes the nation, at the opening of YHWH's new creation, straight after the signs have taken the old one apart.
 
+## 7a. A second worked case: Exodus Unit 4, the afternoon of 29 November 2026
+
+The same unit, taken up again the same day in a new chat. This time Claude proposed the whole plan first and Moshe corrected it, turn by turn, over about an hour. The plan and his words with their times are in `plan\exodus-commentary\exodus-unit-4-plan-PROPOSAL-v4-2026-11-29.md`; the short commentary written from it is in the repo, `torah-weave\Exodus\exodus-unit-4\exodus-unit-4-short-commentary.md`.
+
+**The columns.** Claude headed them "made from outside" and "made its own". Moshe: "That's much too vague and much too computer talkish. Is that actually something that you have found in other units, something like that?" It was not. Claude had invented the wording, and had read none of his charts in that chat. His charts head this division in plain words (Deuteronomy I: "Focus on YHWH's actions" and "Focus on Israel's actions"). The columns became YHWH's perspective and Israel's perspective, and later, read downward, the revelation of YHWH and the redemption of Israel.
+
+**The rows.** Claude kept the headings of his 2008 chart (before leaving, leaving, the day after). Moshe built the rows in four steps, each in a turn of its own:
+
+1. What each row holds. "Row 3 is entirely Passover for the generations. Row 1 has Passover in Egypt and Passover for the generations. And row 2 only has Passover in Egypt. It's almost as if a subtraction is being performed."
+2. The rows as perspectives on history. Row 1 is divine commandment: "Events are to take place because of divine will, period." Row 2 is "a combination of divine act and human response." Row 3 is "totally the human response to the divine acts".
+3. The one process. "What we have here is the way divine will becomes history, becomes events, becomes part of Israel, becomes imprinted in the nature of Israel." And of this level: "this is really where we want to get to in each of these short summaries."
+4. The unit in the Torah's plan. "It's really a paradigm of revelation ... the redemption of Israel and the revelation of Havaya in the world are in fact the same."
+
+**The third heading.** Claude headed Row 3 "custom". Moshe: "We have very large terms that we use. We have divine will, we have historical event. So there has to be something that is as significant, both in terms of revelation and redemption. It is, in fact, the goal, the end that is to be achieved in row 3." It became "YHWH's nation", and he then divided the row: Column A "the creation of Israel, which is Havaya's doing", Column B "the creation of Israel's history".
+
+**One objection of Claude's, and his answer.** Claude said the four hundred and thirty years at the head of Column A in Row 3 were history standing in the column of creation, and called them "a date". Moshe: "Actually, what looks like history there has within it the very essence of the divine revelation", and he quoted the verse: on this very day all the hosts of YHWH went out of the land of Egypt.
+
+**The sub-rows of Row 3.** Claude headed the four as two pairs: the day and the Passover, the day again and the firstborn. Moshe: "When we have a set of sub-rows like this, we want to see a progression. I think in this one, we can see a progression from the inclusive community going down to individuals ... look very carefully at the Hebrew of the two goings out." The first is "all the hosts of YHWH went out" (12:41); the second is "YHWH brought the sons of Israel out ... by their hosts" (12:51). Claude had read them as one thing said twice. The four became the whole people, the congregation, the sons, the firstborn. He then named the whole: "the Histalshalut, the stepping down, the movement from above of divine will coming down through history and how it affects, in the end, individuals."
+
+**What this case teaches.**
+
+- Before offering a heading for the columns, ask his question: have I found this in other units? If the chat has not read how his charts head their columns (`plan\commentary\charts-review-FIRST-READING-2026-11-29.md`, section 2), read that first. A heading must name something a reader can point to.
+- A plan is not finished when its rows and columns have names. Go on to what each row holds, to the one process the rows make, to what each column is when read downward, and to the step this unit is in the Torah's plan. That last level is where each short description should arrive.
+- The headings of a set must be of one weight. Beside "divine will" and "historical event", "custom" was too small.
+- Where history stands in YHWH's column, do not explain it away. Look for the revelation inside it.
+- A set of sub-rows is a progression. Look for the direction it moves in before giving it headings. Where two lines look like a repetition, read the Hebrew of each: what differs between them is the step.
+- A unit can have one direction from its first line to its last. Here it steps down from YHWH's will to one person's hand and eyes.
+- He builds in steps, one to a turn. Claude's part in each turn is to take what he has said as the trunk, show what grows from it in the unit, bring its own observations and one resistance, and ask one question.
+- What worked from Claude's side: following four things (the firstborn, the unleavened bread, the time, the sign) through the three rows, which he called "a pretty good observation"; and offering a concept that holds more ("YHWH's nation") when asked for a better word.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -173,12 +203,12 @@ Moshe: "The beginning of a calendar, a brand new calendar, the first time that t
 - The review of his charts and of the Genesis charts: `plan\commentary\charts-review-FIRST-READING-2026-11-29.md`.
 - Digests of his writings, each with exact references back to the source: `plan\commentary\digests\`.
 - The record of the morning this page came from: `plan\commentary\method-session-RECORD-2026-11-29.md`.
-- The collection of unit plans, all 86 in one place: not yet made.
+- The collection of unit plans: `unit-plans-collection.md`, beside this page. Begun 29 November 2026 with Exodus Unit 4. It names the short commentary to read in full as the model.
 
 ## 9. What is not in this page yet
 
 - His closer correction of section 3. He read it on 29 November 2026 and said the road is "a pretty good way to start".
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There is one. The page needs several, of different kinds of unit, and at least one of a unit of law.
+- More worked cases. There are two, both of Exodus Unit 4. The page needs several, of different kinds of unit, and at least one of a unit of law.
 - A trial on a unit Claude has not seen.
