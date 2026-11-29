@@ -1,0 +1,69 @@
+# The plan of a unit: how a session works
+
+*Kept in `torah-weave\Admin\` of the chaver-site repo, with the method pages of the 2025 commentary project. Written 29 November 2026 at Moshe's word ("Yes" to one page, drawn from the 2025 phases and from this morning, for a session on a unit's plan to read at its start). It is how we work at present, not a set of rules; it is changed when the work shows it should be.*
+
+## What a plan is
+
+Moshe, 29 Nov 2026: the charts are "not a summation of what is actually read in the unit, but rather the creation of the underlying plan for the unit, the concepts that the author was using in order to fill out the construction of the unit as a literary construct. These are the skeleton concepts that the author was using in order to put together the full picture before adding the flesh of the content of the unit."
+
+There are two levels of commentary. The plan is the first: "a shorter 1 or 2 page description of the unit as a unit and what its parts are and how they hold together." The long commentary is the second, and is written later, from the plan.
+
+## What the session reads at its start
+
+Three pages, in this order. First `reading-the-author.md`, which stands beside this page: how the Torah's author works, where the Torah is going, and the habit of reading that Claude has to put down. Then this page. Then the page prepared for the unit. Nothing else, unless Moshe points to it. (Moshe, 29 Nov: "I don't think we needed to do a lot of reading outside of the unit itself, other than things that I suggested.")
+
+## The folders the session needs
+
+Two folders on Moshe's computer: `C:\GitHub\chaver-site` (this page, the unit's table, the unit's folder) and the plan folder, `C:\Users\Moshe\OneDrive\Documents\Claude\Projects\plan` (the prepared page, the drafts, his dated words). `C:\Users\Moshe\OneDrive\Documents\Research` only when he points to something in it; it is read only. If a folder is not connected, Claude asks for it at once, one folder to a request, and does not wait to be told.
+
+## The page prepared for the unit, before the session
+
+It is kept in the plan folder as `plan\<book>-commentary\<book>-unit-<n>-PREPARED-PAGE-<date>.md`. The first one, and the model for the rest, is `plan\exodus-commentary\exodus-unit-4-PREPARED-PAGE-2026-11-29.md`. The plain facts and the table are printed by `plan\commentary\tools\unit_facts.py` (`BOOK=exodus python3 unit_facts.py 4`). It also carries his earlier words on the unit, copied with their dates from the status file, so that the chat does not have to open that file.
+
+- The unit's description on its book's map, copied word for word, with the name of the column the map puts the unit in (`torah-weave\<Book>\<book>-map\<book>-map.html`). The map says what is in the unit; it is not the plan.
+- The unit's table, cell by cell, with the verses of each cell, taken from the site's own data (`chaver.com/torah-weave/api/<book>/<n>.json`; on the computer, `unit_text.py` in `plan\commentary\tools\`).
+- His older plan of the unit, where there is one, copied and not summarised. Places to look: `Research\TORAH\Individual Books\<book>\`; the converted copies in `plan\commentary\sources\`.
+- Plain facts read off the table: who appears in each cell, YHWH or Elohim; the words on which each row opens and closes; the words he has marked.
+- No readings of Claude's.
+
+## The chevruta
+
+*Changed 29 November 2026, after the first unit-plan chat (Exodus Unit 4). As first written, Moshe spoke first and Claude tried what he said against the table "with a check that could fail". In practice that turned his concepts into claims on trial and sent Claude through the unit word by word. His words: "You're hanging on to words, looking for where the text says something, not thinking."*
+
+One unit in a session. Claude comes having read the three pages and **proposes the whole plan first**, as a student does. Moshe corrects it.
+
+A concept is not tested by whether the unit's words state it. By his own account the concepts of a unit's rows and columns are not in its words at all. A concept is weighed by how much of the unit it holds together without forcing. Claude disagrees by offering a concept that holds more, never by pointing to a word that is missing. Shared words are looked at last, to place the lines exactly.
+
+Reading outside the unit only where he points. Thinking is not kept inside the unit: the Torah is one composition, and a unit's concept is usually plain once one asks which step on the Torah's road it is. One question in a turn. What he says is his thinking at that moment. Claude's own readings are marked as its own.
+
+What is worked out, in the order of section 5 of `reading-the-author.md`:
+
+1. Which step on the road of the Torah this unit is.
+2. Its shape, seen whole: rows, columns, a frame if there is one, the middle.
+3. What the unit does, as one concept.
+4. The columns: the pair of concepts they represent.
+5. The rows: what kind of ladder they make.
+6. The sub-rows: a heading that runs across both columns, and how one sub-row leads to the next.
+7. Each cell, named from its row and its column.
+8. The words, to place the lines.
+9. The unit's place among the others.
+
+## What the session leaves
+
+One page: the plan, in the form of his charts (the models are his Deuteronomy Units II and IV, in `plan\commentary\sources\deuteronomy-cdarcah-2026-11-29\`), in the present conventions: columns A and B; YHWH, Elohim or "the deity", never "God". What is not yet worked out is left blank. The plan's description of the unit is its own and does not have to match the description on the map (Moshe, 29 Nov 2026: "It does not have to be the same as what's on the map. The map might be shorter or longer, depending on what the needs are. Each one will have its own description.").
+
+Where it is kept follows the structure that already exists (Moshe, 29 Nov 2026: "We already have a structure, a folder structure, where things are supposed to be saved", `C:\GitHub\chaver-site\torah-weave`):
+
+- The plan belongs in the unit's own folder in the repo, `torah-weave\<Book>\<book>-unit-<n>\`, beside the unit's text page and its commentary page. Its name there and its form as a page of the site are Moshe's to say. Until he has said, the plan is drafted where the drafts of the commentary are, in `plan\<book>-commentary\`, and nothing is put into a unit's folder without his word. He reviews and pushes; Claude does not run git.
+- What Claude proposed and how Moshe corrected it is a worked case. It goes into the unit's record file, and the cases that teach most are added to `reading-the-author.md`.
+- His words from the session, dated, are working record and not for the site. They go into a file for the unit in `plan\<book>-commentary\`, as the study records do. The status file gets two lines that point to it, and no more.
+
+## Afterwards
+
+The long commentary is written from the plan. The wider reading (the introduction, the units it stands with, his other writings) belongs to that stage.
+
+## Where this comes from
+
+The method pages of the 2025 commentary project (`plan\commentary\sources\commentary-project-2025\`): a student and teacher dialogue on the unit first; the unit's table as a rule for each row, a description for each column, and each cell their "intersection"; a record kept for each unit. And the chevruta on Exodus Unit 1 of 29 November 2026, recorded in the status file under that date.
+
+The chevruta section was changed on 29 November 2026, and `reading-the-author.md` written, after the first unit-plan chat. The record of that morning is `plan\commentary\method-session-RECORD-2026-11-29.md`.
