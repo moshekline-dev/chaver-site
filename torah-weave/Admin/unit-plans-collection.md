@@ -14,6 +14,8 @@ An entry is added only when the chevruta on the unit is done and Moshe has said 
 
 The short commentary to read in full as the model of the form is the most recent one finished. At present: `torah-weave\Exodus\exodus-unit-4\exodus-unit-4-short-commentary.md`.
 
+*Note of 30 November 2026.* The Unit 4 short commentary is longer than the short form as Moshe has since defined it: "primarily the table with just the specific categories" (see `unit-plan-method.md`, "What the session leaves"). Until a finished unit replaces it as the model, read its table as the model of the form, not its prose. The first unit written in the new form is Exodus Unit 5 (draft in the plan folder).
+
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
 ## The entries

@@ -64,6 +64,16 @@ What is worked out, in the order of section 5 of `reading-the-author.md`:
 
 ## What the session leaves
 
+*Changed 30 November 2026, after the chevruta on Exodus Unit 5, when the first draft of its short commentary came out as a full commentary in short. Moshe: "the idea with the short form is to have primarily the table with just the specific categories, so that at some point after we have finished the short forms, you will be able to encompass all of the tables to then determine how the categories are spread over the book and how they are utilized within tables, and then use that information for when we construct a larger commentary and more commentary about how units are connected within the book." And: "what we are doing is also a preparation for the long-form commentary. So we do want what you've written up ... you can divide this into pieces."*
+
+So the session leaves two pieces, kept apart:
+
+- **The short form**, for the collection of tables: the unit's table, with the categories in it (each column headed by its category, its means and how it runs; each row and sub-row by its heading; each cell named from its row and column, with its verses), and above the table a few lines only: the step on the road, the one concept, and which families of categories the unit uses (from `authors-categories.md`). No essay. The model is `plan\exodus-commentary\exodus-unit-5-short-form-DRAFT-v3-2026-11-30.md`.
+- **The material for the long form**, beside it: whatever prose the chevruta produced, and the threads that belong to the long commentary, each pointing to its time in the record. The model is `plan\exodus-commentary\exodus-unit-5-long-form-material-2026-11-30.md`.
+
+What follows was written before this change, and is read with it.
+
+
 One page: the plan, in the form of his charts (the models are his Deuteronomy Units II and IV, in `plan\commentary\sources\deuteronomy-cdarcah-2026-11-29\`), in the present conventions: columns A and B; YHWH, Elohim or "the deity", never "God". What is not yet worked out is left blank. The plan's description of the unit is its own and does not have to match the description on the map (Moshe, 29 Nov 2026: "It does not have to be the same as what's on the map. The map might be shorter or longer, depending on what the needs are. Each one will have its own description.").
 
 Where it is kept follows the structure that already exists (Moshe, 29 Nov 2026: "We already have a structure, a folder structure, where things are supposed to be saved", `C:\GitHub\chaver-site\torah-weave`):

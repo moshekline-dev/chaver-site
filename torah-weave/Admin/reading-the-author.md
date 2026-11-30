@@ -119,6 +119,8 @@ Of the difference between the two ends he writes: individuals are grounded in th
 
 **The names: who is on the stage.** When the narrator names the deity he is acting; when a character names him he is spoken of. Only the first counts as an appearance.
 
+**Elohim joined to another word is not the name.** When אלהים stands in the construct (smichut), or is joined to another word in some other way, it is the common noun, "the deity", and not the name of a character. It is never counted as an appearance and never read as Elohim acting. In Exodus Unit 5, "the messenger of the deity" (מלאך האלהים, 14:19) and "the deity of my father" (אלהי אבי, 15:2) are not Elohim; the name appears on the stage only in 13:17–18, where the narrator says it. Moshe, 30 November 2026: "you are making a fatal error in the way that you are reading Elohim when it's in the smichut, or when it's connected with some other words in some other way, because it's not being used as a name there. This is fundamental, and it appears in almost every single one of our conversations." So before saying that Elohim is on the stage, ask two things of each place the word stands: is it the name standing alone, and is it the narrator who says it? Only when both answers are yes is it an appearance.
+
 **The corners of a unit are often tied crosswise, and its end returns to its beginning.**
 
 From his charts (the full review is `plan\commentary\charts-review-FIRST-READING-2026-11-29.md`):
@@ -195,6 +197,33 @@ The same unit, taken up again the same day in a new chat. This time Claude propo
 - He builds in steps, one to a turn. Claude's part in each turn is to take what he has said as the trunk, show what grows from it in the unit, bring its own observations and one resistance, and ask one question.
 - What worked from Claude's side: following four things (the firstborn, the unleavened bread, the time, the sign) through the three rows, which he called "a pretty good observation"; and offering a concept that holds more ("YHWH's nation") when asked for a better word.
 
+## 7b. A third worked case: the columns of Exodus Unit 5, 29–30 November 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-5-plan-RECORD-2026-11-29.md`; Claude's first proposal is beside it.
+
+**What happened.** Claude proposed headings for the three columns before it had read each column downward, and at the wrong level. The headings climbed through five levels, each truer than the last, before reaching the one he was looking for:
+
+1. Characters: "Elohim's way" and "YHWH's way". It failed at once: "Elohim only appears in 1, and 2 and 3 Havaya appears."
+2. Directions: facing back and facing forward (his trial).
+3. Events: the destruction of Pharaoh and the enthronement of YHWH (his).
+4. Means: political and military means, not shown to Israel, against supernatural means, seen by all (his: "on the one hand, we're looking at means which can be understood as political means in A, and in C, we're looking at means which are supernatural means").
+5. Categories: immanent and transcendent (his question: "Do you see the distinction being related in some way to immanence in A and transcendence in C?"), with the middle "between immanent and transcendent" (his: "Instead of binding, we could use another expression like between").
+
+Asked to hone the titles, Claude offered content words. Moshe: "Look more closely at the examples from Deuteronomy ... You'll see more clearly the types of terms that I'm looking for that can be worked into the table itself." His Deuteronomy charts use exactly these terms: Unit II heads rows and cells "Immanence and Transcendence", "Bringing the transcendent into the immanent", "Separating the transcendent from the immanent"; Units VIII and X head a middle column "between self and other", "between intrinsic and extrinsic".
+
+The columns as settled: A, **Immanent** (political and military means, not shown to Israel; Pharaoh brought down). B, **Between immanent and transcendent** (holiness recognized, feared by the nations; Israel brought up, from Joseph's bones to "majestic in holiness"). C, **Transcendent** (supernatural means, seen by all; YHWH enthroned).
+
+**What he said the case is about** (30 Nov 2026, 11:23): "It has long been my understanding that the author of the Torah worked with a specific set of concepts which were applied to the tables, and that rows and columns had certain characteristics which could be categorized, and that there are certain pairs and sets of categories that are reproduced, like we've seen immanent and transcendent, one and many. ... Unfortunately, I think when we did the commentary on Genesis, we were not as careful to look for the abstract definitions and used terminology that was more closely associated with the content of the units, which is really what you tried to do in the beginning of this analysis until we got to the deeper point."
+
+**What this case teaches.**
+
+- A column heading is a category, not a description of the column's content. The categories come from a small set that the author uses again and again (one and many; immanent and transcendent; direct and indirect; internal and external; intrinsic and extrinsic; self and other; past and future), and a middle column is "between" its two outer ones. What happens in the column goes in a second line under the heading, and how it runs downward in a third, as in his charts.
+- The order of the work: first read each column downward through all its cells; then test the outer two as opposites ("whatever you find in A, we have to see that it works together with C as an opposite"); then see how the middle joins them; only then choose the titles from the set of categories.
+- Read his charts themselves, not a summary of them. Section 2 of the charts review left out the immanent and transcendent of Deuteronomy II, the very term this unit needed. The charts are short.
+- Test a heading against every cell of its column before offering it.
+- What helped most came from the table: the centre cell (2B) holds the cry, and the middle is the focus; his marks in 2B tie one half to A and the other to C, which showed B as the connector; the closure marks tie the head of Column B to its foot.
+- The chevruta also brings up material for the long commentary (here the flood, the mould, the birth waters, Ezekiel, the line of glory). It goes into the unit's record file, marked for the long form, so that it does not crowd the plan.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -203,6 +232,7 @@ The same unit, taken up again the same day in a new chat. This time Claude propo
 - The review of his charts and of the Genesis charts: `plan\commentary\charts-review-FIRST-READING-2026-11-29.md`.
 - Digests of his writings, each with exact references back to the source: `plan\commentary\digests\`.
 - The record of the morning this page came from: `plan\commentary\method-session-RECORD-2026-11-29.md`.
+- The author's categories: `authors-categories.md`, beside this page. Begun 30 November 2026. The pairs and sets of categories that head the columns, rows, sub-rows and cells of his own charts, gathered from his Deuteronomy, Exodus and Genesis charts, with a line for each unit worked out so far.
 - The collection of unit plans: `unit-plans-collection.md`, beside this page. Begun 29 November 2026 with Exodus Unit 4. It names the short commentary to read in full as the model.
 
 ## 9. What is not in this page yet
