@@ -16,6 +16,8 @@ The short commentary to read in full as the model of the form is the most recent
 
 *Note of 30 November 2026.* The Unit 4 short commentary is longer than the short form as Moshe has since defined it: "primarily the table with just the specific categories" (see `unit-plan-method.md`, "What the session leaves"). Until a finished unit replaces it as the model, read its table as the model of the form, not its prose. The first unit written in the new form is Exodus Unit 5 (draft in the plan folder).
 
+*Note of 2 December 2026.* The second unit written in the new form, and the first whose chevruta Moshe closed in that form, is Exodus Unit 6: `plan\exodus-commentary\exodus-unit-6-short-form-2026-12-02.md`, with its long-form material beside it. It is in the plan folder and has not yet been placed in the unit's folder in the repo. Read it, with the Unit 5 draft, as the model of the short form.
+
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
 ## The entries
@@ -44,6 +46,29 @@ What kind of thing each of these is, for setting beside other units:
 | Sub-rows | A progression in one direction, from the whole to the one |
 | The unit as a whole | One direction from its first line to its last |
 
+### Exodus Unit 6: The Road (15:22–17:16)
+
+*Three rows, two columns; Row 2 in three parts. Short form: `plan\exodus-commentary\exodus-unit-6-short-form-2026-12-02.md`. Closed by Moshe on 2 December 2026: "it can be saved as our current short form commentary". The record of the chevruta, with his words and their times: `plan\exodus-commentary\exodus-unit-6-plan-RECORD-2026-11-30.md`.*
+
+- **What the unit is.** "Stages of revelation from the perspectives of people and the perspective of Havaya." The stages go inward, from the world outside the people, through time, to the person, and he reads them as "a form of the indwelling of Havaya, which will be, in fact, the theme of Exodus as a whole, and also of this quadrant of these 4 units, where the indwelling of Havaya will be enacted through law."
+- **The columns.** Column A is the perspective of the people and Column B is the perspective of YHWH. In the text's own repeated phrases A holds the bread and B holds the word. Every cell of A opens with the people's voice, and YHWH hears; every cell of B opens from above, and the people are to hear. The testing stands in A: it belongs to the people's perspective.
+- **The rows, in two sets that fall on the same three rows.** World, time, person (Olam, Shana, Nefesh), which "organize the columns of Leviticus precisely in this order": outside, between, inside. And "one of our heaven and earth dichotomies": the leadership of the deity purely; an interface, "which in this case is a conflict between the two"; human leadership.
+- **What tells Row 1 from Row 3.** Both are about water. In Row 1 "the problem was within the water itself and was not due to a lack in the leadership". In Row 3 "the people are actually complaining against the management of the nation", and the leaders are shown how to provide. Row 3 is "the transfer of authority": "the people learn that the presence of the deity amongst them is going to be through their leaders".
+- **The law, down Column B.** Set by YHWH; learned through Moses, broken twice and then kept; carried by the leaders.
+- **The sub-rows of Row 2.** The people, Moses, YHWH: the three levels of the unit again, in the opposite order to the rows. They are read off his six marked phrases: on one side the flesh and the bread, named by the people, by Moses, by YHWH; on the other "the word that YHWH has commanded", followed by "the children of Israel did so", "as Moses commanded", "as YHWH commanded Moses".
+- **The heads of the rows.** Row 1 opens with Moses leading and shows YHWH behind everything; Row 3 opens "at the word of YHWH" and shows authority vested in leaders; Row 2 names no one and argues over who brought them out.
+- **Its place.** The first unit after the sea. Unit 4, on the other side of the sea, has the same pair of perspectives with the sides exchanged. The first of Units 6–9, where the law that begins here as a statute at Marah ends as the last laws of Unit 9.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | The deity's side and the human side, as two perspectives; each column also has its own matter, the bread and the word |
+| Rows | Two sets on the same rows: a way inward (world, time, person) and a scale from above to below with an interface |
+| What decides the rows | Where the problem lies: in the thing itself, between, in the leadership |
+| Sub-rows | The levels of the unit again, in the opposite order (the people, Moses, YHWH) |
+| The unit as a whole | One direction from its first line to its last, inward: from the water outside to "Is YHWH among us?" |
+
 ## What the collection shows so far
 
-One unit is not enough to compare. This section is written when there are three.
+Two units are entered, Exodus 4 and 6, the units on the two sides of the sea; Exodus 5, between them, is drafted in the new form but not yet entered. This section is written when there are three entries.

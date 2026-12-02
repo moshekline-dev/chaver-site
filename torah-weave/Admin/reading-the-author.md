@@ -224,6 +224,34 @@ The columns as settled: A, **Immanent** (political and military means, not shown
 - What helped most came from the table: the centre cell (2B) holds the cry, and the middle is the focus; his marks in 2B tie one half to A and the other to C, which showed B as the connector; the closure marks tie the head of Column B to its foot.
 - The chevruta also brings up material for the long commentary (here the flood, the mould, the birth waters, Ezekiel, the line of glory). It goes into the unit's record file, marked for the long form, so that it does not crowd the plan.
 
+## 7c. A fourth worked case: Exodus Unit 6, 30 November and 2 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-6-plan-RECORD-2026-11-30.md`. Claude's first proposal and its four later versions are beside it, and so is the short form, `exodus-unit-6-short-form-2026-12-02.md`.
+
+**What happened.** Claude proposed the whole plan as a table. He left the question about the columns unanswered three times and went to the rows. The plan was then built in eight steps of his, one to a turn:
+
+1. *Two things that look the same are not.* Claude had read the three cells of Column A as one thing told three times: a lack, a complaint, a wonder. He set two lines one above the other, "there was no water for the people to drink … Give us water" (17:1–2) and "What shall we drink?" (15:24): "There's a big distinction between these two, which I don't think that you caught. In row 3, the people are actually complaining against the management of the nation, the leadership ... In the first case, the problem was within the water itself and was not due to a lack in the leadership."
+2. *The row's own question gets its answer from the row.* To Claude's resistance, that the text calls the quarrel of Row 3 a testing of YHWH: "this is the point where the people learn that the presence of the deity amongst them is going to be through their leaders who have received the authority that he has given to them ... the transfer of authority."
+3. *The ladder.* "One of our heaven and earth dichotomies where row 1 is the leadership of deity purely, row 3 is human leadership, and in the middle we see an interface, which in this case is a conflict between the two."
+4. *A progression.* "What is the status of the law in row 2? We want to see a progression now." The law is set by YHWH, learned through Moses, carried by the leaders. "Yes."
+5. *Try the headings.* "Read the unit again closely and see if all of the headings that we have are in fact defendable." His three row headings held. Claude's column headings held only loosely, and three sub-row headings Claude had just made did not hold: each took one or two verses for a whole cell.
+6. *His marks inside the row.* "You have not accounted for the unique repeating phrases in the 3 parts on 2 sides of row 2." The six phrases gave the columns their matter (the flesh and the bread; the word that YHWH commanded) and the sub-rows their progression (the people, Moses, YHWH). "Yes, that's much better."
+7. *A triad from another book.* "Check the records of the categories that we've already collected to see if anything fits here." Then: "What about looking at the rows through the perspective of Olam, Shana, Nefesh? ... These are the themes that organize the columns of Leviticus precisely in this order." And, when Claude had read the overview of the Leviticus commentary and seen the three as a way inward: "it can be read as a form of the indwelling of Havaya, which will be, in fact, the theme of Exodus as a whole".
+8. *The overview, and with it the columns.* "I think we can see an overview in terms of stages of revelation from the perspectives of people and the perspective of Havaya." The columns' category came last of all.
+
+**What this case teaches.**
+
+- Where a unit tells what looks like the same thing twice, in different rows, read the Hebrew of each before giving the column one line for all its cells. What differs between them is the row. (The same lesson as the two goings out of Unit 4; Claude missed it again.)
+- His marks that repeat down the parts of one cell are the author's own labels for that side. Account for them before heading the sub-rows or the columns. Claude had listed them under "the words, looked at last" and let them head nothing.
+- When he asks whether the headings can be defended, try every heading against every cell, his and Claude's alike, and say plainly which fail. A heading that names one verse of a cell is not a heading for the cell.
+- A column can have a category and also a matter of its own. Here the category is the perspective (the people's, YHWH's), and the matter is the bread or the word. The text's own terms go in the second line.
+- Two sets can lie on the same rows. Here: world, time, person; and the deity, the interface, the human.
+- A set that heads the rings of a whole book can head the rows of one unit. When the collection of categories has nothing that fits, ask what he sees, and when he names something from another book, read his account of it before going on. Claude said that Unit 6 had the two principles of Leviticus "exchanged" before reading the overview, and had to take it back.
+- Do not be in a hurry for the columns. In this unit they could not be named until the rows, the sub-rows and the concept of the whole were in place.
+- A resistance that rests on what the text does is worth bringing. Claude's observation that Row 1 opens with Moses leading and Row 3 opens "at the word of YHWH" seemed to stand against his ladder; he called it "an excellent point" and built on it.
+- When the table changes, put the table itself in front of him in the chat. Naming the file is not showing it: "I can't see your new arrangement of the table."
+- He builds on what he has just said, not on Claude's question. When a question goes unanswered, do not ask it again in the next turn; follow where he has gone, and bring the question back when the table needs it.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -232,6 +260,7 @@ The columns as settled: A, **Immanent** (political and military means, not shown
 - The review of his charts and of the Genesis charts: `plan\commentary\charts-review-FIRST-READING-2026-11-29.md`.
 - Digests of his writings, each with exact references back to the source: `plan\commentary\digests\`.
 - The record of the morning this page came from: `plan\commentary\method-session-RECORD-2026-11-29.md`.
+- The overview of the Leviticus commentary on the site, for the three rings of Leviticus (place, time, person): `torah-weave\Leviticus\leviticus-analysis\overview.html`. Read on 2 December 2026 at his word, for Exodus Unit 6.
 - The author's categories: `authors-categories.md`, beside this page. Begun 30 November 2026. The pairs and sets of categories that head the columns, rows, sub-rows and cells of his own charts, gathered from his Deuteronomy, Exodus and Genesis charts, with a line for each unit worked out so far.
 - The collection of unit plans: `unit-plans-collection.md`, beside this page. Begun 29 November 2026 with Exodus Unit 4. It names the short commentary to read in full as the model.
 
@@ -240,5 +269,5 @@ The columns as settled: A, **Immanent** (political and military means, not shown
 - His closer correction of section 3. He read it on 29 November 2026 and said the road is "a pretty good way to start".
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are two, both of Exodus Unit 4. The page needs several, of different kinds of unit, and at least one of a unit of law.
+- More worked cases. There are four, of Exodus Units 4 (two), 5 and 6, all units of story. The page needs several more, of different kinds of unit, and at least one of a unit of law.
 - A trial on a unit Claude has not seen.

@@ -12,6 +12,8 @@ Drawn only from his own charts and notes:
 - **Exodus**, the outline and charts of 2008 (Units I–V, with the groups of the nineteen units) and the English commentary on Unit I of 2010: `plan\commentary\sources\exodus-cdarcah-2026-11-29\`.
 - **Genesis**, his 31 margin comments in the Hebrew Genesis file of winter 2009: `Research\TORAH\Individual Books\Genesis\Comments\Comments on whole book plus Names of god highlighted in Berashit C'Darcah winter 2009.doc`.
 - **Exodus Units 4 and 5**, as worked out with him in chevruta on 29–30 November 2026.
+- **Exodus Unit 6**, as worked out with him in chevruta on 2 December 2026 (`plan\exodus-commentary\exodus-unit-6-plan-RECORD-2026-11-30.md`).
+- **The overview of the Leviticus commentary on the site** (`torah-weave\Leviticus\leviticus-analysis\overview.html`), read at his word on 2 December 2026 for the three rings.
 - ***Before Chapter and Verse*** (`plan\commentary\sources\esoteric-woven-torah-2022.md`): the Decalogue (Chapters 3–5), Leviticus Unit XXII, chapter 27 (Chapter 7), the creation weave (Chapter 8), and the orientation of Genesis, Leviticus and Deuteronomy (Chapter 14, Figure 49).
 - **"Structure Is Theology: The Composition of Leviticus"** (SBL Press, 2015), in the converted copy `Research\TORAH\Book\sources\structure-is-theology.md`: Leviticus Unit I (Lev 1–3), Figure 5, and Unit XXII (Lev 27), Figure 6.
 
@@ -50,12 +52,14 @@ A column heading is a category, not a description of the column's content. What 
 - "God's Plan" / "Moses' Response to God's Plan" (Exod I, Row 3)
 - "God Speaks to Moses and Aaron" / "Moses Speaks to the Elders" (Exod IV, 2008, Row 1)
 - YHWH's perspective / Israel's perspective; read downward, the revelation of YHWH / the redemption of Israel (Exod Unit 4, 29 Nov 2026)
+- The perspective of the people / the perspective of YHWH: "stages of revelation from the perspectives of people and the perspective of Havaya" (Exod Unit 6, 2 Dec 2026). The same pair as Unit 4, with the sides exchanged. Under the headings stands what each column holds in the text's own repeated phrases, the bread / the word; the testing belongs to the people's perspective.
 - At the scale of the book: "God's Actions for the People" (Units I–IX) / "The People's Actions for God" (XI–XIX); "God acts for Israel" / "Israel acts for God" (Exod, 2008)
 
 **Immanent and transcendent**
 - Row and cell headings in Deut II: "Unique Revelation of the Transcendent God"; "Bringing the transcendent into the immanent" / "Separating the transcendent from the immanent"; "Immanence and Transcendence"; "The Continual Revelation of the Immanent God in History"
 - "God's hidden agenda" / "His visible manifestations" (Exod V, 2008)
 - Immanent / Transcendent, with the middle "Between immanent and transcendent" (Exod Unit 5, 30 Nov 2026)
+- Tried for the columns of Exod Unit 6 (2 Dec 2026) and not taken as their heading, though it describes them: in Column A YHWH is present among the people (his glory seen, standing on the rock, "Is YHWH among us?"); in Column B he does not appear, and is a voice, a word, a holy day, a book, a throne.
 - As rows: "Aaron's staff causes earthly signs" / "Moses' staff causes heavenly signs" (Exod III, 2008)
 
 **Inward and outward**
@@ -117,6 +121,16 @@ Rows are more often threes or more, and most often a process or a ladder.
 - Leviticus Unit I (Lev 1–3), headed "Holiness": "1 The burnt offering (entirely for the altar)" / "2 The cereal offering (primarily for the priest)" / "3 The well-being offering (primarily for the devotee)". "The 'heavenly' is above, the 'earthly' is below, and the priest is in the middle mediating between them ... This hierarchical arrangement from heavenly to earthly establishes a paradigm that is extensively employed in Leviticus." And of the unit-triads: "The extreme Units can be described as 'God-oriented' and 'people-oriented.' The middle Unit connects these poles." ("Structure Is Theology", 3.1 and note 15)
 - Moshe, 30 Nov 2026: "Clearly, the heaven above and earth below paradigm is the days of creation." This row set is the weft of the creation (heaven, the space between, earth: Gen I, Row 2), used again in Leviticus I and in Exodus Unit 5 (the perspective of the deity / the meeting of the two, with Moses the mediator / the perspective of Israel).
 
+**World, time, person (Olam, Shana, Nefesh): a way inward**
+- Moshe, 2 Dec 2026, of the rows of Exodus Unit 6: "What about looking at the rows through the perspective of Olam, Shana, Nefesh?" And: "These are the themes that organize the columns of Leviticus precisely in this order."
+- Leviticus, from the overview of its commentary: "The outer ring (A↔H) is identified by place, the middle ring (B↔G) by time, the inner ring (D↔F) by person. Each ring corresponds to a part of the Tabernacle", the court, the sanctum, the inner sanctum. The three units that stand apart show the character of the rings: "Extrinsic, interactive, intrinsic—outside, between, inside."
+- So the three are not compartments side by side but a way in. In Leviticus they are rings; in Exodus Unit 6 they are rows: the problem in the water itself / time, the interface / the person, "Is YHWH among us?" He reads the movement as "a form of the indwelling of Havaya".
+
+**Heaven and earth, with an interface that is a conflict**
+- "One of our heaven and earth dichotomies where row 1 is the leadership of deity purely, row 3 is human leadership, and in the middle we see an interface, which in this case is a conflict between the two" (Exod Unit 6, 2 Dec 2026). The same family as "Holiness from above to below, with a mediator in the middle" above, and as the rows of Leviticus ("deity-oriented above, people-oriented below, and the interface between them in the middle"). The middle can be a meeting, with a mediator (Exod Unit 5), or a conflict (Exod Unit 6).
+- In Exodus Unit 6 this set and world, time, person lie together on the same three rows.
+- Each of the two leaderships defined by the other: "Human leadership (from God)" / "Divine leadership (from people, through the Torah)" (Deut XII, as columns). In Exodus Unit 6 the row of the deity's leadership opens with Moses leading (15:22), and the row of human leadership opens "at the word of YHWH" (17:1).
+
 **Gift and holiness**
 - Row 1 "the value of free-will gifts to YHWH", each with "a priestly assessment of value"; Row 2 "organized on a principle of holiness", distinguishing "volitional" holiness ("that which requires consecration") from "non-volitional" ("that which does not"), with the middle combining both (Lev XXII, *Before Chapter and Verse*). The article of 2015 reads the same rows by "the manner by which an object may be redeemed or desanctified": in Row 1 "the desanctification may require a professional evaluation. In row 2, there is no such evaluation" (headed "Priest Shall Assess" in its Figure 6).
 
@@ -127,6 +141,7 @@ Rows are more often threes or more, and most often a process or a ladder.
 - "God's laws" / "acknowledging God's laws" / "internalizing (establishing) the law" / "(humanized) identifying with the law" (Deut IX)
 - "Obligations towards God" / "Interaction between Israel and God" / "God's promises to Israel" / "Summation" (Deut IV)
 - Divine will / Historical event / YHWH's nation (Exod Unit 4, 2026)
+- The law set by YHWH / learned through Moses / carried by the leaders (Exod Unit 6, down its Column B, 2 Dec 2026)
 
 ## 5. Sets that head sub-rows
 
@@ -140,6 +155,7 @@ Moshe, 29 Nov 2026: "When we have a set of sub-rows like this, we want to see a 
 - "God's command to go" / "Wonders and Signs" / "Danger" (Exod II, 2008, Row 1)
 - "Complaint" / "Response to Complaint" / "Historical Background of Response" / "Result of Response to Complaint" (Exod II, 2008, Row 3)
 - The whole people / the congregation / the sons / the firstborn: "a progression from the inclusive community going down to individuals" (Exod Unit 4, 2026)
+- The people / Moses / YHWH (Exod Unit 6, Row 2, 2 Dec 2026): the levels of the unit's rows again, in the opposite order. Read off his marked phrases, one in each part on each side: the flesh and the bread named by the people, by Moses, by YHWH; and after "the word that YHWH has commanded", "the children of Israel did so", "as Moses commanded", "as YHWH commanded Moses".
 - "Redeemable" / "Non-Redeemable" (Lev XXII, Row 2). There the sub-rows carry a second principle across the row: "row 2 has within it two organizing principles, one vertical and one horizontal. The vertical principle is 'the origins of holiness.' The horizontal principle is 'the possibility of redemption.' The thread constitutes a weave within the weave." The days of creation are such a weave within the weave too (Gen I, Row 2).
 - Word and deed, as a reflection: in Exodus Unit 5, Row 2 runs (a) speech, "who fights", then (b) deed, the hand and the army; Row 3 runs (a) deed, the hand, then (b) speech, the name and the song, so that the four make a ring around the hand. Moshe, 30 Nov 2026: "row 3 is a reflection of row 2 in that respect, which is quite appropriate because row 1 is the deity unto himself, so that is not something that we would expect to see reflected in the song in row 3, only what is accessible to the people, which is from row 2." (Compare "Intellectual/Thought" and "Legal/Actions" in Deut IV.)
 
@@ -161,6 +177,7 @@ His charts often give each cell a word or two of its own, beside its content.
 |---|---|---|---|
 | Exodus 4 (12:1–13:16), 29 Nov 2026 | The deity's side and the human side: YHWH's perspective / Israel's perspective | A process from above to a people's own: divine will / historical event / YHWH's nation | From the whole to the one |
 | Exodus 5 (13:17–15:21), 29–30 Nov 2026 | Immanent / between immanent and transcendent / Transcendent: the scale of the two paradigms laid on its side, the two walls of water | The perspective of the deity / the meeting of the two / the perspective of Israel (Israel silent; the cry and Moses the mediator; the song). The pair that heads the columns of Unit 4 heads the rows here | Row 2: speech, then deed; Row 3: deed, then speech. Row 3 reflects Row 2; Row 1, "the deity unto himself", is not reflected |
+| Exodus 6 (15:22–17:16), 2 Dec 2026 | The deity's side and the human side, as perspectives: the perspective of the people / the perspective of YHWH (Unit 4's pair, sides exchanged). Each column has its own matter: the bread / the word | Two sets on the same rows: world, time, person, a way inward (the rings of Leviticus); and the leadership of the deity purely / the interface, a conflict / human leadership | Row 2: the people / Moses / YHWH, the levels of the rows in the opposite order |
 | Leviticus I (1–3), "Structure Is Theology" | Value: most valuable / middle / least valuable | Holiness: for the altar ("heavenly") / for the priest, who mediates / for the devotee ("earthly") | (none) |
 | Leviticus XXII (27), *Before Chapter and Verse* and "Structure Is Theology" | Fixed value / intrinsic value / relative value, the middle "a true middle" | The value of free-will gifts / holiness (volitional and non-volitional) | Redeemable / non-redeemable: a weave within the weave |
 
@@ -173,4 +190,6 @@ His charts often give each cell a word or two of its own, beside its content.
 - Where there are three columns, the middle is "between" the outer two, or a term that joins them.
 - Rows most often make a process: from above to below, from the past to the future, or from a command to a people's own practice.
 - His charts give a heading two or three lines: the category, what it holds, and how it runs.
+- Two sets can lie on the same rows (Exodus Unit 6: world, time, person; and the deity, the interface, the human). A set that heads the rings of a whole book (Leviticus) can head the rows of one unit.
+- A column can have both a category and a matter of its own: in Exodus Unit 6 the perspective is the category, and the bread or the word, which the author marks by a repeated phrase in every part, is the line under it.
 - The column pairs mostly belong to the warp of the two paradigms (one and many and its companions); the row sets mostly to their weft (the scale from above to below, read downward or upward). Where a unit turns one into the other, as Exodus Unit 5 does, the turn is part of what the unit means.
