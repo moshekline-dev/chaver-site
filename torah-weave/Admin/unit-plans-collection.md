@@ -16,7 +16,9 @@ The short commentary to read in full as the model of the form is the most recent
 
 *Note of 30 November 2026.* The Unit 4 short commentary is longer than the short form as Moshe has since defined it: "primarily the table with just the specific categories" (see `unit-plan-method.md`, "What the session leaves"). Until a finished unit replaces it as the model, read its table as the model of the form, not its prose. The first unit written in the new form is Exodus Unit 5 (draft in the plan folder).
 
-*Note of 2 December 2026.* The second unit written in the new form, and the first whose chevruta Moshe closed in that form, is Exodus Unit 6: `plan\exodus-commentary\exodus-unit-6-short-form-2026-12-02.md`, with its long-form material beside it. It is in the plan folder and has not yet been placed in the unit's folder in the repo. Read it, with the Unit 5 draft, as the model of the short form.
+*Note of 2 December 2026.* The second unit written in the new form, and the first whose chevruta Moshe closed in that form, is Exodus Unit 6: `plan\exodus-commentary\exodus-unit-6-short-form-2026-12-02.md`, with its long-form material beside it. Read it, with the Unit 5 draft, as the model of the short form.
+
+*Note of 3 December 2026.* At his word ("Put the files in their folders. There's no reason to hold them out.") the short forms of Units 5 and 6 and their long-form material are now in the units' own folders: `torah-weave\Exodus\exodus-unit-6\exodus-unit-6-short-commentary.md` and `exodus-unit-6-long-form-material.md`; `torah-weave\Exodus\exodus-unit-5\exodus-unit-5-short-commentary.md` (draft v3) and `exodus-unit-5-long-form-material.md`. The copies in the folders are the masters from now on. From the next unit, the session puts both pieces into the unit's folder when he closes the chevruta, without waiting to be asked. Unit 5 still has no entry on this page: he has not closed its chevruta.
 
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
@@ -48,7 +50,7 @@ What kind of thing each of these is, for setting beside other units:
 
 ### Exodus Unit 6: The Road (15:22–17:16)
 
-*Three rows, two columns; Row 2 in three parts. Short form: `plan\exodus-commentary\exodus-unit-6-short-form-2026-12-02.md`. Closed by Moshe on 2 December 2026: "it can be saved as our current short form commentary". The record of the chevruta, with his words and their times: `plan\exodus-commentary\exodus-unit-6-plan-RECORD-2026-11-30.md`.*
+*Three rows, two columns; Row 2 in three parts. Short form: `torah-weave\Exodus\exodus-unit-6\exodus-unit-6-short-commentary.md`, with `exodus-unit-6-long-form-material.md` beside it. Closed by Moshe on 2 December 2026: "it can be saved as our current short form commentary". The record of the chevruta, with his words and their times: `plan\exodus-commentary\exodus-unit-6-plan-RECORD-2026-11-30.md`.*
 
 - **What the unit is.** "Stages of revelation from the perspectives of people and the perspective of Havaya." The stages go inward, from the world outside the people, through time, to the person, and he reads them as "a form of the indwelling of Havaya, which will be, in fact, the theme of Exodus as a whole, and also of this quadrant of these 4 units, where the indwelling of Havaya will be enacted through law."
 - **The columns.** Column A is the perspective of the people and Column B is the perspective of YHWH. In the text's own repeated phrases A holds the bread and B holds the word. Every cell of A opens with the people's voice, and YHWH hears; every cell of B opens from above, and the people are to hear. The testing stands in A: it belongs to the people's perspective.
