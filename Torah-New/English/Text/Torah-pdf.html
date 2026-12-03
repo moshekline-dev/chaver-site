@@ -241,7 +241,8 @@
     <h1>Complete Torah PDF — Free Download</h1>
     <p class="sub">All Five Books of Moses · Chumash · Pentateuch · JPS 1917 Translation</p>
     <p class="lead">Before Chapter and Verse is a free 275-page Torah PDF containing the complete text of all five books of Moses (JPS 1917 translation) plus more than four decades of peer-reviewed literary analysis revealing 86 discrete literary units arranged as two-dimensional weaves. No other Torah edition makes this architecture visible.</p>
-    <a class="btn btn-main" href="/torah.pdf">Download Free PDF</a>
+    <a class="btn btn-main" href="/torah.pdf" target="_blank" rel="noopener">Download Free PDF</a>
+    <p class="alt opened" hidden>Your book is opening in a new tab, and this page stays open. While it opens, see one unit in two minutes: <a class="doorway-link" href="#start-here">the six days of creation, just below &darr;</a></p>
     <p class="alt">or <a href="https://www.amazon.com/Before-Chapter-Verse-Reading-Woven/dp/9655982718/">buy the print edition on Amazon</a></p>
     <p class="fine">Free for personal study and research · No registration · Over 10,000 downloads</p>
     <span class="ornament">✦ &nbsp;✦ &nbsp;✦</span>
@@ -249,7 +250,7 @@
 </header>
 <div class="strip"><span>275 pages</span><span>86 literary units</span><span>JPS 1917 translation</span><span>Searchable PDF</span></div>
 
-<section class="section">
+<section class="section" id="start-here">
   <div class="label">Start here</div>
   <div class="featured">
     <h2>Before you open the PDF: see one unit in two minutes</h2>
@@ -414,7 +415,8 @@
   <span class="kicker">Free download</span>
   <h2>Ready to Download Your Torah PDF?</h2>
   <p>Get the complete Chumash text plus literary analysis — free, no registration required.</p>
-  <a class="btn btn-main" href="/torah.pdf">Download Free Torah PDF Now</a>
+  <a class="btn btn-main" href="/torah.pdf" target="_blank" rel="noopener">Download Free Torah PDF Now</a>
+  <p class="alt opened" hidden>Your book is opening in a new tab, and this page stays open. While it opens, see one unit in two minutes: <a class="doorway-link" href="/torah-weave/six-days-of-creation-picture">The Six Days Are a Picture &rarr;</a></p>
   <p class="alt">or <a href="https://www.amazon.com/Before-Chapter-Verse-Reading-Woven/dp/9655982718/">view on Amazon</a></p>
 </section>
 
@@ -430,6 +432,13 @@ document.addEventListener('click',function(e){
   if(/\/torah\.pdf$/.test(h)){var all=[].slice.call(document.querySelectorAll('a[href$="/torah.pdf"]'));
     gtag('event','torah_pdf_click',{button_position:all.indexOf(a)+1});}
   else if(a.classList.contains('doorway-link')){gtag('event','doorway_click',{link_url:h});}
+});
+</script>
+<!-- after a download click, show the note beside that button (the book opens in a new tab) -->
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href$="/torah.pdf"]'); if(!a)return;
+  var n=a.nextElementSibling; if(n&&n.classList.contains('opened'))n.hidden=false;
 });
 </script>
 <script>
