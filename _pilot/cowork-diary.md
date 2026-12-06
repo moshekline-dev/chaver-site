@@ -2216,3 +2216,30 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push, purge the Cloudflare cache. Then check live: `/torah-weave/Exodus/exodus-unit-2/exodus-unit-2-commentary` shows the page; the Unit 2 text page shows the link to it; the Unit 1 commentary's "next" arrow leads to it; the Commentary page lists it under Exodus.
 - When the Unit 3 commentary is published, the "next" link on the Unit 2 commentary is to be made live.
+
+### 2026-12-06 — Genesis Unit 1: short form and long-form material put in the unit's folder; the Genesis tables begun
+
+**What was done:**
+- Two new files in `torah-weave/Genesis/genesis-unit-1/`: `genesis-unit-1-short-commentary.md` (the unit's table in the present form: a rule for each column and each row, each segment worded as the meeting of its row and its column) and `genesis-unit-1-long-form-material.md`. Markdown, not pages of the site, not linked from anywhere. Copied from `plan\genesis-commentary\genesis-unit-1-short-form-2026-12-06.md` and `genesis-unit-1-long-form-material-2026-12-06.md`.
+- `torah-weave/Admin/unit-plans-collection.md`: the entry for Genesis Unit 1 added before "What the collection shows so far"; a note of 6 December under "The model"; the first line of the last section brought up to three entries.
+- `torah-weave/Admin/authors-categories.md`: one family added to section 3 ("Substance and spirit") and one line to the table of section 7 (Genesis 1).
+
+**Files modified:**
+- The two new files; `torah-weave/Admin/unit-plans-collection.md`; `torah-weave/Admin/authors-categories.md`; `_pilot/cowork-diary.md`.
+
+**NOT modified:**
+- `genesis-unit-1-commentary.html` and every other page of the site. The table in the commentary page still heads its columns "Substantiation through Separation" and "Animation through Spirit Transfer". `reading-the-author.md` and `unit-plan-method.md` are unchanged.
+
+**Decisions locked:**
+- Moshe, 2026-12-06, 14:25: row and column are the words for the two directions of a table, not warp and weft.
+- Moshe, 14:46: the columns of Genesis Unit 1 are headed substance and spirit; the one and the many holds inside the six days only (his doubt, 14:34).
+- Moshe, 15:38: "Yes", Unit 1 closed and its files put in the unit's folder.
+
+**Verification:**
+- Each edited file read back after writing: no NUL bytes; the two Admin pages grew only by the passages named above.
+
+**Current state:**
+- All changes in the working tree, NOT committed. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-1-plan-RECORD-2026-12-06.md`. The survey of the Genesis commentary made the same day, with a line on each of the nineteen tables: `plan\commentary\genesis-edit-SURVEY-2026-12-06.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 2 is the next table.

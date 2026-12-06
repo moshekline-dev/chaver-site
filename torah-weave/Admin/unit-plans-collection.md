@@ -20,6 +20,8 @@ The short commentary to read in full as the model of the form is the most recent
 
 *Note of 3 December 2026.* At his word ("Put the files in their folders. There's no reason to hold them out.") the short forms of Units 5 and 6 and their long-form material are now in the units' own folders: `torah-weave\Exodus\exodus-unit-6\exodus-unit-6-short-commentary.md` and `exodus-unit-6-long-form-material.md`; `torah-weave\Exodus\exodus-unit-5\exodus-unit-5-short-commentary.md` (draft v3) and `exodus-unit-5-long-form-material.md`. The copies in the folders are the masters from now on. From the next unit, the session puts both pieces into the unit's folder when he closes the chevruta, without waiting to be asked. Unit 5 still has no entry on this page: he has not closed its chevruta.
 
+*Note of 6 December 2026.* The work on the tables of Genesis began on this day, for the printed commentary on Genesis (Moshe: "We want to see the columns and rows clearly identified, and to see each of the intersections, each of the segments of text, described as the intersection of the concepts of the column and the row"). Genesis Unit 1 is entered below. For a Genesis unit, read its short form beside that of Exodus Unit 6 as the model: `torah-weave\Genesis\genesis-unit-1\genesis-unit-1-short-commentary.md`. The words for the two directions of a table are row and column (settled by him the same day).
+
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
 ## The entries
@@ -71,6 +73,29 @@ What kind of thing each of these is, for setting beside other units:
 | Sub-rows | The levels of the unit again, in the opposite order (the people, Moses, YHWH) |
 | The unit as a whole | One direction from its first line to its last, inward: from the water outside to "Is YHWH among us?" |
 
+### Genesis Unit 1: Creation (1:1–2:3)
+
+*Three rows, two columns; Row 2 in three levels, the third in two parts. Short form: `torah-weave\Genesis\genesis-unit-1\genesis-unit-1-short-commentary.md`, with `genesis-unit-1-long-form-material.md` beside it. Closed by Moshe on 6 December 2026. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-1-plan-RECORD-2026-12-06.md`. The first Genesis unit in the form, and the first unit whose plan he had already published (*Before Chapter and Verse*, Chapter 8); the session set his concepts into the present form.*
+
+- **What the unit is.** Elohim brings a world to be and separates from it. "Creation is not so much about the production of new entities, as about the withdrawal of Elohim from control of these entities." "Holiness is the goal of creation."
+- **The columns.** Substance and spirit: "two distinct, complementary, principles". Column A is creation from above, from Elohim's word; read downward the world comes to be, from no substance to full substance. Column B is creation from below, from what already is; read downward movement passes from Elohim to the world, from his spirit hovering to his rest. The two courses run opposite ways.
+- **The one and the many holds inside the six days only.** Claude first set it over the whole columns. Moshe: "I don't know if the 1 and the many is consistent with rows 1 and 3 also." Tried there it failed, and in Row 3 it runs the other way ("all their host" in Column A, the one day in Column B). It stands on the line of Row 2, as what the columns are inside the days.
+- **The rows, in two sets that fall on the same rows.** A scale from above to below: above the world; the world as it is seen (above, between, below); a world finished in itself. And one process: Elohim and the world bound together; separating step by step; apart.
+- **The middle level.** "The second day is the separator, the fifth day is the connector."
+- **The two parts of the lowest level.** (i) The land itself, its substance and its movers. (ii) The last step of each column's course inside the days: substance that bears its own seed, and movement that rules in the image of Elohim. The first is given to the second. (Claude's reading; his "Yes, that's good enough reading".)
+- **Its place.** The first unit of the Torah, Elohim alone on the stage. With the Decalogue, one of the two patterns the other tables are measured against. It ends with the first thing made holy, and the next verse is the first to name YHWH.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | Two principles of one maker's work, substance and spirit; each also a course read downward, and the two courses run opposite ways |
+| Rows | Two sets on the same rows: a scale from above to below, and stages of one process (bound together, separating, apart) |
+| What decides the rows | How far Elohim and the world are apart |
+| Sub-rows | Levels of the world as it is seen: above, between, below; the lowest in two parts, the land and the last step of each course |
+| A pair that holds in one row only | The one and the many, inside the six days |
+| The unit as a whole | A frame around a core; one direction from its first line to its last, from Elohim bound to the world to Elohim at rest apart from it |
+
 ## What the collection shows so far
 
-Two units are entered, Exodus 4 and 6, the units on the two sides of the sea; Exodus 5, between them, is drafted in the new form but not yet entered. This section is written when there are three entries.
+Three units are entered: Exodus 4 and 6, the units on the two sides of the sea, and Genesis 1 (6 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.
