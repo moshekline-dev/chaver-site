@@ -93,7 +93,7 @@ Of the difference between the two ends he writes: individuals are grounded in th
 
 ### Why this comes before any unit
 
-"A divine plan precedes the events which determine history. ... The deity is like an author, working from an outline, developing characters according to the needs of the plot." Each unit is a step in that outline. Its concept is usually plain once one asks where it stands in that outline.
+"A divine plan precedes the events which determine history. ... The deity is like an author, working from an outline, developing characters according to the needs of the plot." Each unit has its place in that outline. Its concept is usually plain once one asks where it stands in that outline.
 
 ## 4. The author's habits
 
@@ -122,6 +122,8 @@ Of the difference between the two ends he writes: individuals are grounded in th
 **The names: who is on the stage.** When the narrator names the deity he is acting; when a character names him he is spoken of. Only the first counts as an appearance.
 
 **Elohim joined to another word is not the name.** When אלהים stands in the construct (smichut), or is joined to another word in some other way, it is the common noun, "the deity", and not the name of a character. It is never counted as an appearance and never read as Elohim acting. In Exodus Unit 5, "the messenger of the deity" (מלאך האלהים, 14:19) and "the deity of my father" (אלהי אבי, 15:2) are not Elohim; the name appears on the stage only in 13:17–18, where the narrator says it. Moshe, 30 November 2026: "you are making a fatal error in the way that you are reading Elohim when it's in the smichut, or when it's connected with some other words in some other way, because it's not being used as a name there. This is fundamental, and it appears in almost every single one of our conversations." So before saying that Elohim is on the stage, ask two things of each place the word stands: is it the name standing alone, and is it the narrator who says it? Only when both answers are yes is it an appearance.
+
+**Elohim speaks the voice of YHWH.** In several places the narrator says that Elohim speaks and the speaker says "I am YHWH": "Elohim spoke to Moses and said to him: I am YHWH" (6:2); "Elohim spoke all these words, saying: I am YHWH your deity" (20:1–2). This is not a conflict between the names and not a difficulty to bring to him. Moshe, 30 November 2026: "We saw several places in Exodus where Elohim says Anochi Havaya." And 7 December 2026, when Claude objected that the Ten Words are claimed under both names: "Your objection is not accepted because we have 3 other places, or at least 2, I think 3, where we see Elohim speaking the voice of Havaya."
 
 **The corners of a unit are often tied crosswise, and its end returns to its beginning.**
 
@@ -191,7 +193,7 @@ The same unit, taken up again the same day in a new chat. This time Claude propo
 **What this case teaches.**
 
 - Before offering a heading for the columns, ask his question: have I found this in other units? If the chat has not read how his charts head their columns (`plan\commentary\charts-review-FIRST-READING-2026-11-29.md`, section 2), read that first. A heading must name something a reader can point to.
-- A plan is not finished when its rows and columns have names. Go on to what each row holds, to the one process the rows make, to what each column is when read downward, and to the step this unit is in the Torah's plan. That last level is where each short description should arrive.
+- A plan is not finished when its rows and columns have names. Go on to what each row holds, to the one process the rows make, to what each column is when read downward, and to the unit's place in the Torah's plan. That last level is where each short description should arrive.
 - The headings of a set must be of one weight. Beside "divine will" and "historical event", "custom" was too small.
 - Where history stands in YHWH's column, do not explain it away. Look for the revelation inside it.
 - A set of sub-rows is a progression. Look for the direction it moves in before giving it headings. Where two lines look like a repetition, read the Hebrew of each: what differs between them is the step.
@@ -254,6 +256,38 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - When the table changes, put the table itself in front of him in the chat. Naming the file is not showing it: "I can't see your new arrangement of the table."
 - He builds on what he has just said, not on Claude's question. When a question goes unanswered, do not ask it again in the next turn; follow where he has gone, and bring the question back when the table needs it.
 
+## 7d. A fifth worked case: Exodus Unit 7, 3, 4, 6 and 7 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-7-plan-RECORD-2026-12-03.md`. Beside it are the nineteen tables Claude proposed, the page of 6 December on where the unit stood, and the research on four-row units. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-7\`. It is the first unit of four rows worked out, and it took two long chats.
+
+**What happened.** In the first chat (3, 4 and 6 December) Claude proposed thirteen tables and he accepted none. The rows were named from what happens in them, and the cells were summaries. He said: "We want to have rules for the columns and rules for the rows, and in each segment show how it's the intersection of its column and row." And then: "I'd like you to prepare and look for other formats of 4-row units that have already been identified so that you can see the relationship between the rows of 4-row units. And also, again, review units that have pairs of columns to see what conceptual pairings are regularly used, because I don't think that what you are proposing is based on this type of research."
+
+In the second chat (6 and 7 December) Claude proposed a table from that research. It stood, but each new thought of his was written into its cells: the reversal of order as seeing from the back; the clearest sight at the Decalogue; the people expected to come up and drawing back; a conversation with another model that he brought. After six versions he said: "I get the feeling that we've lost sight of where we were going ... I think that this is too complicated, what we have in front of us ... The material will be used in the long commentary. However, we do want to limit ourselves at this point to creating the short summary that will appear in the beginning of the commentary."
+
+Cut down to one line a cell, the table was the right length, "However, it does not clearly show how the segments of text combine the themes of the columns and the rows. That's what the short table is supposed to do." Claude then renamed the rows, each as one thing said of the deity (he is heard of; he sends word; he comes down; he speaks), and built every cell from its row's heading and its column's heading. He gave two things himself, each in a line: "Elohim speaks to the reader", for the cell of the Ten Words, and "How about if we tried something like from the deity to the people?", which became the headings of the two columns. Then he closed the unit.
+
+**What this case teaches,** in his words where they are his:
+
+- "The picture is the key." Where the order of the text and the order of events differ, the subject matter is primary and the chronology secondary, as in the six days and the plagues. (6 Dec)
+- "In our study of the Torah, unless demonstrated otherwise, everything is to be considered part of the author's plan." Ask what the plan does with a thing, not whether it is planned. (4 Dec) In this unit the places that are out of order are the author's smoke around the revelation.
+- "This is a book written by an author to be read by a reader." Ask what the author is communicating to the reader. (6 Dec) A cell can be addressed to the reader: "Elohim speaks to the reader."
+- "We're talking about a whole unit." Do not go down into one row and lose the unit. (6 Dec)
+- "We want to have rules for the columns and rules for the rows, and in each segment show how it's the intersection of its column and row." A cell is not a summary of what happens in it. (6 Dec)
+- Before proposing rows for a unit, look at the units of the same number of rows that he has already charted, and at the pairs of columns he regularly uses. The relations between four rows are now in `authors-categories.md`, section 4. (6 Dec)
+- Deuteronomy is Moses' retelling and is not used to settle a question in Exodus. His Deuteronomy charts are read for their form and their categories. (6 Dec)
+- Hebrew singular and plural do not show whether a group or individuals are meant. (6 Dec)
+- "There are no rulings unless I say that something is a rule." (4 Dec)
+- Get every folder before doing any work; when a request is refused, stop and ask again. (6 Dec)
+- The words of a table are the words that belong to the unit. Claude headed the columns "the one" and "the many", from the category. He: "Language of one and many sounds very stilted. Just use the words that belong for one and many." The category is for sorting the unit among the others; the table says Moses and the people. (6 Dec)
+- The short form is the short summary that stands at the beginning of the commentary. When the chevruta brings up more than that, write it into the long-form material in the same turn and leave the table alone. Claude let the table grow for six versions before he had to say so. (7 Dec)
+- The short table has one task: to show in each cell how that piece of text combines the theme of its column with the theme of its row. Word the cell from the two headings, as the cells of his Deuteronomy IV are worded ("The individual's unconditional obligations towards God" / "The people's obligations towards God after settling the land"). (7 Dec)
+- Question 7 of section 5 is a real test. Claude's heading for Row 3, "heard as a voice, without words", fitted one cell of the row and could not be combined with the other column, where YHWH speaks plain words to Moses. The row was wrongly named. Try every row heading against both columns before showing the table.
+- A heading that is a direction can do what a heading that is a name cannot. Claude had headed the first column "Moses", and it failed at its head, where Jethro hears, and at its foot, where Moses is below. "From the deity" and "to the people" hold in every cell, with Moses between them.
+- Where the narrator says that Elohim speaks and the speaker says "I am YHWH", Elohim is speaking the voice of YHWH. It is the author's regular way and not a difficulty to raise (section 4). Claude raised it as an objection and he did not accept it. (7 Dec)
+- When a chat runs past a day, look again at this page and the method page before writing a short form. Another chat corrected them twenty minutes after this one had read them, and Claude went on using a label he had already taken out, so that he had to take it out twice. (7 Dec)
+- What he brings from another reader is weighed like anything else: take what holds against the unit's table and his own words, and say plainly what does not and why.
+- What worked from Claude's side: finding that every place he listed as out of order stands in one column and the cloud is named only in the other; that standing is said only of the people, further off in each row; and that his marks across the rows already join the warning from above to the fear below.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -263,6 +297,7 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - Digests of his writings, each with exact references back to the source: `plan\commentary\digests\`.
 - The record of the morning this page came from: `plan\commentary\method-session-RECORD-2026-11-29.md`.
 - The overview of the Leviticus commentary on the site, for the three rings of Leviticus (place, time, person): `torah-weave\Leviticus\leviticus-analysis\overview.html`. Read on 2 December 2026 at his word, for Exodus Unit 6.
+- The four-row units and the pairs of columns in his own charts, gathered at his word on 6 December 2026 for Exodus Unit 7: `plan\exodus-commentary\exodus-unit-7-research-four-rows-and-column-pairs-2026-12-06.md`. Read it before proposing the rows of any unit of four rows.
 - The author's categories: `authors-categories.md`, beside this page. Begun 30 November 2026. The pairs and sets of categories that head the columns, rows, sub-rows and cells of his own charts, gathered from his Deuteronomy, Exodus and Genesis charts, with a line for each unit worked out so far.
 - The collection of unit plans: `unit-plans-collection.md`, beside this page. Begun 29 November 2026 with Exodus Unit 4. It names the short commentary to read in full as the model.
 
@@ -271,5 +306,5 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are four, of Exodus Units 4 (two), 5 and 6, all units of story. The page needs several more, of different kinds of unit, and at least one of a unit of law.
+- More worked cases. There are five, of Exodus Units 4 (two), 5, 6 and 7, all units of story. The page needs several more, of different kinds of unit, and at least one of a unit of law.
 - A trial on a unit Claude has not seen.

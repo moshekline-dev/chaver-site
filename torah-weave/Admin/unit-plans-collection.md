@@ -12,7 +12,7 @@ An entry is added only when the chevruta on the unit is done and Moshe has said 
 
 ## The model
 
-The short commentary to read in full as the model of the form is the most recent one finished. At present: `torah-weave\Exodus\exodus-unit-4\exodus-unit-4-short-commentary.md`.
+The short commentary to read in full as the model of the form is the most recent one finished. At present: `torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md` (changed 7 December 2026; until then the line named Unit 4).
 
 *Note of 30 November 2026.* The Unit 4 short commentary is longer than the short form as Moshe has since defined it: "primarily the table with just the specific categories" (see `unit-plan-method.md`, "What the session leaves"). Until a finished unit replaces it as the model, read its table as the model of the form, not its prose. The first unit written in the new form is Exodus Unit 5 (draft in the plan folder).
 
@@ -21,6 +21,10 @@ The short commentary to read in full as the model of the form is the most recent
 *Note of 3 December 2026.* At his word ("Put the files in their folders. There's no reason to hold them out.") the short forms of Units 5 and 6 and their long-form material are now in the units' own folders: `torah-weave\Exodus\exodus-unit-6\exodus-unit-6-short-commentary.md` and `exodus-unit-6-long-form-material.md`; `torah-weave\Exodus\exodus-unit-5\exodus-unit-5-short-commentary.md` (draft v3) and `exodus-unit-5-long-form-material.md`. The copies in the folders are the masters from now on. From the next unit, the session puts both pieces into the unit's folder when he closes the chevruta, without waiting to be asked. Unit 5 still has no entry on this page: he has not closed its chevruta.
 
 *Note of 6 December 2026.* The work on the tables of Genesis began on this day, for the printed commentary on Genesis (Moshe: "We want to see the columns and rows clearly identified, and to see each of the intersections, each of the segments of text, described as the intersection of the concepts of the column and the row"). Genesis Unit 1 is entered below. For a Genesis unit, read its short form beside that of Exodus Unit 6 as the model: `torah-weave\Genesis\genesis-unit-1\genesis-unit-1-short-commentary.md`. The words for the two directions of a table are row and column (settled by him the same day).
+
+*Note of 7 December 2026.* Exodus Unit 7 is entered below, closed by him on this day. Its short form is the model from now on, for two things he said while it was made. Of its length: "This is about the right length that we want for the short form of the table to show how the rows and columns work." Of what the table is for: "it does not clearly show how the segments of text combine the themes of the columns and the rows. That's what the short table is supposed to do." So each cell is worded from the heading of its row and the heading of its column, in one line with its verses, and the short form is "the short summary that will appear in the beginning of the commentary". Whatever more the chevruta brings up goes into the long-form material and stays out of the table.
+
+*Note of 7 December 2026, on the tables of Genesis.* Genesis Unit 2 is entered below, closed by him on this day. On it he said what the work on a Genesis table is: "We've already done the analysis of Genesis. We want to create the format of the table to be like the format that we are working with in other books, so that it has a principle for the column, a principle for the row, and the segment showing how it is an intersection of the column and the row. The more abstract it can be, the better, and we're looking to see how we can collect the concepts of columns and rows into a catalog so that we can see which units are similar in terms of the underlying concepts that are the basis of their organization." So a Genesis unit is not analysed again. The analysis is in its commentary page. The session states one principle for the columns and one for the rows, in abstract terms said plainly, and words each segment from its row term and its column term in one line. Anything more goes into the long-form material. The model for a Genesis table is `torah-weave\Genesis\genesis-unit-2\genesis-unit-2-short-commentary.md`. The catalog is `authors-categories.md`.
 
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
@@ -73,6 +77,30 @@ What kind of thing each of these is, for setting beside other units:
 | Sub-rows | The levels of the unit again, in the opposite order (the people, Moses, YHWH) |
 | The unit as a whole | One direction from its first line to its last, inward: from the water outside to "Is YHWH among us?" |
 
+### Exodus Unit 7: Jethro, the mountain, the Ten Words (18:1–20:22)
+
+*Four rows, two columns; Rows 3 and 4 each in two sub-rows. Short form: `torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md`, with `exodus-unit-7-long-form-material.md` beside it. Closed by Moshe on 7 December 2026: "Yes, I think this is good enough now for Unit 7." The record of the chevruta, with his words and their times: `plan\exodus-commentary\exodus-unit-7-plan-RECORD-2026-12-03.md`. The first unit of four rows in the collection.*
+
+- **What the unit is.** "The revelation at Mount Sinai." It is "revelation through law", and also "the revelation of Havaya directly to the people. The two are pretty much inseparable". It is a text made for its reader: "I think we do have to see the Decalogue as being spoken directly to the reader." Israel, made a people by its calendar, becomes a nation by its legal code.
+- **The columns.** From the deity, and to the people (his words, 7 Dec). Moses stands between them. A second pair lies on the same columns: "column A is what is hidden behind the clouds and smoke ... in column B, we have the cloud and smoke, which hides from the people what takes place in column A." Each row runs across from the deity to the people.
+- **The rows.** A frame of law: Row 1 human law, which is the preparation ("There has to be a bureaucracy, a system of judgment, a court system in order for the laws to be operative"), and Row 4 divine law. Through all four rows the deity comes nearer: he is heard of, he sends word, he comes down, he speaks. (The four headings are Claude's filling-in of his "flow of hearing"; he accepted the table whole.)
+- **The four corners answer crosswise,** by his closure and chiasm marks: Jethro hears and comes (1A) and YHWH will come and bless in every place (4B); the people's matters are to be brought to the deity (1B) and Elohim speaks the words (4A).
+- **The sub-rows.** Row 3: the people made holy, then the mountain. Row 4: standing apart, then the words.
+- **The last sub-row.** "Elohim speaks to the reader": the Ten Words. YHWH speaks to the people through Moses: the altar. Elohim speaks the voice of YHWH, here as in other places.
+- **The smoke.** The places that are out of order or hard are "the author's way of creating the sense of smoke, of revelation around the unit". They all stand in Column A, and the cloud is named only in Column B. "The clearest sight is for the reader at the very end when the reader is presented with the Decalogue."
+- **Its place.** The second of Units 6–9, beside Unit 6. Jethro's judges come before the judgments of Unit 8; the law of the altar, which closes the unit, opens the one speech that holds the two units of laws after it.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | The deity's side and the human side, as a direction: from the deity, to the people, with a man between. A second pair on the same columns: what is hidden and what is seen |
+| Rows | Two sets on the same rows: a frame of law around two rows (human law, divine law), and one movement in four, the deity coming nearer |
+| What decides the rows | How near the deity is: heard of, sending word, come down, speaking |
+| Sub-rows | Row 3: the people, then the place. Row 4: distance, then the words |
+| The fourth row | Gathers the three before it |
+| The unit as a whole | Each row runs across from the deity to the people; the columns read downward run opposite ways, the word coming nearer and the people standing further off |
+
 ### Genesis Unit 1: Creation (1:1–2:3)
 
 *Three rows, two columns; Row 2 in three levels, the third in two parts. Short form: `torah-weave\Genesis\genesis-unit-1\genesis-unit-1-short-commentary.md`, with `genesis-unit-1-long-form-material.md` beside it. Closed by Moshe on 6 December 2026. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-1-plan-RECORD-2026-12-06.md`. The first Genesis unit in the form, and the first unit whose plan he had already published (*Before Chapter and Verse*, Chapter 8); the session set his concepts into the present form.*
@@ -96,6 +124,29 @@ What kind of thing each of these is, for setting beside other units:
 | A pair that holds in one row only | The one and the many, inside the six days |
 | The unit as a whole | A frame around a core; one direction from its first line to its last, from Elohim bound to the world to Elohim at rest apart from it |
 
+### Genesis Unit 2: Generations of Heaven and Earth (2:4–4:26)
+
+*Three rows, two columns; Rows 1 and 2 each in two sub-rows. Short form: `torah-weave\Genesis\genesis-unit-2\genesis-unit-2-short-commentary.md`, with `genesis-unit-2-long-form-material.md` beside it. Closed by Moshe on 7 December 2026: "That's good. Now we can go on to the next unit." The record, with his words and their times: `plan\genesis-commentary\genesis-unit-2-plan-RECORD-2026-12-06.md`. The second Genesis unit in the form.*
+
+- **The columns.** Self / other. Self is the man in relation to himself and his own place; other is the man in relation to one like him. (Claude's heads; his "Yes, this is pretty good". The words are his of this unit in *Before Chapter and Verse*: "the separation of the self from the other".)
+- **The rows.** Joined / separating / apart. The principle holds for the people and for the two names alike: the man with his place and his fellow, and YHWH with Elohim in one name; the bonds come apart, and YHWH comes apart from Elohim; people act with no deity on the stage, and the two names are spoken apart. The names stand in the table at his word: "Shouldn't we also have Havaya and Elohim as separating?"
+- **The sub-rows.** Row 1: formed, then bound. Row 2: the bond broken, then sent out.
+- **The self of Row 2.** In 2Aa the self is the man and the woman together: "earlier they are referred to as clinging together as one flesh."
+- **The segments.** Each is headed by its row term and its column term (Formed · Self; Bound · Other) and has one plain line and its verses.
+- **Its place.** The second unit of the Torah. YHWH appears for the first time, joined to Elohim, and they part.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | Self and other |
+| Rows | Stages of one process, joined / separating / apart, the same three as Genesis Unit 1 |
+| What decides the rows | Whether what was joined still holds: for the people, and for the two names |
+| Sub-rows | Two steps inside each row: formed, bound; the bond broken, sent out |
+| The unit as a whole | One direction from its first line to its last, from joined to apart |
+
+How the session went wrong, for the next Genesis unit. The first table told what happens in each segment ("You're doing summaries instead of what I asked for"). The second was bare labels ("I would like to see a little bit more content than that ... It's really obscure what you mean by self and other"). Later versions added new analysis to the table (who is on the stage in each segment, ties between segments), until he said: "We've already done the analysis of Genesis." The table he accepted has two short definitions for the columns, three for the rows, and one line in each segment.
+
 ## What the collection shows so far
 
-Three units are entered: Exodus 4 and 6, the units on the two sides of the sea, and Genesis 1 (6 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.
+Five units are entered: Exodus 4 and 6, the units on the two sides of the sea, Exodus 7 (7 December 2026), Genesis 1 (6 December 2026) and Genesis 2 (7 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.

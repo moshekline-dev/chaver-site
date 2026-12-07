@@ -15,7 +15,7 @@ Five pages, in this order (changed 29 November 2026, at the close of the chevrut
 1. `reading-the-author.md`, which stands beside this page: how the Torah's author works, where the Torah is going, and the habit of reading that Claude has to put down.
 2. This page.
 3. `unit-plans-collection.md`, which also stands beside this page: the plan of every unit finished so far, a few lines each.
-4. The most recent finished short commentary, in full, as the model of the form. The collection page names it. At present it is `torah-weave\Exodus\exodus-unit-4\exodus-unit-4-short-commentary.md`.
+4. The most recent finished short commentary, in full, as the model of the form. The collection page names it. At present it is `torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md` (changed 7 December 2026).
 5. The page prepared for the unit.
 
 Nothing else, unless Moshe points to it.
@@ -70,6 +70,8 @@ So the session leaves two pieces, kept apart:
 
 - **The short form**, for the collection of tables: the unit's table, with the categories in it (each column headed by its category, its means and how it runs; each row and sub-row by its heading; each cell named from its row and column, with its verses), and above the table a few lines only: the unit's place in the Torah (headed so; not "the step on the road", a label of Claude's that Moshe had taken out on 6 December 2026: "make sure not to use that again"), the one concept, and which families of categories the unit uses (from `authors-categories.md`). No essay. The model is `plan\exodus-commentary\exodus-unit-5-short-form-DRAFT-v3-2026-11-30.md`.
 - **The material for the long form**, beside it: whatever prose the chevruta produced, and the threads that belong to the long commentary, each pointing to its time in the record. The model is `plan\exodus-commentary\exodus-unit-5-long-form-material-2026-11-30.md`.
+
+*Changed 7 December 2026, after the chevruta on Exodus Unit 7, where the table grew with every turn until he said: "I think that this is too complicated, what we have in front of us ... The material will be used in the long commentary. However, we do want to limit ourselves at this point to creating the short summary that will appear in the beginning of the commentary."* Two things follow, in his words. The length: one line and its verses in each cell is "about the right length that we want for the short form of the table to show how the rows and columns work." What the table is for: to "clearly show how the segments of text combine the themes of the columns and the rows. That's what the short table is supposed to do." So each cell is worded from the heading of its row and the heading of its column, and a cell that only names what happens in it has not done its work. Whatever more the chevruta brings up is written into the long-form material in the same turn and is kept out of the table.
 
 What follows was written before this change, and is read with it.
 
