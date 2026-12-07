@@ -48,11 +48,11 @@ What the chevruta is for, in his words at the close of Exodus Unit 4 (29 Nov 202
 
 A concept is not tested by whether the unit's words state it. By his own account the concepts of a unit's rows and columns are not in its words at all. A concept is weighed by how much of the unit it holds together without forcing. Claude disagrees by offering a concept that holds more, never by pointing to a word that is missing. Shared words are looked at last, to place the lines exactly.
 
-Reading outside the unit only where he points. Thinking is not kept inside the unit: the Torah is one composition, and a unit's concept is usually plain once one asks which step on the Torah's road it is. One question in a turn. What he says is his thinking at that moment. Claude's own readings are marked as its own.
+Reading outside the unit only where he points. Thinking is not kept inside the unit: the Torah is one composition, and a unit's concept is usually plain once one asks where it stands in the Torah's plan. One question in a turn. What he says is his thinking at that moment. Claude's own readings are marked as its own.
 
 What is worked out, in the order of section 5 of `reading-the-author.md`:
 
-1. Which step on the road of the Torah this unit is.
+1. The unit's place in the Torah.
 2. Its shape, seen whole: rows, columns, a frame if there is one, the middle.
 3. What the unit does, as one concept.
 4. The columns: the pair of concepts they represent.
@@ -68,7 +68,7 @@ What is worked out, in the order of section 5 of `reading-the-author.md`:
 
 So the session leaves two pieces, kept apart:
 
-- **The short form**, for the collection of tables: the unit's table, with the categories in it (each column headed by its category, its means and how it runs; each row and sub-row by its heading; each cell named from its row and column, with its verses), and above the table a few lines only: the step on the road, the one concept, and which families of categories the unit uses (from `authors-categories.md`). No essay. The model is `plan\exodus-commentary\exodus-unit-5-short-form-DRAFT-v3-2026-11-30.md`.
+- **The short form**, for the collection of tables: the unit's table, with the categories in it (each column headed by its category, its means and how it runs; each row and sub-row by its heading; each cell named from its row and column, with its verses), and above the table a few lines only: the unit's place in the Torah (headed so; not "the step on the road", a label of Claude's that Moshe had taken out on 6 December 2026: "make sure not to use that again"), the one concept, and which families of categories the unit uses (from `authors-categories.md`). No essay. The model is `plan\exodus-commentary\exodus-unit-5-short-form-DRAFT-v3-2026-11-30.md`.
 - **The material for the long form**, beside it: whatever prose the chevruta produced, and the threads that belong to the long commentary, each pointing to its time in the record. The model is `plan\exodus-commentary\exodus-unit-5-long-form-material-2026-11-30.md`.
 
 What follows was written before this change, and is read with it.

@@ -4,7 +4,7 @@
 
 *Genesis 1:1–2:3 | Short form*
 
-**The step on the road.** The first unit of the Torah. Elohim alone is on the stage: the name stands thirty-five times, in every segment but 3A, and YHWH is not named. The unit ends with the seventh day made holy (2:3), the first thing in the Torah to be made holy. The next verse (2:4) is the first to name YHWH.
+**The unit's place in the Torah.** The first unit of the Torah. Elohim alone is on the stage: the name stands thirty-five times, in every segment but 3A, and YHWH is not named. The unit ends with the seventh day made holy (2:3), the first thing in the Torah to be made holy. The next verse (2:4) is the first to name YHWH.
 
 **The one concept.** Elohim brings a world to be and separates from it. Before the days he and the world are bound together; through the six days he separates from it step by step; after the days the world stands finished without him and he rests apart from it. The separation ends in holiness. In Moshe's words: "Creation is not so much about the production of new entities, as about the withdrawal of Elohim from control of these entities", and "holiness is the goal of creation".
 

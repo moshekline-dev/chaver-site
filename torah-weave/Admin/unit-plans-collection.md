@@ -38,7 +38,7 @@ The short commentary to read in full as the model of the form is the most recent
 - **The sub-rows.** Row 1: the Passover in Egypt, then the Passover for the generations; they are the heads of Rows 2 and 3. Row 2: what YHWH does, who leaves, the dough. Row 3: the whole people, the congregation, the sons, the firstborn, "a progression from the inclusive community going down to individuals".
 - **The whole.** One descent, from YHWH's will at the top to one person's hand and eyes at the bottom. His word for it is histalshalut.
 - **What passes through all three rows.** The firstborn, the unleavened bread, the time and the sign. Each is first willed, then happens, then belongs to the nation.
-- **Its place.** The last of the four units in Egypt, beside Unit 3, with which it shares the ten plagues. The step on the Torah's road at which the family of Genesis becomes a nation.
+- **Its place.** The last of the four units in Egypt, beside Unit 3, with which it shares the ten plagues. The point in the Torah's plan at which the family of Genesis becomes a nation.
 
 What kind of thing each of these is, for setting beside other units:
 

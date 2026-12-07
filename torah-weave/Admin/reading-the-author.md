@@ -4,6 +4,8 @@
 
 *Kept in `torah-weave\Admin\` of the chaver-site repo, beside `unit-plan-method.md`. Written 29 November 2026 by Claude from Moshe's teaching, after the first unit-plan chat went wrong. He accepted it that day as a start: "I think this is a pretty good way to start. And if we run into questions or problems along the way, we can make changes." It is read whole at the start of every chat that works on a unit's plan. Sections 3 to 5 rest on the text of* Before Chapter and Verse *(read in the copy without the Torah's text, "The Esoteric Woven Torah", 2022) and on the essay "The Sixth Book of the Torah" (the source copy of July 2026). Where the words are Moshe's they are in quotation marks. Everything else is Claude's attempt to say what he has taught, and is open to correction.*
 
+*A caution about a word of Claude's own. Earlier copies of this page called the Torah's plan "the road" and asked of each unit "which step on the road is this?", and the short forms carried the heading "The step on the road". The label was Claude's, not his. Moshe, 6 December 2026: "Why are you using language of a step on the road?", and, when it was taken out: "Yes, make sure not to use that again." The heading in a short form is "The unit's place in the Torah". His own words for the thing are "the general plan of where the Torah is going".*
+
 *Two cautions for whoever reads this page. The Sixth Book is for our own understanding and has no place in the commentary, not even as a pointer (Moshe, 14 Oct 2026). And his books use words that the commentary does not: the commentary says "the deity", never "God", and does not call the woven reading secret or hidden.*
 
 ---
@@ -61,7 +63,7 @@ They are one deity under two names, as Jacob and Israel are one man: "This is no
 - **YHWH** first appears joined to Elohim in the garden and is separated from him as Eve is from the man. He is above. He sees the heart, speaks to himself, and comes down. He works with people, never alone: the second tablets, which Moses carves and he writes; the tabernacle, which the people build to his pattern. His mark is holiness, and it comes from outside, as a garment or a commandment: "Elohim works from the inside out. YHWH works from the outside in." His structures add a middle to Elohim's pairs: one, dialogue, many. "YHWH is never at a pole. YHWH is always between."
 - **Holiness** is the thread to follow. Elohim hallows the seventh day, and at once the name YHWH appears. Holiness is then absent from all of Genesis. It returns at the bush, and it is said of YHWH for the first time at the sea. In the land it takes the form of restraint within nature: the fruit left for three years, the corner of the field, the seventh year.
 
-### The road, book by book
+### The plan, book by book
 
 **Genesis 1–11, four units: the two names are set out.** Elohim alone creates. YHWH appears joined to him in the garden, and they part. The flood shows each at work beside the other. At Babel YHWH acts alone for the first time, and mankind becomes many nations. "The rest of the Torah describes how YHWH develops a unique relationship with one of these nations."
 
@@ -91,7 +93,7 @@ Of the difference between the two ends he writes: individuals are grounded in th
 
 ### Why this comes before any unit
 
-"A divine plan precedes the events which determine history. ... The deity is like an author, working from an outline, developing characters according to the needs of the plot." Each unit is a step in that outline. Its concept is usually plain once one asks which step it is.
+"A divine plan precedes the events which determine history. ... The deity is like an author, working from an outline, developing characters according to the needs of the plot." Each unit is a step in that outline. Its concept is usually plain once one asks where it stands in that outline.
 
 ## 4. The author's habits
 
@@ -134,7 +136,7 @@ From his charts (the full review is `plan\commentary\charts-review-FIRST-READING
 
 *These are Claude's working tools. They change as the collection grows.*
 
-1. **Which step on the road is this?** Its book, its place on the book's map, what stands before and beside it, who is on the stage.
+1. **What is the unit's place in the Torah?** Its book, its place on the book's map, what stands before and beside it, who is on the stage.
 2. **What is its shape?** Look at the whole table before any part: how many rows and columns, whether the first and last rows stand apart as a frame, where the middle is. "The structure provides M's guide to reading the Unit."
 3. **What is the one thing this unit does?** Say it as a concept. It is right if it holds the parts together without forcing.
 4. **What pair of concepts do the columns represent?** With three columns, the outer two first and then the middle.
@@ -165,7 +167,7 @@ Moshe: "The beginning of a calendar, a brand new calendar, the first time that t
 
 **What the right move was.** Take the concept as the trunk and ask what grows from it. A nation being born needs a time of its own, an event the time is counted from, and a way of remaining the nation that was born that night. Those are the three rows, as his chart of 2008 already had them: before leaving, leaving, the day after. The first and last rows are speech about the night and the middle row is the night itself, a frame around a core.
 
-**What Claude should have known.** He had written it twice. The Sixth Book: "The initiation of the national calendar marks the initiation of the nation." *Before Chapter and Verse*: the nation "is founded on the acceptance of a common deity and calendar." A session that had read section 3 of this page would have recognised the concept when he said it, and would have known which step on the road this unit is: the family of Genesis becomes the nation, at the opening of YHWH's new creation, straight after the signs have taken the old one apart.
+**What Claude should have known.** He had written it twice. The Sixth Book: "The initiation of the national calendar marks the initiation of the nation." *Before Chapter and Verse*: the nation "is founded on the acceptance of a common deity and calendar." A session that had read section 3 of this page would have recognised the concept when he said it, and would have known where this unit stands in the Torah's plan: the family of Genesis becomes the nation, at the opening of YHWH's new creation, straight after the signs have taken the old one apart.
 
 ## 7a. A second worked case: Exodus Unit 4, the afternoon of 29 November 2026
 
@@ -266,7 +268,7 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 
 ## 9. What is not in this page yet
 
-- His closer correction of section 3. He read it on 29 November 2026 and said the road is "a pretty good way to start".
+- His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
 - More worked cases. There are four, of Exodus Units 4 (two), 5 and 6, all units of story. The page needs several more, of different kinds of unit, and at least one of a unit of law.

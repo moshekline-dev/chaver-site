@@ -4,7 +4,7 @@
 
 *Exodus 13:17–15:21 | Short form*
 
-**The step on the road.** Between the four units in Egypt and the four units of the road and the mountain. With the covenant (Unit 10) and the tablets (Unit 15) it makes the middle column of the map of Exodus; of the three, the sea divides. It is the last unit in which Elohim and YHWH are shown apart: Elohim on the stage only at the opening (13:17–18), YHWH alone from then on.
+**The unit's place in the Torah.** Between the four units in Egypt and the four units of the road and the mountain. With the covenant (Unit 10) and the tablets (Unit 15) it makes the middle column of the map of Exodus; of the three, the sea divides. It is the last unit in which Elohim and YHWH are shown apart: Elohim on the stage only at the opening (13:17–18), YHWH alone from then on.
 
 **The one concept.** The sea divides Israel from Egypt. The unit moves from the deity speaking only to himself ("for Elohim said", 13:17) to the people singing to YHWH ("Sing to YHWH", 15:21): from Pharaoh's rule to "YHWH shall reign for ever and ever" (15:18), before the law is given.
 

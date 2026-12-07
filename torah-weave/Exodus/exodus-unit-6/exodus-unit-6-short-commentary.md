@@ -4,7 +4,7 @@
 
 *Exodus 15:22–17:16 | Short form*
 
-**The step on the road.** The first unit after the sea, and the first of the four units of the road and the mountain (Units 6–9). YHWH alone is on the stage: the word אלהים stands three times in the unit (15:26; 16:12; 17:9), each time joined to another word or in a character's mouth, so the name Elohim does not appear. The unit sets the first "statute and ordinance" of Units 6–9 (15:25) and holds the first Sabbath named in the Torah (16:23).
+**The unit's place in the Torah.** The first unit after the sea, and the first of the four units of the road and the mountain (Units 6–9). YHWH alone is on the stage: the word אלהים stands three times in the unit (15:26; 16:12; 17:9), each time joined to another word or in a character's mouth, so the name Elohim does not appear. The unit sets the first "statute and ordinance" of Units 6–9 (15:25) and holds the first Sabbath named in the Torah (16:23).
 
 **The one concept.** Stages of revelation, seen from the perspective of the people and from the perspective of YHWH. The stages go inward: from the world outside the people, through time, to the person. The unit ends with the people asking "Is YHWH among us or not?" (17:7) and learning that he is present among them through leaders who hold authority from him. It is a first form of YHWH's dwelling among the people, which is the subject of Exodus as a whole, and of Units 6–9, where it is brought about through law.
 
