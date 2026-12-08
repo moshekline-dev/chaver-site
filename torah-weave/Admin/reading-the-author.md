@@ -332,6 +332,23 @@ From that Claude asked whether the middle of the court is where Unit 8's cases c
 - Claude sent the middle of Row 4 to Unit 8 on the strength of its form and its ox and ass. He looked at what the whole row is about.
 - The details of such a tie belong to the long-form material. When he says the short form does not need them, close the unit; do not ask the next question.
 
+## 7g. An eighth worked case: Exodus Unit 10, 8 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-10-plan-RECORD-2026-12-08.md`. Beside it are the three tables Claude proposed and the page that gathers everything found on the unit, `exodus-unit-10-COLLECTED-SOURCES-2026-12-08.md`. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-10\`. It is the first unit in the collection of three rows by three columns, with a centre cell that is also the centre of its book.
+
+**What happened.** The opening message named two older readings of his, the draft of *Before Chapter and Verse* of 2018 and his outline of 2008, and said to read nothing else unless he pointed to it. Claude read them, made the prepared page and proposed a table. The rows were his of 2008: "the nation, the leaders, Moses". For the columns Claude took a line of the same outline, "The axis between 'people oriented'- the blood on the people, and 'God oriented'- blood on the altar", as their headings. He asked: "I have written about this unit. Have you read the things that I've written about it?" Claude had not. He said: "Read everything you can find on the unit that I published, or from discussions, from chats that we've had, or any place you have information, because we want to collect that for the larger commentary, even though we might not need it right now for the smaller chart."
+
+The search found his own headings for the columns. In a chat of September 2025, asked whether all three columns show degrees: "good question. all three columns. column א from the human perspective, Moses is the מלך of 1א. 2 and 3 are further developments of human leadership. column ב is the conceptual middle where the human meets the divine, with the center point being the covenant on the book". In a chat of 12 October 2026, of the cell Claude could not place: "You missed it. The people see the work of the deity through nature", and "That reinforces the left colum as turned to the deity". It found a transcript of his class on the unit from 2011 in the Research folder, which no chat had read. And it showed that the 2008 line about the axis, which the first table had used, stands in his outline of 2019 under the book's "God-oriented column and human oriented column": it names the unit's place in the book, not its columns. The table was made again from his headings. Claude's resistance, that the one sent before the nation in 1A is not Moses by name, he answered: "In Unit 15, the people asked to make a molten image when Moses has disappeared, saying, 'Who will go before us now?' ... so it's not difficult to see him as the actual Malach." Then: "Okay, I think this is a good basis for 10".
+
+**What this case teaches.**
+
+- Gather everything he has written or said on a unit before proposing its table: his books and drafts, the book's introduction on the site, his outlines, transcripts of his classes, the past chats (searched by the unit's subject) and the study files. Put it on a page of its own. A list in an opening message says where to start, not all there is; and when he asks whether you have read his writing, the answer has to be yes.
+- His answers in earlier chats are his headings, even when they were given in a reply of one line.
+- Before using a line of his as a heading, look at where it stands in its source. The same words can describe a unit's place in the book rather than the unit's own columns.
+- A pair can run both ways in one unit. His published introduction sets the people's side and YHWH's side down the rows of Unit 10, and his headings set them across the columns.
+- A figure in one unit can be named from another unit's words: the messenger who goes before the people (23:20) from "make us a deity who will go before us, for this Moses ..." (32:1). Bring the textual ground, and say where it is thinner: "the man of the deity" is said of Moses in Deuteronomy 33:1, Moses' own retelling; "he sent a messenger and brought us out of Egypt" (Num 20:16) is nearer.
+- What worked from Claude's side: answering his question honestly, in words, before any search; the page of everything gathered; the transcript of 2011, with his reading of the rows as earth, between heaven and earth, and heaven, and of the centre cell as framed on all sides.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -350,5 +367,5 @@ From that Claude asked whether the middle of the court is where Unit 8's cases c
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are seven, of Exodus Units 4 (two), 5, 6 and 7, units of story, and Units 8 and 9, the two units of law. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
+- More worked cases. There are eight, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, and Unit 10, the covenant at the middle of the book. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
 - A trial on a unit Claude has not seen.
