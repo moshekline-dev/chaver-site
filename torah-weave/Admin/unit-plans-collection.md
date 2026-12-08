@@ -12,7 +12,7 @@ An entry is added only when the chevruta on the unit is done and Moshe has said 
 
 ## The model
 
-The short commentary to read in full as the model of the form is the most recent one finished. At present: `torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md` (changed 7 December 2026; until then the line named Unit 4).
+The short commentary to read in full as the model of the form is the most recent one finished. At present: `torah-weave\Exodus\exodus-unit-10\exodus-unit-10-short-commentary.md` (changed 8 December 2026, when Unit 10 was closed; before it Unit 9, Unit 8, Unit 7, and at first Unit 4). Unit 10 is a unit of story in three rows and three columns, with a centre cell. For a unit of law, read the short form of Unit 9 beside it (`torah-weave\Exodus\exodus-unit-9\exodus-unit-9-short-commentary.md`); for a unit of four rows, that of Unit 7 (`torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md`).
 
 *Note of 30 November 2026.* The Unit 4 short commentary is longer than the short form as Moshe has since defined it: "primarily the table with just the specific categories" (see `unit-plan-method.md`, "What the session leaves"). Until a finished unit replaces it as the model, read its table as the model of the form, not its prose. The first unit written in the new form is Exodus Unit 5 (draft in the plan folder).
 
@@ -25,6 +25,10 @@ The short commentary to read in full as the model of the form is the most recent
 *Note of 7 December 2026.* Exodus Unit 7 is entered below, closed by him on this day. Its short form is the model from now on, for two things he said while it was made. Of its length: "This is about the right length that we want for the short form of the table to show how the rows and columns work." Of what the table is for: "it does not clearly show how the segments of text combine the themes of the columns and the rows. That's what the short table is supposed to do." So each cell is worded from the heading of its row and the heading of its column, in one line with its verses, and the short form is "the short summary that will appear in the beginning of the commentary". Whatever more the chevruta brings up goes into the long-form material and stays out of the table.
 
 *Note of 7 December 2026, on the tables of Genesis.* Genesis Unit 2 is entered below, closed by him on this day. On it he said what the work on a Genesis table is: "We've already done the analysis of Genesis. We want to create the format of the table to be like the format that we are working with in other books, so that it has a principle for the column, a principle for the row, and the segment showing how it is an intersection of the column and the row. The more abstract it can be, the better, and we're looking to see how we can collect the concepts of columns and rows into a catalog so that we can see which units are similar in terms of the underlying concepts that are the basis of their organization." So a Genesis unit is not analysed again. The analysis is in its commentary page. The session states one principle for the columns and one for the rows, in abstract terms said plainly, and words each segment from its row term and its column term in one line. Anything more goes into the long-form material. The model for a Genesis table is `torah-weave\Genesis\genesis-unit-2\genesis-unit-2-short-commentary.md`. The catalog is `authors-categories.md`.
+
+*Note of 7 December 2026, on Genesis Unit 3.* Genesis Unit 3 is entered below, closed by him on this day. It is the first Genesis unit in the form whose table has divisions inside most of its rows, and a frame inside a frame. When the next Genesis unit has either, read its short form beside that of Genesis Unit 2: `torah-weave\Genesis\genesis-unit-3\genesis-unit-3-short-commentary.md`. Before the first table of a unit is shown, check the divisions of every row against the unit's text page on the site. The tool `unit_facts.py` printed Row 5 of this unit as one piece, and Claude's first table left out every division; he had to point to them twice.
+
+*Note of 8 December 2026, on Exodus Unit 10.* Before the table of a unit is proposed, everything he has written or said on it is gathered: his books and drafts, the introduction on the site, his outlines, transcripts of his classes, the past chats and the study files. The list in an opening message says where to start, not all there is. On Unit 10 the first table was made from two older charts; he asked, "I have written about this unit. Have you read the things that I've written about it?", and then: "Read everything you can find on the unit that I published, or from discussions, from chats that we've had, or any place you have information, because we want to collect that for the larger commentary, even though we might not need it right now for the smaller chart." His own headings for the columns were found in a chat of September 2025 and a chat of 12 October 2026. The gathering is kept as a page of its own in the plan folder (for Unit 10, `exodus-commentary\exodus-unit-10-COLLECTED-SOURCES-2026-12-08.md`).
 
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
@@ -101,6 +105,75 @@ What kind of thing each of these is, for setting beside other units:
 | The fourth row | Gathers the three before it |
 | The unit as a whole | Each row runs across from the deity to the people; the columns read downward run opposite ways, the word coming nearer and the people standing further off |
 
+### Exodus Unit 8: The cases (21:1–22:16)
+
+*Five rows, two columns; every row in two lines. Short form: `torah-weave\Exodus\exodus-unit-8\exodus-unit-8-short-commentary.md`, with `exodus-unit-8-long-form-material.md` beside it. Closed by Moshe on 7 December 2026: "This is good enough. Let's move on." The record of the chevruta, with his words and their times: `plan\exodus-commentary\exodus-unit-8-plan-RECORD-2026-12-07.md`. The first unit of law in the collection, and the first unit of five rows. Its table and its row headings were already his (2022; on the site since 23 November 2026); the session set them into the present form, and the chevruta was on the columns.*
+
+- **What the unit is.** The law of damage between one person and another: "the torts as the law of damage", "pointing to individuals". "A highly formatted, organized book where we don't even have to see Havaya at all".
+- **The table.** His of 2022: ten pairs of cases, each pair across the two columns, two pairs to a row. The text does not write them in that order: "this unit was also deconstructed in a unique way that forces the scholar to arrange the seven row structure to see that it is actually five paired rows."
+- **The columns.** Direct and indirect (his, 7 Dec: "Try concepts like direct and indirect for A and B"), the pair of his chart of Deuteronomy Unit III, the Decalogue. In Column A the harm is by a man's own hand, with nothing between. In Column B something stands between: another person, a word, a sale, a part, a thing.
+- **Two readings of his that show how the pair is meant.** "The pit is dug by his own hand, and the animal dies inside it." And of the thief struck down while breaking in: "There's the second half of the thief, which is indirect. It has to do with whether the sun is shining or not."
+- **The rows.** His headings of 2022: power over another's life; strife between persons; a man and his living property, his slave and his ox; harm to another's property; another's property handed over to him. A frame (Rows 1 and 5, joined by his closure marks) around three steps "between the poles". The first five pairs are between persons and the last five about property; the turn is inside Row 3.
+- **The two lines of each row.** Inside, then outside: "This inside-outside relationship is the same as in Deut 8."
+- **The cells.** Each is a case, worded from its row and its column: "Strife with father or mother, direct: a blow" / "Strife with father or mother, indirect: a curse".
+- **Its place.** The third of Units 6–9, below Unit 6 and beside Unit 9, the other half of the Covenant Code. Jethro's judges in Unit 7 come before these judgments. His article in JBL (2025) is the plan of Unit 9, not of this unit.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | Direct and indirect: by his own hand with nothing between, and by way of something between |
+| Rows | A frame around three steps; a scale from person to property, with a man's living property in the middle |
+| What decides the rows | What of another's is at stake: his life, his body, the slave and the ox, his property, his property left in another's hands |
+| Sub-rows | The same two in every row: inside, then outside |
+| The unit as a whole | One direction from its first line to its last, from another's life to another's goods; the text itself is written in another order, and the reader puts the rows together |
+
+### Exodus Unit 9: The last laws: the stranger, the court, the year (22:17–23:19)
+
+*Five rows, three columns; Row 3 in two lines and Row 4 in two (the persons of the court; the balance). Short form: `torah-weave\Exodus\exodus-unit-9\exodus-unit-9-short-commentary.md`, with `exodus-unit-9-long-form-material.md` beside it. Closed by Moshe on 8 December 2026: "We don't need all of those details for the short form of the summary. Let's get it done and go on." The record of the chevruta, with his words and their times: `plan\exodus-commentary\exodus-unit-9-plan-RECORD-2026-12-07.md`. The second unit of law in the collection, and the first whose whole plan, rows and columns, was already published: his article with Paul Hocking in JBL (2025). The session set the article into the present form.*
+
+- **What the unit is.** "A picture of a state … the state of Havayah's people", with YHWH "as an element within the state, because he appears in the first person". From the article: "a process of 'socialization,' or 'nation-building'".
+- **The columns.** From the article: mundane (earthly-oriented, immanent) / the conceptual middle between the mundane and the divine / divine (YHWH-oriented, transcendent). The lawgiver's "I" is in no cell of the first column and in every cell of the third from Row 2 down.
+- **The rows.** From the article: outsiders; the disenfranchised; societal authority; the justice system; YHWH's nation. Rows 1 and 5 are a frame; Rows 2 to 4 are "three stages of socialization".
+- **The sub-rows.** Row 3: the general law, then the specific one. Row 4: the persons of the court (witnesses, adversaries, judges), then the balance.
+- **Row 4 and Unit 7.** All of Row 4 is about courts, so all of it has to do with Unit 7, Jethro's court; and with the fourth pair of the Decalogue (his, 8 Dec).
+- **The Hebrew.** The first table was worded from the English of the article. He: "You must look at the original Hebrew every time … You cannot work with a text without seeing it in its source." Read in the Hebrew, eight cells changed.
+- **Its place.** The last of Units 6–9, below Unit 7 and beside Unit 8, the other half of the Covenant Code. Unit 8 goes down from a person's life to his goods; Unit 9 goes up from the outsider to the nation.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | The scale of immanent and transcendent laid across, with a middle between: mundane / between / divine (as in Exodus 5) |
+| Rows | A frame around three stages; a process by which a people becomes a nation |
+| What decides the rows | Whom the people stand toward: outsiders, the weak, those in authority, one another in court, and as a nation in its own time |
+| Sub-rows | Row 3: general, then specific. Row 4: the persons of the court, then the balance |
+| A row that answers to another unit | Row 4, the court, to Jethro's court in Unit 7 and to the fourth pair of the Ten Words |
+| The unit as a whole | One direction from its first line to its last, from those shut out to the nation before YHWH; its two middle rings joined crosswise |
+
+### Exodus Unit 10: The covenant (23:20–24:18)
+
+*Three rows, three columns; a centre cell. Short form: `torah-weave\Exodus\exodus-unit-10\exodus-unit-10-short-commentary.md`, with `exodus-unit-10-long-form-material.md` beside it. Closed by Moshe on 8 December 2026: "Okay, I think this is a good basis for 10". The record of the chevruta, with his words and their times: `plan\exodus-commentary\exodus-unit-10-plan-RECORD-2026-12-08.md`; everything found on the unit: `plan\exodus-commentary\exodus-unit-10-COLLECTED-SOURCES-2026-12-08.md`. The first unit of three rows by three columns in the collection with a centre cell that is also the centre of its book; one of the three units that stand alone in Exodus.*
+
+- **What the unit is.** The covenant between YHWH and the people: "the center is a covenant--the joining of the separate" (14 Oct 2026). It stands at the middle of the book: "10 ties together books" (14 Oct 2026).
+- **The columns.** His, from earlier chats: A "from the human perspective", human leadership growing from row to row (September 2025); B "the conceptual middle where the human meets the divine, with the center point being the covenant on the book" (September 2025); C "turned to the deity" (12 October 2026), each level seeing the deity in its degree: the nation "the work of the deity through nature", the leaders the deity of Israel, Moses the cloud.
+- **The rows.** "Three levels, from bottom up: the nation, the leaders, Moses" (2008); three levels of the mountain, "each of them is granted a different degree of divine vision" (2018). In his class of 2011: earth, between heaven and earth, heaven, after the days of creation.
+- **Column A read down.** Moses' leadership: the one sent before the nation, whom he reads as Moses ("it's not difficult to see him as the actual Malach", 8 Dec 2026, from "make us a deity who will go before us", 32:1); Moses with Aaron, his sons and the seventy; Moses with Joshua.
+- **The centre.** 2B, the centre of the unit and of the book: the book of the covenant read between the two halves of the blood, the altar's and the people's. In 2011 he saw it framed on all sides, where 1B and 3B each join their own row.
+- **The same pair both ways.** His published introduction puts the people's side, between, and YHWH's side down the unit's rows (the road, the covenant made, the glory on the mountain); his headings put the same pair across the columns.
+- **Its place.** The middle one of the three units that stand alone (the sea divides, the tablets connect, the covenant joins). Its first row ends the one speech that began with the law of the altar (20:18); its last row takes Moses up the mountain, where the plan of the tabernacle is given (25:1).
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | The human side and the deity's side, with a middle where they meet: from the human perspective / where the human meets the divine / turned to the deity |
+| Rows | Levels from below to above, the levels of the mountain: the nation, the leaders, Moses; earth, between, heaven |
+| What decides the rows | How near each company comes, and in what degree each sees the deity |
+| Sub-rows | None |
+| The same pair both ways | Down the rows (the people's road, the covenant, the glory) and across the columns |
+| The unit as a whole | A centre framed on all sides, at the centre of its book |
+
 ### Genesis Unit 1: Creation (1:1–2:3)
 
 *Three rows, two columns; Row 2 in three levels, the third in two parts. Short form: `torah-weave\Genesis\genesis-unit-1\genesis-unit-1-short-commentary.md`, with `genesis-unit-1-long-form-material.md` beside it. Closed by Moshe on 6 December 2026. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-1-plan-RECORD-2026-12-06.md`. The first Genesis unit in the form, and the first unit whose plan he had already published (*Before Chapter and Verse*, Chapter 8); the session set his concepts into the present form.*
@@ -147,6 +220,29 @@ What kind of thing each of these is, for setting beside other units:
 
 How the session went wrong, for the next Genesis unit. The first table told what happens in each segment ("You're doing summaries instead of what I asked for"). The second was bare labels ("I would like to see a little bit more content than that ... It's really obscure what you mean by self and other"). Later versions added new analysis to the table (who is on the stage in each segment, ties between segments), until he said: "We've already done the analysis of Genesis." The table he accepted has two short definitions for the columns, three for the rows, and one line in each segment.
 
+### Genesis Unit 3: Book of Generations of Adam (5:1–10:32)
+
+*Six rows, two columns; Rows 1 and 4 each in three parts, Rows 3 and 5 each in two. Short form: `torah-weave\Genesis\genesis-unit-3\genesis-unit-3-short-commentary.md`, with `genesis-unit-3-long-form-material.md` beside it. Closed by Moshe on 7 December 2026: "Yes, it's good. I think we can record this." The record, with his words and their times: `plan\genesis-commentary\genesis-unit-3-plan-RECORD-2026-12-07.md`. The third Genesis unit in the form, and the first unit of six rows in the collection.*
+
+- **The columns.** Individual / collective. Individual is one man: one son named in each generation, and at the end Noah. Collective is all together: mankind, all flesh, the whole earth, the nations. (The pair is from the unit's commentary page, which has a section on it and did not use it in its table. The wording is Claude's.)
+- **The rows.** Three rings, each with a row before and a row after. Rows 1 and 6, generations, are the frame. Rows 2 and 5, the word of the deity, are a frame inside it: a command before and a promise after. Rows 3 and 4, the flood, are the core: the waters come, and pass.
+- **The divisions.** Row 1: Adam; from Adam to Noah; Noah. Row 3: the waters come; going in. Row 4: the waters over the earth; the waters lessen; land. Row 5: be fruitful; not again. Each head is taken from the phrases he has marked across that division.
+- **The collective of Row 4.** By then no collective of the living is left, so what stands across from the one man and the one ark is the earth itself: the ark at rest on one mountain, and the whole earth dry. In the first two divisions of Row 4 the pair is at its weakest; he accepted the table whole and did not speak to this.
+- **The segments.** Each is headed by its row term (or the head of its division) and its column term, and has one plain line and its verses.
+- **Its place.** The third unit of the Torah, and the third of the three units that open with the verb "create". The two names act apart, side by side.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | The one and the many, as individual and collective |
+| Rows | A frame around a frame around a core: three rings, each with a row before and a row after |
+| What decides the rows | How near the row stands to the flood: the peopling of the earth, the deity's word, the waters |
+| Sub-rows | Row 1: the first man, the line, the last man. Row 3: the waters, then the going in. Row 4: three stages of the waters going down. Row 5: the blessing, then the promise |
+| The unit as a whole | In to a centre and out again; by his marks the two outer rings are tied crosswise and the core straight down |
+
+How the session went, for the next Genesis unit. The first table held to the size he asked for, but it showed every row as one piece. He: "There's a third division and 4 that you missed." He then pasted Row 5 in its two divisions. The second table carried all the divisions, each with a head from his marked phrases, and he accepted it. One question of Claude's, whether individual and collective hold in Row 4, he did not answer in words; it was not asked again.
+
 ## What the collection shows so far
 
-Five units are entered: Exodus 4 and 6, the units on the two sides of the sea, Exodus 7 (7 December 2026), Genesis 1 (6 December 2026) and Genesis 2 (7 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.
+Nine units are entered: Exodus 4 and 6, the units on the two sides of the sea, Exodus 7 (7 December 2026), Exodus 8 and 9, the two units of law (7 and 8 December 2026), Exodus 10, the covenant (8 December 2026), Genesis 1 (6 December 2026), Genesis 2 (7 December 2026) and Genesis 3 (7 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.

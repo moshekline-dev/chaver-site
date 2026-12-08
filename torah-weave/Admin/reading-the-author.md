@@ -153,6 +153,7 @@ From his charts (the full review is `plan\commentary\charts-review-FIRST-READING
 - Claude comes to a unit having read this page, and **proposes the whole plan first**, as a student does. Moshe corrects it. The correction is written into the collection as a worked case.
 - What Moshe says in chevruta is his thinking at that moment, not a ruling. Claude weighs it, and brings its own readings, marked as its own.
 - One question in a turn, in plain English.
+- The Hebrew, every time. Moshe, 7 December 2026: "You must look at the original Hebrew every time ... You cannot work with a text without seeing it in its source. It exists very clearly in my computer in many different formats, and you can find it there easily." Said when Claude worded the cells of Exodus Unit 9 from the English of his own article. Whatever plan or article is in hand, every cell is read in its Hebrew before it is worded. The page prepared for a unit prints the Hebrew of every cell.
 - The plan is the skeleton the author worked from, not a summary of the unit: "the skeleton concepts that the author was using in order to put together the full picture before adding the flesh of the content of the unit." (29 Nov 2026)
 
 ## 7. A worked case: Exodus Unit 4, 29 November 2026
@@ -288,6 +289,49 @@ Cut down to one line a cell, the table was the right length, "However, it does n
 - What he brings from another reader is weighed like anything else: take what holds against the unit's table and his own words, and say plainly what does not and why.
 - What worked from Claude's side: finding that every place he listed as out of order stands in one column and the cloud is named only in the other; that standing is said only of the people, further off in each row; and that his marks across the rows already join the warning from above to the fear below.
 
+## 7e. A sixth worked case: Exodus Unit 8, 7 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-8-plan-RECORD-2026-12-07.md`. Beside it are the four tables Claude proposed. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-8\`. It is the first unit of law worked out, and the first whose table and row headings were already his before the chat began. It was closed in four turns.
+
+**What happened.** The opening message named his article in JBL as the published plan of the unit. Read whole, the article is the plan of Unit 9; of Unit 8 it has one sentence. Claude said so and started from his own plan of Unit 8, the table of 2022, whose five row headings and whose inside and outside were on the prepared page with their dates. So the rows and the sub-rows were his from the first proposal, and only the columns were open.
+
+For the columns Claude counted words. Every "sell" and every "in place of" stands in Column B; every word of clearing and condemning, and the judges, in Column A. From that it headed the columns "guilty or clear" and "one in place of another", and said plainly that four cells did not fit. He answered in one line: "Try concepts like direct and indirect for A and B." The pair is the heading of his chart of Deuteronomy Unit III, the Decalogue, which the opening message had said to read "above all". Claude had read it, had tried the pair before proposing, and had set it aside because two lines seemed to fail it.
+
+With his pair every cell could be worded. Claude brought one resistance: to leave a pit open is the least direct act in the unit, and it stands in the direct column. He: "The pit is dug by his own hand, and the animal dies inside it." Claude then read the thief beside it by the theft alone. He: "There's the second half of the thief, which is indirect. It has to do with whether the sun is shining or not." And then: "This is good enough. Let's move on."
+
+**What this case teaches.**
+
+- Check what a source covers before starting from it, and say at once what was found. The plan of a unit may be in another place than the one named.
+- When his plan of a unit exists, set it into the form and do not open it again. Here the table, the five rows and the two lines of each row were his, and the first proposal used them as they stood. The whole chevruta could then be spent on what was open.
+- A column heading made from a count of words is a description, not a category. It was the habit of section 2 again, in a new form. The counts were not wasted: under his pair they became what stands between. But they could not head a column.
+- When a chart of his for the same kind of text has a pair, propose that pair, and bring the cells that are hard under it to him as questions. Claude dropped direct and indirect because the pit and the thief seemed to fail, and offered a pair of its own that failed in four cells.
+- Read the verb of a case before judging it. The text says "when a man digs a pit". Claude had read the case as a pit left open.
+- Read the whole of a cell. A cell of law can hold more than one case: the thief's has the theft and its payment, and the thief struck down in the dark or in the light. Claude worded the cell from its first half.
+- A pair can be said of more than one thing in a case. Of the pit he spoke of the man's hand and of where the harm lands; of the thief, of what the case goes by. Do not make him choose one before the table needs it.
+- In a unit of law a cell is a case. It is worded from its row and its column with the case in a few words: "Strife with father or mother, direct: a blow."
+- He closes when the table is good enough. Three questions of Claude's were left unanswered, and they went to the long-form material as open, not into another turn.
+- What worked from Claude's side: making the prepared page with all his earlier words, so that the rows were on the table from the start; trying every heading against every cell and saying which failed; seeing that the same words, "struck and dies", stand in the direct killing of Row 1 and in the thief's death in Row 4.
+
+## 7f. A seventh worked case: Exodus Unit 9, 7 and 8 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-9-plan-RECORD-2026-12-07.md`. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-9\`. It is the first unit whose whole plan was already published, rows and columns both: his article with Paul Hocking in JBL (2025). It was worked in the chat that had just closed Unit 8.
+
+**What happened.** Claude made the prepared page, copied the article's headings into it, and proposed a table that used them as they stood, with a list of what in the article did not carry over into the form. He asked one thing: "Did you take this from the article on covenant code in the Journal of Biblical Literature?" Claude said yes, and said also that it had worded the cells from the article's English prose. He: "You must look at the original Hebrew every time. Put that in your memory. You cannot work with a text without seeing it in its source. It exists very clearly in my computer in many different formats, and you can find it there easily."
+
+The Hebrew of every cell had been on the prepared page the whole time, printed from the site's data. Read in it, eight of the cells changed: "the deities", not "other deities"; "afflict", a verb of its own; "your fullness and your juice you shall not delay", with no "first" in it; "the son of your maidservant". And the Hebrew showed what the English had hidden: the middle of Row 4 is written as cases, "when you meet", "when you see", the form of Unit 8.
+
+From that Claude asked whether the middle of the court is where Unit 8's cases come in. A day later he answered by voice, and the words arrived as "All of 04 is about quarts, so all of 04 has to do with unit 7": all of Row 4 is about courts, so all of it has to do with Unit 7. Claude laid Jethro's court beside Row 4, and asked whether the other rows also have to do with units. He: "Also the fourth pair of the Decalogue. We don't need all of those details for the short form of the summary. Let's get it done and go on."
+
+**What this case teaches.**
+
+- The Hebrew, every time. An English source, even his own article, is not the text. Having the Hebrew on the page is not reading it: every cell is read in its Hebrew before it is worded.
+- Where his published plan has a heading, use it, and tell him plainly what in the publication does not carry over into the form. He did not change one heading.
+- Say what a table was made from, and what was not checked. Claude said it had worked from the English prose and had not opened the offprint; his correction followed from that.
+- Words that come by voice can arrive wrong. Read them by their sense, and say how they were taken.
+- A row of one unit can have to do with another unit, and with a row of another table: the court of Row 4 with Jethro's court in Unit 7 and with the fourth pair of the Ten Words. Ask of a row what it takes up from what came before.
+- Claude sent the middle of Row 4 to Unit 8 on the strength of its form and its ox and ass. He looked at what the whole row is about.
+- The details of such a tie belong to the long-form material. When he says the short form does not need them, close the unit; do not ask the next question.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -306,5 +350,5 @@ Cut down to one line a cell, the table was the right length, "However, it does n
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are five, of Exodus Units 4 (two), 5, 6 and 7, all units of story. The page needs several more, of different kinds of unit, and at least one of a unit of law.
+- More worked cases. There are seven, of Exodus Units 4 (two), 5, 6 and 7, units of story, and Units 8 and 9, the two units of law. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
 - A trial on a unit Claude has not seen.

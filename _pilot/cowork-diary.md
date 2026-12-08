@@ -2243,3 +2243,34 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 2 is the next table.
+
+### 2026-12-07 — Genesis Unit 3: short form and long-form material put in the unit's folder
+
+**What was done:**
+- Two new files in `torah-weave/Genesis/genesis-unit-3/`: `genesis-unit-3-short-commentary.md` (the unit's table in the present form: a principle for the columns, a principle for the rows, every division of the unit's own table, and each segment worded from its row term and its column term) and `genesis-unit-3-long-form-material.md`. Markdown, not pages of the site, not linked from anywhere. Copies are in `plan\genesis-commentary\` as `genesis-unit-3-short-form-2026-12-07.md` and `genesis-unit-3-long-form-material-2026-12-07.md`.
+- `torah-weave/Admin/unit-plans-collection.md`: the entry for Genesis Unit 3 added before "What the collection shows so far"; a note of 7 December on Genesis Unit 3 under "The model"; the first line of the last section brought up to seven entries.
+- `torah-weave/Admin/authors-categories.md`: a line for Genesis Unit 3 in section 1, one under "One and many" in section 3, one under "A frame around a core" in section 4, one in section 5, a row in the table of section 7, and a line in section 8.
+- Both Admin pages had been changed by the chat on Exodus Unit 8 after this chat first read them. The lines for Genesis Unit 3 were added to the pages as they then stood; nothing of that chat's was changed.
+
+**Files modified:**
+- The two new files; `torah-weave/Admin/unit-plans-collection.md`; `torah-weave/Admin/authors-categories.md`; `_pilot/cowork-diary.md`.
+
+**NOT modified:**
+- `genesis-unit-3-commentary.html` and every other page of the site. The table in the commentary page still heads its columns only A and B. `reading-the-author.md` and `unit-plan-method.md` are unchanged by this chat. Nothing was done to Genesis Unit 4.
+
+**Decisions locked:**
+- Moshe, 2026-12-07, 16:01, of the table of Genesis Unit 3: "Yes, it's good. I think we can record this." The unit is closed.
+- Not locked: whether individual and collective hold in the first two divisions of Row 4 (asked at 15:50, not answered in words), and whether Genesis Unit 4 is entered in the catalog from the heads on its page (asked at 16:15, not answered).
+
+**Found on the way, not put right:**
+- `plan\commentary\tools\unit_facts.py` printed Row 5 of Genesis Unit 3 as one piece and left the letter B in the text at 8:20 and 9:8, where the unit's text page divides the row. The divisions of a unit are to be checked against its text page until the tool is mended.
+- The section "The Column Pattern: Individual and Collective" in `genesis-unit-3-commentary.html` puts "the fate of all flesh" in 3B and 4B; by the site's table it is in 4A (7:21–23). Noted in the long-form material, section 1.
+
+**Verification:**
+- Each edited file read back after writing: no NUL bytes; the two Admin pages grew only by the passages named above.
+
+**Current state:**
+- All changes in the working tree, NOT committed. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-3-plan-RECORD-2026-12-07.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 4 is taken as it stands, at his word ("Unit 4 is already in good shape. Can we just take it as is?"). Genesis Unit 5 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-5-START-PROMPT-2026-12-07.md`.

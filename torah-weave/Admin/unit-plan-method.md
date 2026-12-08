@@ -15,7 +15,7 @@ Five pages, in this order (changed 29 November 2026, at the close of the chevrut
 1. `reading-the-author.md`, which stands beside this page: how the Torah's author works, where the Torah is going, and the habit of reading that Claude has to put down.
 2. This page.
 3. `unit-plans-collection.md`, which also stands beside this page: the plan of every unit finished so far, a few lines each.
-4. The most recent finished short commentary, in full, as the model of the form. The collection page names it. At present it is `torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md` (changed 7 December 2026).
+4. The most recent finished short commentary, in full, as the model of the form. The collection page names it. At present it is `torah-weave\Exodus\exodus-unit-10\exodus-unit-10-short-commentary.md`, a unit of story in three rows and three columns (changed 8 December 2026, when Unit 10 was closed); for a unit of law the collection also names Unit 9, and for a unit of four rows Unit 7.
 5. The page prepared for the unit.
 
 Nothing else, unless Moshe points to it.
@@ -35,8 +35,10 @@ It is kept in the plan folder as `plan\<book>-commentary\<book>-unit-<n>-PREPARE
 - The unit's description on its book's map, copied word for word, with the name of the column the map puts the unit in (`torah-weave\<Book>\<book>-map\<book>-map.html`). The map says what is in the unit; it is not the plan.
 - The unit's table, cell by cell, with the verses of each cell, taken from the site's own data (`chaver.com/torah-weave/api/<book>/<n>.json`; on the computer, `unit_text.py` in `plan\commentary\tools\`).
 - His older plan of the unit, where there is one, copied and not summarised. Places to look: `Research\TORAH\Individual Books\<book>\`; the converted copies in `plan\commentary\sources\`.
+- *Added 8 December 2026, after Exodus Unit 10.* Everything he has written or said on the unit, gathered before the table is proposed, on a page of its own (`plan\<book>-commentary\<book>-unit-<n>-COLLECTED-SOURCES-<date>.md`): his books and drafts; the book's introduction on the site; his outlines and charts; transcripts of his classes in the Research folder; the past chats, searched by the unit's subject; the study files. Moshe, 8 Dec 2026: "Read everything you can find on the unit that I published, or from discussions, from chats that we've had, or any place you have information". On Unit 10 his own headings for the columns were in two earlier chats, and the first table, made without them, had to be withdrawn.
 - Plain facts read off the table: who appears in each cell, YHWH or Elohim; the words on which each row opens and closes; the words he has marked.
 - No readings of Claude's.
+- The Hebrew of every cell, as the tool prints it. Every cell is read in that Hebrew before it is worded, whatever plan or article of his is also in hand (Moshe, 7 December 2026: "You must look at the original Hebrew every time ... You cannot work with a text without seeing it in its source").
 
 ## The chevruta
 
