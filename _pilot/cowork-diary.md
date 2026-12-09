@@ -2333,3 +2333,39 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 7 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-7-START-PROMPT-2026-12-09.md`.
+
+### 2026-12-09 — Genesis Unit 7: short form and long-form material put in the unit's folder; Unit 5's columns changed back
+
+**What was done:**
+- New: `torah-weave/Genesis/genesis-unit-7/genesis-unit-7-short-commentary.md` and `genesis-unit-7-long-form-material.md`. Markdown, not linked from anywhere. Columns individual / relationships; rows expansive / limited; Row 2 in two divisions (named; circumcised).
+- `torah-weave/Genesis/genesis-unit-5/genesis-unit-5-short-commentary.md`: columns changed from self / other back to individual / relationships, by exact replacements (the principle and its two plain lines; the heads; the column term in each segment; the lines of 2Aa and 2Ba; the catalog line), with a note at the head of the file. Rows, divisions and verses unchanged.
+- `torah-weave/Admin/unit-plans-collection.md`: a note of 9 December on Genesis Unit 7 and on Unit 5 under "The model"; the entry for Genesis Unit 7 before "What the collection shows so far"; the count brought to thirteen; in the entry for Genesis Unit 5, the head, the line on the columns, the line on what is left open and the row "Columns" corrected; in the entry for Genesis Unit 6, a note on the words used of Unit 5.
+- `torah-weave/Admin/authors-categories.md`: a line for Genesis Unit 7 in section 1; three lines in section 3 (under "One and many", "The deity's side and the human side", "Inward and outward"); a new set "Expansive and limited" in section 4; a line in section 5; a row for Genesis 7 in the table of section 7 and the row for Genesis 5 corrected; in section 8 two notes and four new lines.
+- Both Admin pages had been changed by another chat (Exodus Unit 11) after this chat first read them. Each was read again and added to as it stood; nothing of that chat's was changed.
+
+**Files modified:**
+- The two new files; `genesis-unit-5-short-commentary.md`; `torah-weave/Admin/unit-plans-collection.md`; `torah-weave/Admin/authors-categories.md`; `_pilot/cowork-diary.md`.
+
+**NOT modified:**
+- `genesis-unit-7-commentary.html`, `genesis-unit-5-commentary.html` and every other page of the site. The long-form material of Genesis Unit 5. `reading-the-author.md` and `unit-plan-method.md`.
+
+**Decisions locked:**
+- Moshe, 2026-12-09, 14:36: "Yes, we can close up Unit 7 now and move on to Unit 8." The table closed is the fifth, as last shown to him.
+- His in the chevruta: Abram's seed cannot stand under "other" (14:06); the columns should run parallel to Unit 5's, "which on the map is the unit above this. That would give us coherent columns coming down" (14:10); the two plain lines of the columns (14:20); individual / relationships for Unit 5 and close to Unit 7 (14:29); "Yes" to changing Unit 5's short form (14:33).
+- Not locked: the rows of Unit 7 were accepted with one word; the rows of Unit 5 (born / called) he has never spoken to.
+
+**Discovered issues:**
+- Unit 8 has two names on the site: "Sodom and Lot" in the site's data, "Abraham's Three Visitors" on its commentary page.
+- The commentary page of Unit 7 and *Before Chapter and Verse* differ on where "be wholehearted" (17:1) belongs: the page sets it against the first covenant as the condition of the second; the book puts it with YHWH's limitless demand. Noted in the long-form material, section 4.
+- A margin comment of winter 2009 that no chat has used stands at the head of Row 1 of Unit IX: "Row 1 is about Abe’s women".
+- A `git status` run from the session's shell did not return within two minutes and was stopped. Nothing else was done with git.
+
+**Verification:**
+- Each edited Admin page compared with the copy read just before: they differ only by the passages named above. Unit 5's short form compared line by line with the copy taken before the change.
+
+**Current state:**
+- All changes in the working tree, NOT committed. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-7-plan-RECORD-2026-12-09.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 8 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-8-START-PROMPT-2026-12-09.md`.
+
