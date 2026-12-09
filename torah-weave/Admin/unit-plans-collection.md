@@ -12,7 +12,7 @@ An entry is added only when the chevruta on the unit is done and Moshe has said 
 
 ## The model
 
-The short commentary to read in full as the model of the form is the most recent one finished. At present: `torah-weave\Exodus\exodus-unit-10\exodus-unit-10-short-commentary.md` (changed 8 December 2026, when Unit 10 was closed; before it Unit 9, Unit 8, Unit 7, and at first Unit 4). Unit 10 is a unit of story in three rows and three columns, with a centre cell. For a unit of law, read the short form of Unit 9 beside it (`torah-weave\Exodus\exodus-unit-9\exodus-unit-9-short-commentary.md`); for a unit of four rows, that of Unit 7 (`torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md`).
+The short commentary to read in full as the model of the form is the most recent one finished. At present: `torah-weave\Exodus\exodus-unit-11\exodus-unit-11-short-commentary.md` (changed 9 December 2026, when Unit 11 was closed; before it Unit 10, Unit 9, Unit 8, Unit 7, and at first Unit 4). Unit 11 is a unit of five rows and two columns whose first and last rows are single cells across the page. For a unit of three rows and three columns with a centre cell, read Unit 10 (`torah-weave\Exodus\exodus-unit-10\exodus-unit-10-short-commentary.md`). For a unit of law, read the short form of Unit 9 beside it (`torah-weave\Exodus\exodus-unit-9\exodus-unit-9-short-commentary.md`); for a unit of four rows, that of Unit 7 (`torah-weave\Exodus\exodus-unit-7\exodus-unit-7-short-commentary.md`).
 
 *Note of 30 November 2026.* The Unit 4 short commentary is longer than the short form as Moshe has since defined it: "primarily the table with just the specific categories" (see `unit-plan-method.md`, "What the session leaves"). Until a finished unit replaces it as the model, read its table as the model of the form, not its prose. The first unit written in the new form is Exodus Unit 5 (draft in the plan folder).
 
@@ -180,6 +180,29 @@ What kind of thing each of these is, for setting beside other units:
 | The same pair both ways | Down the rows (the people's road, the covenant, the glory) and across the columns |
 | The unit as a whole | A centre framed on all sides, at the centre of its book |
 
+### Exodus Unit 11: The house (25:1–27:21)
+
+*Five rows, two columns; Rows 1 and 5 single cells across the page; Row 2 in three sub-rows. Short form: `torah-weave\Exodus\exodus-unit-11\exodus-unit-11-short-commentary.md`, with `exodus-unit-11-long-form-material.md` beside it. Closed by Moshe on 9 December 2026: "This is fine. Let's go on to the next unit." The record, with his words and their times: `plan\exodus-commentary\exodus-unit-11-plan-RECORD-2026-12-08.md`; everything found on the unit: `plan\exodus-commentary\exodus-unit-11-COLLECTED-SOURCES-2026-12-08.md`. The first unit in the collection whose first and last rows are single cells, and the one at which the layout of such rows was settled.*
+
+- **What the unit is.** The house: "YHWH takes them out of a house and they build one for him to enter" (9 Nov 2026); "let them make me a sanctuary, and I will dwell in their midst" (25:8). Across the map from Unit 3: "the decreation in 3 vs the putting together in 11" (16 Oct 2026).
+- **The layout.** "You can't label the columns when rows 1 and 5 don't have columns" (9 Dec 2026). As in his chart of Deuteronomy Unit I: Row 1 across the page, then the column headings, then Rows 2–4, then Row 5 across the page. The same is to be done for Genesis 13 and 14 and Exodus 3 (see the note at the head of this page).
+- **The columns.** Its vessels / the tabernacle, the unit's own pair: "the pattern of the tabernacle and the pattern of all its vessels" (25:9). As a category, separate and connected: each vessel made by itself and set in its place, and the veil divides; the tabernacle many parts joined into one, "and the tabernacle shall be one" (26:6). (Claude's; no heading of his for the columns was found anywhere. He accepted the table whole.)
+- **The rows.** A frame around three steps. Rows 1 and 5, the children of Israel give: "for me", the offering for the making; "to you", the oil for the light continually (his closure marks, "that they take", 25:2 / 27:20). Rows 2–4 go outward from the ark: the tent, inside; the veil and the screen, between; the court, outside. (His: "I think the rows are identified well". The headings are the unit's own words for what stands in each row; inside, between, outside is the second line, the three of the rings of Leviticus read outward.)
+- **The sub-rows of Row 2.** The innermost (the ark; the curtains woven with cherubim); over and before (the table; the tent over the tabernacle); as shown on the mountain (the lampstand; the boards). The last pair ends on his marks across the row (25:40 / 26:30).
+- **Where it is weak.** The unit never says where the altar stands. The table is not of one piece; the veil is a hanging, like Column B's; the screen is a way in rather than a joining.
+- **Its place.** The first unit after the covenant and the first of the plan; one speech of YHWH runs 25:1–30:10. In the first column of the map with Units 1, 3, 13. Its pair is Unit 12 ("It needs life to come alive", 12 Oct 2026); the house is made in Unit 17.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | Separate and connected, in the unit's own words: its vessels / the tabernacle |
+| Rows | A frame of single rows around three steps outward: the people giving at both ends; inside, between, outside |
+| What decides the rows | How far from the ark a thing stands |
+| Sub-rows | Row 2: three parts of a whole, the innermost first, the pattern last |
+| The layout | Frame rows across the page; the column headings stand under Row 1 and head the core only |
+| The unit as a whole | From the ark outward to the court, framed by what the people give |
+
 ### Genesis Unit 1: Creation (1:1–2:3)
 
 *Three rows, two columns; Row 2 in three levels, the third in two parts. Short form: `torah-weave\Genesis\genesis-unit-1\genesis-unit-1-short-commentary.md`, with `genesis-unit-1-long-form-material.md` beside it. Closed by Moshe on 6 December 2026. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-1-plan-RECORD-2026-12-06.md`. The first Genesis unit in the form, and the first unit whose plan he had already published (*Before Chapter and Verse*, Chapter 8); the session set his concepts into the present form.*
@@ -297,4 +320,4 @@ How the session went, for the next Genesis unit. The first table held to the siz
 
 ## What the collection shows so far
 
-Eleven units are entered: Exodus 4 and 6, the units on the two sides of the sea, Exodus 7 (7 December 2026), Exodus 8 and 9, the two units of law (7 and 8 December 2026), Exodus 10, the covenant (8 December 2026), Genesis 1 (6 December 2026), Genesis 2 (7 December 2026), Genesis 3 (7 December 2026), Genesis 5 (9 December 2026, closed for now) and Genesis 6 (9 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.
+Twelve units are entered: Exodus 4 and 6, the units on the two sides of the sea, Exodus 7 (7 December 2026), Exodus 8 and 9, the two units of law (7 and 8 December 2026), Exodus 10, the covenant (8 December 2026), Exodus 11, the house (9 December 2026), Genesis 1 (6 December 2026), Genesis 2 (7 December 2026), Genesis 3 (7 December 2026), Genesis 5 (9 December 2026, closed for now) and Genesis 6 (9 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.

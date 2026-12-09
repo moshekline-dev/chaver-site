@@ -349,6 +349,22 @@ The search found his own headings for the columns. In a chat of September 2025, 
 - A figure in one unit can be named from another unit's words: the messenger who goes before the people (23:20) from "make us a deity who will go before us, for this Moses ..." (32:1). Bring the textual ground, and say where it is thinner: "the man of the deity" is said of Moses in Deuteronomy 33:1, Moses' own retelling; "he sent a messenger and brought us out of Egypt" (Num 20:16) is nearer.
 - What worked from Claude's side: answering his question honestly, in words, before any search; the page of everything gathered; the transcript of 2011, with his reading of the rows as earth, between heaven and earth, and heaven, and of the centre cell as framed on all sides.
 
+## 7h. A ninth worked case: Exodus Unit 11, 8 and 9 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-11-plan-RECORD-2026-12-08.md`. Beside it are the prepared page, the page of everything gathered and the three tables Claude proposed. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-11\`. It is the first unit in the collection whose first and last rows are single cells.
+
+**What happened.** Everything he had written or said on the unit was gathered before any table was proposed, as he had asked after Unit 10. It held a great deal on the unit's place in the book and nothing on its own columns or inner rows, so the first table's headings were all Claude's, and it said so. The next morning he raised something none of the earlier tables had faced: "You can't label the columns when rows 1 and 5 don't have columns. How was this done in previous units in Genesis and Exodus 3? Maybe there was something there we can use here, or maybe something there has to be corrected." The earlier work had the same fault: Genesis 13's commentary page sets "Column A / Column B" over a row that runs across both, and the draft on Exodus 3 sets its headings over its frame rows. His own chart of Deuteronomy Unit I had the answer: the Prologue across the page, then the column headings, then the three rows, then the Epilogue. He made it the rule for Genesis 13 and 14 and Exodus 3 ("we have to make sure that all of those are organized according to the same pattern we established with this unit"). Asked whether the rows held as inside, between and outside, he asked: "What are you suggesting?" Claude said plainly: name each row with the unit's own word for what stands in it (the tent; the veil and the screen; the court) and keep inside, between, outside as the second line, because Row 2 of the second column is the whole tent, outer coverings and all. He: "I think the rows are identified well. And what did you have for the columns?" Then: "This is fine. Let's go on to the next unit."
+
+**What this case teaches.**
+
+- When the first and last rows have fewer cells than the rows between, the column headings stand under the first row and head the core only. The frame rows run across the page. Look at the form of the whole table, not only at the headings in it.
+- When he points to a fault, look in the earlier units both for something to use and for the same fault, and say where it is. Here the answer was in his own chart, and the fault was in two earlier pieces of work.
+- A rule settled at one unit goes into the collection at once, so that a chat working in another book meets it before it reaches its own case.
+- When he asks "What are you suggesting?", the question put to him was not plain enough. Say in a few lines what would change in the table and why, and nothing else.
+- Abstract words can head a row when they fit both columns; where they fit only one, use the unit's own word in the heading and keep the abstract word as the second line.
+- When no heading of his exists, take the pair the unit names itself. Here its first cell names both columns: "the pattern of the tabernacle and the pattern of all its vessels" (25:9).
+- Words he said while working on the Sixth Book are not used in the table without his leave, even when they fit.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -367,5 +383,5 @@ The search found his own headings for the columns. In a chat of September 2025, 
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are eight, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, and Unit 10, the covenant at the middle of the book. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
+- More worked cases. There are nine, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, and Unit 11, the first plan of the tabernacle, with single frame rows. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
 - A trial on a unit Claude has not seen.
