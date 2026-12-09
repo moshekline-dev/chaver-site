@@ -30,6 +30,8 @@ The short commentary to read in full as the model of the form is the most recent
 
 *Note of 8 December 2026, on Exodus Unit 10.* Before the table of a unit is proposed, everything he has written or said on it is gathered: his books and drafts, the introduction on the site, his outlines, transcripts of his classes, the past chats and the study files. The list in an opening message says where to start, not all there is. On Unit 10 the first table was made from two older charts; he asked, "I have written about this unit. Have you read the things that I've written about it?", and then: "Read everything you can find on the unit that I published, or from discussions, from chats that we've had, or any place you have information, because we want to collect that for the larger commentary, even though we might not need it right now for the smaller chart." His own headings for the columns were found in a chat of September 2025 and a chat of 12 October 2026. The gathering is kept as a page of its own in the plan folder (for Unit 10, `exodus-commentary\exodus-unit-10-COLLECTED-SOURCES-2026-12-08.md`).
 
+*Note of 9 December 2026, on Genesis Unit 5.* Genesis Unit 5 is entered below, closed by him for now: "We have several more 2x2 units to check now in Genesis, and we have to keep this unit in mind. We may be coming back to make some modifications because of those other units. But in the meantime, we can go on to the next unit." Two things he said while it was made. What he says in the chevruta is for talk, not the wording of a heading: Claude put his remark "One column has women in it, the other doesn't" into the table as it stood, and he answered: "I didn't actually expect you to use exactly my words. I thought it would be something more for consideration and something to chat about ... We're trying to use categories that are repeated as much as possible." So a remark of his is taken as a pointer to a category that comes back in other units, and the session looks for that category in the catalog before it changes the table. And a category can be widened by the text: from the return to Beth-el (13:3–4) he widened the relationship to a place, made earlier in time. The units of two rows and two columns in Genesis are 5, 6, 7, 8, 9, 11 and 15; read Unit 5's short form beside each of them, and bring back to it whatever they show.
+
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
 ## The entries
@@ -243,6 +245,27 @@ What kind of thing each of these is, for setting beside other units:
 
 How the session went, for the next Genesis unit. The first table held to the size he asked for, but it showed every row as one piece. He: "There's a third division and 4 that you missed." He then pasted Row 5 in its two divisions. The second table carried all the divisions, each with a head from his marked phrases, and he accepted it. One question of Claude's, whether individual and collective hold in Row 4, he did not answer in words; it was not asked again.
 
+### Genesis Unit 5: Call of Abraham (11:10–13:4)
+
+*Two rows, two columns; Row 2 in two parts. Short form: `torah-weave\Genesis\genesis-unit-5\genesis-unit-5-short-commentary.md`, with `genesis-unit-5-long-form-material.md` beside it. Closed by Moshe for now on 9 December 2026, to be looked at again beside the other 2x2 units of Genesis: "We may be coming back to make some modifications because of those other units. But in the meantime, we can go on to the next unit." The record, with his words and their times: `plan\genesis-commentary\genesis-unit-5-plan-RECORD-2026-12-08.md`. The fourth Genesis unit in the form, and the first with a margin comment of his from 2009.*
+
+- **The columns.** Self / other, as in Genesis Unit 2 (his: "I think that Unit 2 of Genesis is fairly close"). Self is the man with himself and his own place: his line, his land, his tent and altar. Other is the man with those like him, and with what he is already bound to: his father's house, his wife, a king, and a place made his before. The way there: "One column has women in it, the other doesn't"; then "things of self and relationship ... like the categories that are used in the Decalogue"; then the relationship "also chronological", from the place "where his tent had been at the beginning" (13:3–4).
+- **The rows.** Born / called: what a man has from his fathers ("These are the generations", marked across Row 1), and what he has from YHWH's word, with his answer, calling on the name. (Claude's; he did not speak to the rows.)
+- **The divisions of Row 2.** Going / calling on the name. The second head is from the phrases he marked across it (Beth-el and Ai, the altar, "ויקרא בשם יהוה"); nothing is marked across the first.
+- **Left open.** Whether a place can stand under "other" in 2Bb, when in Unit 2 the man's own place stands under "self". Whether Column A holds what is begun for the first time.
+- **His margin comment of 2009.** One, on 12:3: "Connected with Unit VI 2בA Malcitzedek".
+- **Its place.** The first unit after Babel and the first of the Abraham narrative; it opens with two "generations of", and Unit 2 and Unit 5 both end Column B with the name of YHWH called (4:26; 13:4).
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | Self and other, as in Genesis 2; here the other takes in a place bound to him by what he did there before |
+| Rows | Two: what is had by birth, and what is had by the word |
+| What decides the rows | Where a thing comes from: the fathers or YHWH |
+| Sub-rows | Row 2: going, then calling on the name |
+| The unit as a whole | Each column ends at an altar and the name called; Column B ends where Column A built |
+
 ## What the collection shows so far
 
-Nine units are entered: Exodus 4 and 6, the units on the two sides of the sea, Exodus 7 (7 December 2026), Exodus 8 and 9, the two units of law (7 and 8 December 2026), Exodus 10, the covenant (8 December 2026), Genesis 1 (6 December 2026), Genesis 2 (7 December 2026) and Genesis 3 (7 December 2026). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.
+Ten units are entered: Exodus 4 and 6, the units on the two sides of the sea, Exodus 7 (7 December 2026), Exodus 8 and 9, the two units of law (7 and 8 December 2026), Exodus 10, the covenant (8 December 2026), Genesis 1 (6 December 2026), Genesis 2 (7 December 2026), Genesis 3 (7 December 2026) and Genesis 5 (9 December 2026, closed for now). Exodus 5 is drafted in the new form but not yet entered. This section was to be written when there were three entries; it is not yet written.

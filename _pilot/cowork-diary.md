@@ -2274,3 +2274,30 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 4 is taken as it stands, at his word ("Unit 4 is already in good shape. Can we just take it as is?"). Genesis Unit 5 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-5-START-PROMPT-2026-12-07.md`.
+
+### 2026-12-09 — Genesis Unit 5: short form and long-form material put in the unit's folder
+
+**What was done:**
+- Two new files in `torah-weave/Genesis/genesis-unit-5/`: `genesis-unit-5-short-commentary.md` (the unit's table in the present form: columns self / other, rows born / called, Row 2 in two divisions, each segment worded from its row term and its column term) and `genesis-unit-5-long-form-material.md`. Markdown, not pages of the site, not linked from anywhere. Copies are in `plan\genesis-commentary\` as `genesis-unit-5-short-form-2026-12-09.md` and `genesis-unit-5-long-form-material-2026-12-08.md`.
+- `torah-weave/Admin/unit-plans-collection.md`: a note of 9 December on Genesis Unit 5 under "The model"; the entry for Genesis Unit 5 before "What the collection shows so far"; the first line of the last section brought up to ten entries.
+- `torah-weave/Admin/authors-categories.md`: a line for Genesis Unit 5 in section 1, one under "Inward and outward" in section 3, a new set "From the fathers, and from the word" in section 4, one in section 5, a row in the table of section 7, and a line in section 8.
+- Both Admin pages had been changed by the chat on Exodus Unit 10 after this chat first read them. They were read again and the lines for Genesis Unit 5 added to them as they stood; nothing of that chat's was changed.
+
+**Files modified:**
+- The two new files; `torah-weave/Admin/unit-plans-collection.md`; `torah-weave/Admin/authors-categories.md`; `_pilot/cowork-diary.md`.
+
+**NOT modified:**
+- `genesis-unit-5-commentary.html` and every other page of the site. `reading-the-author.md` and `unit-plan-method.md` are unchanged by this chat.
+
+**Decisions locked:**
+- Moshe, 2026-12-09, 09:35: "We have several more 2x2 units to check now in Genesis, and we have to keep this unit in mind. We may be coming back to make some modifications because of those other units. But in the meantime, we can go on to the next unit." The unit is closed for now.
+- Not locked: whether a place can stand under "other" in 2Bb (asked 09:2x, not answered in words); the rows born / called, which he did not speak to.
+
+**Verification:**
+- Each edited file read back after writing: no NUL bytes; the two Admin pages grew only by the passages named above.
+
+**Current state:**
+- All changes in the working tree, NOT committed. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-5-plan-RECORD-2026-12-08.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 6 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-6-START-PROMPT-2026-12-09.md`.
