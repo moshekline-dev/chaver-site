@@ -2301,3 +2301,35 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 6 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-6-START-PROMPT-2026-12-09.md`.
+
+### 2026-12-09 — Genesis Unit 6: short form and long-form material put in the unit's folder
+
+**What was done:**
+- Two new files in `torah-weave/Genesis/genesis-unit-6/`: `genesis-unit-6-short-commentary.md` (the unit's table in the present form: columns human focus / divine focus, rows individuals / nations, each row in two divisions, each segment worded from its row term and its column term) and `genesis-unit-6-long-form-material.md`. Markdown, not pages of the site, not linked from anywhere. Copies are in `plan\genesis-commentary\` as `genesis-unit-6-short-form-2026-12-09.md` and `genesis-unit-6-long-form-material-2026-12-09.md`.
+- `torah-weave/Admin/unit-plans-collection.md`: a note of 9 December on Genesis Unit 6 under "The model"; the entry for Genesis Unit 6 before "What the collection shows so far"; the first line of the last section brought up to eleven entries.
+- `torah-weave/Admin/authors-categories.md`: a line for Genesis Unit 6 in section 1; one under "The deity's side and the human side" in section 3; a new set "Individuals and nations: the one and the many down the rows" in section 4; one in section 5; a row in the table of section 7; two lines at the end of section 8.
+- The collection had been changed by the chat on Exodus Unit 11 after this chat first read it (its note of 9 December on the frame rows of irregular units). It was read again and the passages for Genesis Unit 6 added to it as it stood; nothing of that chat's was changed. The catalog had not been changed.
+
+**Files modified:**
+- The two new files; `torah-weave/Admin/unit-plans-collection.md`; `torah-weave/Admin/authors-categories.md`; `_pilot/cowork-diary.md`.
+
+**NOT modified:**
+- `genesis-unit-6-commentary.html` and every other page of the site. The files of Genesis Unit 5. `reading-the-author.md` and `unit-plan-method.md` are unchanged by this chat.
+
+**Decisions locked:**
+- Moshe, 2026-12-09, 12:50: "This is not the place to go into that question. We're supposed to be summarizing for the tables. And if we're finished with this table, then we can go on to the next." The table closed is the third, as last shown to him.
+- His in the chevruta: "focus" for the columns in place of Claude's "side" (12:28, 12:32); the rows as individuals and nations (12:35).
+- Not locked: whether separating / apart lies on the same rows (asked, not answered); what the unit shows about Unit 5's columns (shown to him, not spoken to).
+
+**Discovered issues:**
+- The unit has two names on the site: "Abraham and Lot" in the site's data and at the head of the text page; "Lot and Abraham Separate" on the commentary page and in the text page's breadcrumb. The short form uses the first.
+- The commentary page was read as text; the drawing at its head was not looked at, and the Hebrew commentary page beside it was not opened. He was told so at 12:25.
+
+**Verification:**
+- Each edited file compared with the copy read just before: the two Admin pages differ only by the passages named above and by the one line of the count.
+
+**Current state:**
+- All changes in the working tree, NOT committed. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-6-plan-RECORD-2026-12-09.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 7 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-7-START-PROMPT-2026-12-09.md`.
