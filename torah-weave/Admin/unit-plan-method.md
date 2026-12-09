@@ -15,7 +15,7 @@ Five pages, in this order (changed 29 November 2026, at the close of the chevrut
 1. `reading-the-author.md`, which stands beside this page: how the Torah's author works, where the Torah is going, and the habit of reading that Claude has to put down.
 2. This page.
 3. `unit-plans-collection.md`, which also stands beside this page: the plan of every unit finished so far, a few lines each.
-4. The most recent finished short commentary, in full, as the model of the form. The collection page names it. At present it is `torah-weave\Exodus\exodus-unit-11\exodus-unit-11-short-commentary.md`, a unit of five rows and two columns whose first and last rows are single cells across the page (changed 9 December 2026, when Unit 11 was closed); for three rows and three columns the collection names Unit 10, for a unit of law Unit 9, and for a unit of four rows Unit 7.
+4. The most recent finished short commentary, in full, as the model of the form. The collection page names it. At present it is `torah-weave\Exodus\exodus-unit-12\exodus-unit-12-short-commentary.md`, a unit of four rows and two columns whose first and last rows are single cells across the page (changed 9 December 2026, when Unit 12 was closed); for five rows with single frame rows the collection names Unit 11; for three rows and three columns the collection names Unit 10, for a unit of law Unit 9, and for a unit of four rows Unit 7.
 5. The page prepared for the unit.
 
 Nothing else, unless Moshe points to it.

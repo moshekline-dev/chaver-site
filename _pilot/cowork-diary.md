@@ -2369,3 +2369,37 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 8 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-8-START-PROMPT-2026-12-09.md`.
 
+
+### 2026-12-09 — Genesis Unit 8: short form and long-form material put in the unit's folder
+
+**What was done:**
+- New: `torah-weave/Genesis/genesis-unit-8/genesis-unit-8-short-commentary.md` and `genesis-unit-8-long-form-material.md`. Markdown, not linked from anywhere. Columns others / self; rows Abraham / Lot; each row in two divisions (the men, YHWH speaks with Abraham; evening and morning, the two daughters).
+- `torah-weave/Admin/unit-plans-collection.md`: a note of 9 December on Genesis Unit 8 under "The model"; the entry for Genesis Unit 8 before "What the collection shows so far"; the count brought to fourteen.
+- `torah-weave/Admin/authors-categories.md`: a line for Genesis Unit 8 in section 1; three lines in section 3 (under "One and many", "The deity's side and the human side", "Inward and outward"); a new set "Two persons compared, one above the other" in section 4; a line in section 5; a row for Genesis 8 in the table of section 7; five new lines in section 8.
+- Neither Admin page had been changed by another chat since this chat read them (same size and time); each was checked just before it was added to.
+
+**Files modified:**
+- The two new files; `torah-weave/Admin/unit-plans-collection.md`; `torah-weave/Admin/authors-categories.md`; `_pilot/cowork-diary.md`.
+
+**NOT modified:**
+- `genesis-unit-8-commentary.html` and every other page of the site. The short forms of Units 5, 6 and 7. `reading-the-author.md` and `unit-plan-method.md`.
+
+**Decisions locked:**
+- Moshe, 2026-12-09, 16:11: "Okay, this is good. Record it and let's go on to Unit 9." The table closed is the fourth, as last shown to him.
+- His in the chevruta: the rows compare Abraham and Lot, and what happens in the first happens again in the second (15:38); the columns are the man with his guests, "that is, others", and "things which pertain to them personally" (15:38); Abraham's plea shows his characteristic (15:38); "Abraham continues down into Lot's space here ... Here is the memory taking place within the segment" (16:08); "The guests don't bring you anything. They only talk about the sun [son]" (16:11).
+- Not locked: whether a term should stand over the two names of the rows (asked, not answered); three of the four heads of divisions, which are Claude's.
+
+**Discovered issues:**
+- This chat was opened with the prompt for Exodus Unit 12 while another chat was already working on that unit, and was then turned to Genesis Unit 8. Nothing was written for Exodus Unit 12 from this chat.
+- `unit_facts.py`, on Genesis Unit 8, prints the mark of 19:28 twice and leaves a letter "B" after 18:19; its first line counts twenty-one marks down the columns and its list has nineteen. On Unit 9 its first line counts twenty-one across and ten down, and its lists have seventeen and eight.
+- His margin comments of 2009 call Unit XIV "the parallel Unit" of Unit VIII; the commentary page of Unit 8 names Unit 13. Noted in the long-form material.
+- His comment of 2009 on 17:22 cites "ויעל" for 18:33; the verse has "וילך". Noted in the long-form material.
+
+**Verification:**
+- Each edited Admin page compared with a copy taken just before: the collection differs by the additions and the one line of the count; the catalog by additions only.
+
+**Current state:**
+- All changes in the working tree, NOT committed. No git command was run. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-8-plan-RECORD-2026-12-09.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 9 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-9-START-PROMPT-2026-12-09.md`.

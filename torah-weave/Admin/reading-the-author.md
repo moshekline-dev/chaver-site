@@ -365,6 +365,24 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - When no heading of his exists, take the pair the unit names itself. Here its first cell names both columns: "the pattern of the tabernacle and the pattern of all its vessels" (25:9).
 - Words he said while working on the Sixth Book are not used in the table without his leave, even when they fit.
 
+## 7i. A tenth worked case: Exodus Unit 12, 9 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-12-plan-RECORD-2026-12-09.md`. Beside it are the prepared page, the page of everything gathered and the four tables Claude proposed. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-12\`. It is the pair of Unit 11, and a unit of four rows whose first and last rows are single cells. The work ran over two chats on the same afternoon: the first made the prepared page, the page gathered and the first table; the second, opened with "exod 12 table", read the record of the first and went on from it.
+
+**What happened.** Nothing of his was found for the columns or the rows between. The first table headed the columns "remembered and heard / judged and accepted", and the second "Aaron / the children of Israel", the one and the many, from his Deuteronomy charts; Claude said plainly that the second was thin in Row 2. He answered in one line: "האפוד מעיל האפוד A": the ephod and the robe of the ephod, the column's own name for itself. Claude offered his words of 15 October, "clothing and accoutrements", as the pair, with one cell that failed it. He asked: "What about inner and outer?" Claude answered in words before changing anything: it fits, with Column A the outer, around the man, and Column B the inner, on the heart and the forehead, and the cell that had failed (the tunic) now belonged where it stood; but as layers it runs the other way. He: "Yes, I think that the link with Unit 11 is also very nice. And there too, we have the inner objects and the outer garments. So it's sort of reflective." To Row 3, which Claude had headed "Holy to YHWH" with "death and iniquity" under it, he asked one word: "iniquity?" Then: "Each part of row 3 has an added peripheral element. I think that invites us to look in that direction." Row 2 became the centre of the man and Row 3 his edges. He asked what else ties the two rows, and whether any Genesis unit of two rows has such a tie; Claude found his chiasm marks crossing both diagonals in Genesis 8, 9 and 19, and in Unit 12 the same crossing in the words. He closed: "as long as these are recorded in the list of categories, we'll be able to decide at a later state when we have more evidence which are the underlying categories that we're looking at. But I think this is enough for this unit."
+
+**What this case teaches.**
+
+- A column may name itself. Before looking for a category, look for a word that runs down the column: here "the ephod" in 2A and "the robe of the ephod" in 3A. The category came after it.
+- Set a unit's columns beside those of its pair. Unit 11 has the vessels within and the coverings without; Unit 12 has the garments without and the objects within. He called it reflective.
+- When he asks a question in a word or two ("What about inner and outer?"; "iniquity?"), answer it in words, try it against every cell, say where it holds and where it does not, and change the table only after. Both of his questions here moved the table.
+- A pair can hold by what the pieces rest on and what they carry, not by what is nearer: the breastpiece lies over the ephod and is still the inner.
+- A row can be read from where its things stand on the body: the centre and the edges. His pointer was "an added peripheral element" in each part of the row.
+- An English word can carry a weight the Hebrew does not. עון in 28:38 is the fault in the holy gifts, carried "for their acceptance"; "iniquity" in a heading made the row sound like sin.
+- When he asks whether the same thing is found elsewhere, look at his own marks first. His chiasm marks are the author's crosswise ties; in a unit without them, the same tie can stand in words found only in two crossed cells, and that is to be said as Claude's finding.
+- Two categories that look alike are recorded side by side and not merged until there is more evidence.
+- When a chat opens with only a few words, read the record of the last chat on the unit before anything else, and ask which kind of chat it is.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -383,5 +401,5 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are nine, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, and Unit 11, the first plan of the tabernacle, with single frame rows. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
+- More worked cases. There are ten, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, and Unit 12, its pair, the clothes. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
 - A trial on a unit Claude has not seen.
