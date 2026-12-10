@@ -383,6 +383,23 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - Two categories that look alike are recorded side by side and not merged until there is more evidence.
 - When a chat opens with only a few words, read the record of the last chat on the unit before anything else, and ask which kind of chat it is.
 
+## 7j. An eleventh worked case: Exodus Unit 13, 9 and 10 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-13-plan-RECORD-2026-12-09.md`. Beside it are the prepared page, the page of everything gathered and the three tables Claude proposed. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-13\`. It is a unit of four rows and two columns, every row of two cells, and the pair of Unit 14. The chat ran from one afternoon to the next morning.
+
+**What happened.** Gathering everything on the unit showed that its range had changed in his own files (five rows to 30:10 in 2008 and 2011; four rows to 30:10 in 2015–2019; four rows to 29:37 on the site, with older Hebrew headings left over it). As he asked, it was set out and not decided, and the table was worked on the site's. Nothing of his named the columns or the rows. Claude looked first for words running down each column and found them in his marks: "it is a sin offering … a burnt offering … a contribution … holy" down Column A, "Aaron and his sons" and "their hand" down Column B. It proposed the columns as the offerings and Aaron and his sons, and four rows of its own (brought near; on the altar; to Aaron and his sons; holy), with the frame of his closure marks. It also showed that alternate rows answer each other. He left the columns and went to the rows, in four short turns. First: "The alternating row phenomenon actually reminds me now of something we saw in Genesis in Unit 8." Then the rule: "Other 4-row structures have shown themselves more to be a framework and a center. That is, 1 and 4 should somehow enclose 2 and 3. Does that work here in some way?" Claude answered in words, from the Hebrew, before changing anything: the closure marks, YHWH's first person only in Rows 1 and 4 and his name only in Rows 2 and 3, the same anointing at both ends (of Aaron, of the altar). Then he named the rows: "the preparation for consecration in row 1, rows 2 and 3, the elements of consecration, and row 4, the result of consecration." To Claude's resistance that Row 1 already fills the hand: "The filling of the hands describes what is to follow. That's the Hebrew idiom for consecration here, and it isn't complete until all the actions of 2 and 3." To the resistance that Row 4 still fills (the eating is "to fill their hand"): "They had to be consecrated in order to eat." Then "Yes" to the columns, and "yes" to closing.
+
+**What this case teaches.**
+
+- For four rows, try the frame and the centre first: "1 and 4 should somehow enclose 2 and 3." Look for it in his closure marks, in where YHWH speaks in the first person and where he is named, and in what the first and last rows share. Claude's first rows named what happens in each row; his named how far the consecration has gone.
+- A frame can also be a process: preparation, elements, result. The closure marks say the purpose at the start and its reaching at the end.
+- A phrase in the first row may name what the whole unit is about to do, as a heading. Do not count it against the row as an act already done.
+- Two sets can lie on the same four rows: a frame and a centre, and alternate rows answering each other. He recognised the second from Genesis Unit 8, a unit of another book. Record both; the frame heads the rows.
+- Look for the words that run down a column before choosing a category. Here his own marks named both columns, and the category (things and persons) came after.
+- When he leaves a question about the columns and goes to the rows, follow him; bring the columns back when the rows stand. Here they were accepted in one word at the end.
+- When a range is in question and he says not to decide it, set out every place it is given, find where the difference came from if the files show it, and work on the table on the site.
+- What worked from Claude's side: answering his question in words, from the Hebrew, before changing the table; one resistance a turn, each from a verse (the filling named in Row 1; the filling still in Row 4; the altar in Column B), each of which he answered in a line.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -401,5 +418,5 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are ten, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, and Unit 12, its pair, the clothes. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
+- More worked cases. There are eleven, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, Unit 12, its pair, the clothes, and Unit 13, the priests made holy, four rows as a frame and a centre. The page needs several more, of different kinds of unit, among them a unit of law whose plan has to be found from the beginning.
 - A trial on a unit Claude has not seen.
