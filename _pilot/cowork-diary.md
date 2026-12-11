@@ -2403,3 +2403,34 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 9 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-9-START-PROMPT-2026-12-09.md`.
+
+### 2026-12-10 — Genesis Unit 9: short form and long-form material put in the unit's folder
+
+**Files created:**
+- `torah-weave/Genesis/genesis-unit-9/genesis-unit-9-short-commentary.md` (the table, with a section For Further Reflection on the column of Units 5, 7 and 9)
+- `torah-weave/Genesis/genesis-unit-9/genesis-unit-9-long-form-material.md`
+
+**Pages added to:**
+- `torah-weave/Admin/unit-plans-collection.md`: a note of 10 December on Genesis Unit 9 after the note on Exodus Unit 13; the entry for Genesis Unit 9 before "What the collection shows so far"; the count brought to seventeen (Exodus 13, entered by another chat this morning, was not yet in the count, and is now).
+- `torah-weave/Admin/authors-categories.md`: a line for Genesis Unit 9 in section 1; a line under "Inward and outward" in section 3; a new set "Women and men" in section 4; a line in section 5; a row for Genesis 9 in the table of section 7; five lines in section 8.
+- Both pages had been changed by another chat (Exodus Unit 13) since this chat first read them; each was read again just before it was added to, and the additions made to the page as it then stood.
+
+**NOT modified:**
+- `genesis-unit-9-commentary.html`, `Akedah-divine-names-essay.html` and every other page of the site. `unit-plan-method.md`.
+
+**Changed after the close, at his word (12:31, "Yes"):**
+- `torah-weave/Admin/reading-the-author.md`, section 4: the paragraph on Elohim joined to another word narrowed (the bound form אלהי and the form with the article are not the name; אלהים after another word without the article is the name: "Yirat Elohim is not the same as Yirat HaElohim"). The project's copy `claude/reading-the-author.md` refreshed to match.
+
+**Decisions locked:**
+- Moshe, 2026-12-10, 12:04: "Let's leave it at men and go on to the next unit." The table closed is the sixth shown to him.
+- Columns outward focus / inward focus (his, 11:48, from Deut IV), in place of others / self (11:45); life and death declined (11:48); the section For Further Reflection (11:56, 12:00).
+- The names as the Hebrew has them: "You have confused Elohim with Ha Elohim" (9 Dec, 17:08); "Yirat Elohim is not the same as Yirat HaElohim" (12:02).
+
+**Discovered issues:**
+- `unit_facts.py`, on Genesis Unit 10, counts thirty-nine marks across and eight down in its first line; its lists have thirty and seven.
+
+**Current state:**
+- All changes in the working tree, NOT committed. No git command was run. The record, with his words and their times: `plan\genesis-commentary\genesis-unit-9-plan-RECORD-2026-12-09.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 10 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-10-START-PROMPT-2026-12-10.md`.
