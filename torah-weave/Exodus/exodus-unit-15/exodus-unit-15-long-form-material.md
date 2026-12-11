@@ -12,7 +12,22 @@ The unit is the tablets, and it is a sequence of revelation seen twice, once fro
 - (C, 11 Dec, about 14:45) On the columns as settled, three passages fall on the other side of their perspective on the data's division and on their own side on the Hebrew page's: 32:31–35 (Moses back with YHWH; in 1Bc, from below, on the data's); 33:4–6 (the people mourn; in 2A, from above, on the data's); 34:29 (Moses comes down; in 5A, from above, on the data's). Put to him twice; he closed the unit without answering, and answered after it (below).
 - (M, 14:07) Against a new division of Claude's that set the tent in Row 3: "the break that you have with 3A takes away something which I think is significant, that we see Moses acting out things that Havayah says he's going to do … So I think that those really have to stick together."
 
-- (M, 11 Dec, 15:03, after the close) "should be like the hebrew". The table set on the Hebrew page's divisions: Row 1 in four sub-rows (31:18 / 32:1–6 / 32:7–8 / 32:9–14 | 32:15–16 / 32:17–20 / 32:21–24 / 32:25–30); Row 2 in two (32:31–35 / 33:1–3 | 33:4–6 / 33:7–11); Row 5 at 34:28/29. Sub-row headings (C): the tablets; the calf; the calf told to Moses; the people seen; what the sin costs; not in your midst. On this division his horizontal link 32:9 / 32:25 stands across sub-row d, and 33:3 / 33:7 (what YHWH says, Moses does) across sub-row 2b. The data's link 32:1–4 / 32:23–24 now joins 1Ab to 1Bc. The site's data and the English page still have the older division; not changed.
+- (M, 11 Dec, 15:03, after the close) "should be like the hebrew". (C) Taken at first as the site's Hebrew page, and the table was set on it for half an hour. (M, 15:08) "You're really confusing me. The Hebrew row 1 has 3 sub-rows." His own Hebrew tables (2008, 2011, 2017; the Structured Torah) have three and agree with the data; the site's Hebrew page has four. (M, 15:34) "Just make it up [mark it] for us to deal with it when we come back to it. When we do the full commentary." The short form is back on the data's division. Left open for the long commentary.
+- (C) The table on the site's Hebrew page, as it stood from 15:03 to 15:34 (kept here for the long commentary):
+
+| | Column A: from above | Column B: from below |
+|---|---|---|
+| 1a. The tablets | 31:18 | 32:15–16 |
+| 1b. The calf | 32:1–6, the calf made | 32:17–20, the calf seen, the tablets broken, the calf burnt and drunk |
+| 1c. The calf told to Moses | 32:7–8, by YHWH ("they have made themselves a molten calf") | 32:21–24, by Aaron ("make us gods … and out came this calf") |
+| 1d. The people seen | 32:9–14, "I have seen this people" | 32:25–30, "Moses saw the people"; the sons of Levi |
+| 2a. What the sin costs | 32:31–35, "blot me out"; "on the day I visit"; the plague | 33:4–6, the evil word heard; mourning; the ornaments stripped |
+| 2b. Not in your midst | 33:1–3, "I will not go up in your midst" | 33:7–11, the tent "far from the camp" |
+| 3 | 33:12–16 | 33:17–23 |
+| 4 | 34:1–7 | 34:8–26 |
+| 5 | 34:27–28, the words written | 34:29–35, coming down, not knowing; the veil |
+
+On it his horizontal link 32:9 / 32:25 stands across one sub-row (1d), and 33:3 / 33:7 (what YHWH says, Moses does) across another (2b). Against it: YHWH speaks from above inside 2Ba (33:5); the data's link 32:1–4 / 32:23–24 joins 1Ab to 1Bc.
 
 ## Part 2. Threads, as the chevruta went
 
