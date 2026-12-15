@@ -92,6 +92,8 @@ Where it is kept follows the structure that already exists (Moshe, 29 Nov 2026: 
 
 The long commentary is written from the plan. The wider reading (the introduction, the units it stands with, his other writings) belongs to that stage.
 
+*Added 15 December 2026.* When the short tables of a whole book are finished, they go once to an outside reader (Gemini) for a blind sorting. How, and what is done with the answer: `outside-reader.md`, beside this page. A session on one unit does not read that page or use it.
+
 ## Where this comes from
 
 The method pages of the 2025 commentary project (`plan\commentary\sources\commentary-project-2025\`): a student and teacher dialogue on the unit first; the unit's table as a rule for each row, a description for each column, and each cell their "intersection"; a record kept for each unit. And the chevruta on Exodus Unit 1 of 29 November 2026, recorded in the status file under that date.
