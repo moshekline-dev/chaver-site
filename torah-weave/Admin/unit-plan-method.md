@@ -64,6 +64,23 @@ What is worked out, in the order of section 5 of `reading-the-author.md`:
 8. The words, to place the lines.
 9. The unit's place among the others.
 
+### From and to: tried on every unit
+
+*Added 16 December 2026, after the chevruta on Deuteronomy Unit 7.* Moshe: "I think that this is significant enough that we should have it in the instructions within the project of plan, where we are creating the right now the short summaries and then the full commentaries on each of the units, that each unit really should be tested in terms of from and to as one of the primary categories that we're looking to see expressions of."
+
+What it is. Column A runs *from* and column B runs *to*. It lies beneath many of the pairs that head columns: love and fear, inward and outward, self and other, the one who acts and the object of the act, setting out and arriving. It is a direction, and it says nothing yet of who is in the column. Each unit has its own fixed point, and that is the first thing to find: from whom or what, and to whom or what. In Deuteronomy Unit 7 it is the individual (what goes out from him / what comes to him or stands over against him). In Genesis Unit 16 it is a place (they journey / Jacob comes). In Exodus Unit 7 it is the deity (from the deity / to the people).
+
+How it is tried. After the columns have been looked for in the usual way (step 4), and not in place of that:
+
+1. Name the fixed point.
+2. Read every row across: does A go out from it, and does B come to it? The sides may be exchanged, as other pairs sometimes are.
+3. Write down the cells that resist, and ask of each where the movement is going and not only who begins it. ("When you go out to war", Deut 20:1, stands in column B: "what he's going out to is war on his enemies.")
+4. Say how far it reaches: the whole unit, some rows, one row, or not at all. Not at all is an answer, and is written down too.
+
+A pair this wide can be made to fit almost anything, so it is worth only as much as the cells that could have gone against it and did not. It is an element the author works with and need not be the heading of the columns. It does not push out the other pairs found in the unit, and they do not push it out.
+
+Where it is written. One line in the short form, under the categories: "*From and to:*", with the fixed point and how far it reaches. The resisting cells go in the long-form material. The unit's line in `authors-categories.md` says it as well, so that the units can be compared.
+
 ## What the session leaves
 
 *Changed 30 November 2026, after the chevruta on Exodus Unit 5, when the first draft of its short commentary came out as a full commentary in short. Moshe: "the idea with the short form is to have primarily the table with just the specific categories, so that at some point after we have finished the short forms, you will be able to encompass all of the tables to then determine how the categories are spread over the book and how they are utilized within tables, and then use that information for when we construct a larger commentary and more commentary about how units are connected within the book." And: "what we are doing is also a preparation for the long-form commentary. So we do want what you've written up ... you can divide this into pieces."*

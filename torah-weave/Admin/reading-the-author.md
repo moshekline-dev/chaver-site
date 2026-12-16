@@ -141,7 +141,7 @@ From his charts (the full review is `plan\commentary\charts-review-FIRST-READING
 1. **What is the unit's place in the Torah?** Its book, its place on the book's map, what stands before and beside it, who is on the stage.
 2. **What is its shape?** Look at the whole table before any part: how many rows and columns, whether the first and last rows stand apart as a frame, where the middle is. "The structure provides M's guide to reading the Unit."
 3. **What is the one thing this unit does?** Say it as a concept. It is right if it holds the parts together without forcing.
-4. **What pair of concepts do the columns represent?** With three columns, the outer two first and then the middle.
+4. **What pair of concepts do the columns represent?** With three columns, the outer two first and then the middle. *Then try from and to on every unit (added 16 December 2026 at Moshe's word: "one of the primary categories that we're looking to see expressions of"):* what is the unit's fixed point, does column A go out from it and column B come to it, and which cells resist? How it is tried, and where it is written, is in `unit-plan-method.md`, "From and to: tried on every unit".
 5. **What do the rows do?** With a frame, compare the first and last rows first, then read the rows between as steps from one to the other. With three rows, the two ends first and then the middle.
 6. **What set do the sub-rows of each row form?**
 7. **Can every cell be named from its row and its column?** Where one cannot, a row or a column is wrongly named.
@@ -449,6 +449,7 @@ The first unit of law whose plan was looked for from the beginning, and the firs
 - Counting roots decided nothing about the columns. The words came in afterward and agreed: in Row 4 "neighbor" stands five times on the right and never on the left, and "people" ten times on the left and never on the right.
 - The two ends gave the course of the rows early, and it held: toward the deity in Row 1, toward people in Row 4, with Rows 2 and 3 holding something of both. It is the frame and the centre of the four-row units once more.
 - Every sub-row took a subject that both columns share once the pair was plain: release, not empty-handed, the altar, testimony. Reading across each sub-row is how the pair is tested.
+- The heading does not cancel the other pairs. Claude treated each new pair as a rival of the last, and dropped what had worked when the next one came. He, 16 December: "I don't want to have single categories that are going to cause the other categories that we've seen to disappear. We still have to have identification of other elements that the author was working with." A pair that fails as the heading is kept, with its verses and how far it reaches. His chart of Deuteronomy Unit 4 already has these pairs together on one pair of columns: individual, love, inward, positive / communal, fear, outward, negative.
 - When he says that a thing is simple, stop and say it simply.
 - What worked from Claude's side: trying a heading on all fourteen parts and reporting where it failed, which is how expansion and contraction was given up; and seeing that the laws of the tree, the pillar and the blemished animal (16:21–17:1) are about what one sets up "for yourself", beside the Levites who serve at the same altar for all the tribes.
 
