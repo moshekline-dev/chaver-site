@@ -492,6 +492,22 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - From and to can come out as "not at all", and that is written down.
 - What worked from Claude's side: setting the order of the making beside the order of the plan, piece by piece, before proposing; saying which three pairs had been tried and where each broke; one resistance a turn, from a verse.
 
+## 7p. A seventeenth worked case: Exodus Unit 18, 17 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-unit-18-plan-RECORD-2026-12-17.md`. Beside it are the prepared page, the page of everything gathered and the three proposals. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-18\`. It is a unit of two rows and two columns with three sub-rows in its second row, the third unit of the building: the account of the metals, and the making of the priests' clothes.
+
+**What happened.** The first table, with its rows named from his outline of 2019, was shown a few minutes after the start, and the columns left blank. The site's data has none of his links for the unit, and the opening message said so; the unit's English page has nine. Claude set the making beside the plan in Unit 12 and found that the plan's two middle rows, "the names of the children of Israel" and "Holy to YHWH", are the two columns of the making, and that its columns run down the sub-rows. It proposed them for the columns, and said it could not read the second sub-row across: two stones beside the linen. He: "look into row sub row B as a middle". Claude had headed the three as a progression. Read as a middle between the first and the third, it held in both columns: the stones rest on the ephod and are engraved like the breastpiece; the linen is woven like the robe and holds the plate. The stones and the linen are unlike because the middle holds both ends. Claude asked what the middle was about. He answered with the whole: "Looks like the text itself is a weave." Then: "I think we have enough for the short view now."
+
+**What this case teaches.**
+
+- With three sub-rows, try two ends and a middle as well as a progression. The habit of section 4, "The structural middle is the conceptual middle", holds at the smallest size too.
+- Two cells that stand side by side and do not match may be the two halves of a middle. Ask of each what it takes from the part above it and from the part below it.
+- When a unit carries out a plan, set the two tables side by side. The rows of the one can be the columns of the other.
+- Look for his links in more than one place: the data, the English page, the English Word file. What one source lacks another may have.
+- "The Torah takes the shape of what it describes" (section 4). In a unit that makes woven clothes, look for the weave in the text itself.
+- He goes from a small thing to the whole in one step. When he does, follow him to the whole; the question left behind can wait for the long commentary.
+- What worked from Claude's side: the rows shown early; naming plainly the sub-row that could not be read, as in Unit 17; saying which headings were Claude's.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -510,5 +526,5 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are sixteen, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, Unit 12, its pair, the clothes, Unit 13, the priests made holy, four rows as a frame and a centre, Unit 14, the daily service, three rows and a fourth that gathers them, Unit 15, the tablets, five rows whose columns see the same events from above and from below, Unit 16, the people giving, three rows as heaven, the means and the world below, and Unit 17, the house made, whose columns hide and reveal; and of Deuteronomy Unit 7, a unit of law. The page needs several more, of different kinds of unit.
+- More worked cases. There are seventeen, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, Unit 12, its pair, the clothes, Unit 13, the priests made holy, four rows as a frame and a centre, Unit 14, the daily service, three rows and a fourth that gathers them, Unit 15, the tablets, five rows whose columns see the same events from above and from below, Unit 16, the people giving, three rows as heaven, the means and the world below, Unit 17, the house made, whose columns hide and reveal, and Unit 18, the count and the clothes, two rows and a middle sub-row; and of Deuteronomy Unit 7, a unit of law. The page needs several more, of different kinds of unit.
 - A trial on a unit Claude has not seen.
