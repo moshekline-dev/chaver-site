@@ -91,3 +91,14 @@ Unit 5 stands between the four units in Egypt and the four units of the road and
 - **The Philistines.** Claude: the road of the Philistines avoided for fear of war (13:17); "the inhabitants of Philistia" trembling, and no war (15:14). Asked at 19:03; not yet answered.
 - **The calf beside the sea.** Claude's observation with Moshe's approval (12 Nov 2026, 16:45): "war" (13:17; 15:3; 32:17) and "dances" (15:20; 32:19). From the status file.
 - **Holiness on both sides of the sea.** The Passover before it and the manna with the first Sabbath after it (12 Nov 2026, "Yes, that's correct"). The first "holy" said by people (15:11, his word of 8 Nov), and "the arc of revelation is for the supernatural to become the holy" (8 Nov).
+
+
+## Part 3. From the closing of the short form, 18 and 21 December 2026
+
+*The record, with his words and their times, is in the plan folder, `exodus-commentary\exodus-units-5-3-2-1-tables-RECORD-2026-12-18.md`.*
+
+- **From and to.** The fixed point is the sea (Claude's, accepted with the table). Column A is what lies behind it: "מארץ מצרים" (13:18), "מעבדנו" (14:5), "יצאים" (14:8), "מיד מצרים" (14:30). His vertical links down Column A stay at the sea's edge: "ים סוף" (13:18), "על הים" (14:2, 14:9), "על שפת הים" (14:30). Column C is what lies ahead: "לנחתם הדרך" (13:21), "הלכו ביבשה בתוך הים" (14:29; 15:19, his vertical links), "עד יעבר", "תבאמו ותטעמו בהר נחלתך" (15:16b–17). Column B holds both: the bones carried up "from here" (13:19); no graves in Egypt, to die in the wilderness (14:11); "ויסעו" (14:15); "עם זו גאלת … אל נוה קדשך" (15:13).
+- **"Not shown to Israel" and "Israel saw".** Asked whether Israel, seeing Egypt dead on the shore (14:30), is looking back, Moshe said "yes" (21 Dec, 06:01). Column A is hidden while it happens and seen once it is behind. Near to it, his own first trial for these columns: "pairing for A and C, like facing back and facing forward" (29 Nov, 17:52).
+- **Miriam's song.** Claude had counted 15:20–21 against from and to, as looking back at the horse and its rider, and as weak because it nearly repeats 15:1, which stands in Column A. Moshe: "Miriam's song looks back at the song that was sung before she began" (21 Dec, 06:03). In the Hebrew she answers them, "ותען להם" (15:21).
+- **Small resistances not taken further.** Egypt's end is told in Column C too (14:26–28; 15:19). "מסכת" (13:20) is a setting out from a place in Egypt, in Column C.
+- **Received from Manitou, for ourselves only.** Right, from above to below; left, from below to above. Column A ends with Pharaoh brought down, and Column C with the people brought up to the mountain; but Column C opens with YHWH going before them. It holds only in how each column ends. Not put to him.

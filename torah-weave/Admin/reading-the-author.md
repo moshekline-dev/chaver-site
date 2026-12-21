@@ -523,6 +523,24 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - A question left unanswered at the close goes to the long commentary and is not asked again.
 - What worked from Claude's side: the rows shown early; the headings taken from his words and said to be so; the one word that was Claude's named as Claude's.
 
+## 7r. A nineteenth worked case: Exodus Unit 5, 18 and 21 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-units-5-3-2-1-tables-RECORD-2026-12-18.md`. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-5\`. The unit's columns, rows and sub-rows had been settled with him on 29 and 30 November (case 7b), and only the cells were to be worded again, with one question to bring him.
+
+**What happened.** Before the table was shown, its divisions were checked in four places: the data, the site's English and Hebrew pages, and his English Word file. The draft of November had one cell beginning a verse too late; all four agreed on the other division, and Claude said so. The question he had set was this: Column A is said to be "not shown to Israel", and at its foot "Israel saw". Tried for from and to, with the sea as the fixed point, Column A became what lies behind the sea, and his vertical links down it all stay at the water's edge. Claude asked whether Israel, seeing Egypt dead on the shore, is looking back. He: "yes". So the two words are two moments of one column. Claude had counted Miriam's song against from and to, as looking back at the horse and its rider. He: "Miriam's song looks back at the song that was sung before she began." In the Hebrew she answers them.
+
+He stopped twice on the writing, not on the table. Of a line above the table, "It is the first of the three units that stand alone: the sea divides, the covenant joins, the tablets connect": "this is not a full sentence and not in my voice". Of the long sentence that replaced it: "too long, too complex. It's also not the way I write. Have you read the material about the voice and writing style?" It had not been read. Read, it gave the answer at once, and the next version was "much better". Then: "The plan commentary voice has to be read as part of the preparation for any session having to do with commentary or any form of writing." And of "(second part)" beside a verse number: "I can't follow them." "There's actually a universal convention for this, where parts of a verse can be noted as A and B."
+
+**What this case teaches.**
+
+- The lines above a table are writing, and they are his. Read the description of his voice (`plan\commentary\moshe-voice-from-his-own-writing-DRAFT-v1-2026-12-14.md`) before writing a word of them. Complete sentences of middle length, one thing to a sentence, joined by plain words. Not a list behind a colon, and not three points packed into one sentence.
+- A word of Claude's slips in through such lines: "the covenant joins" was Claude's, not his.
+- Write verse references as the reader knows them: 14:8a, 14:8b. A private shorthand in parentheses tells him nothing.
+- What looks like a contradiction inside one column can be two moments of it. Ask where the people stand when the second thing happens.
+- From and to can have a place for its fixed point, as in Genesis 16. Here it is the sea, and the column of what lies behind is seen only by looking back.
+- A cell that seems to resist may be looking at something nearer than Claude thought. Read what the verb says it does: she answers.
+- When he answers a question about one cell, change that cell and its line at once, and show the whole table again.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -541,5 +559,5 @@ The record, with his words and their times, is `plan\exodus-commentary\exodus-un
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are eighteen, of Exodus Units 4 (two), 5, 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, Unit 12, its pair, the clothes, Unit 13, the priests made holy, four rows as a frame and a centre, Unit 14, the daily service, three rows and a fourth that gathers them, Unit 15, the tablets, five rows whose columns see the same events from above and from below, Unit 16, the people giving, three rows as heaven, the means and the world below, Unit 17, the house made, whose columns hide and reveal, Unit 18, the count and the clothes, two rows and a middle sub-row, and Unit 19, the tabernacle set up and filled, a frame around one row of three; and of Deuteronomy Unit 7, a unit of law. The page needs several more, of different kinds of unit.
+- More worked cases. There are nineteen, of Exodus Units 4 (two), 5 (two, the columns in November and the cells and the voice in December), 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, Unit 12, its pair, the clothes, Unit 13, the priests made holy, four rows as a frame and a centre, Unit 14, the daily service, three rows and a fourth that gathers them, Unit 15, the tablets, five rows whose columns see the same events from above and from below, Unit 16, the people giving, three rows as heaven, the means and the world below, Unit 17, the house made, whose columns hide and reveal, Unit 18, the count and the clothes, two rows and a middle sub-row, and Unit 19, the tabernacle set up and filled, a frame around one row of three; and of Deuteronomy Unit 7, a unit of law. The page needs several more, of different kinds of unit.
 - A trial on a unit Claude has not seen.
