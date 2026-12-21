@@ -541,6 +541,22 @@ He stopped twice on the writing, not on the table. Of a line above the table, "I
 - A cell that seems to resist may be looking at something nearer than Claude thought. Read what the verb says it does: she answers.
 - When he answers a question about one cell, change that cell and its line at once, and show the whole table again.
 
+## 7s. A twentieth worked case: Exodus Unit 3, 21 December 2026
+
+The record, with his words and their times, is `plan\exodus-commentary\exodus-units-5-3-2-1-tables-RECORD-2026-12-18.md`. Beside it are the three tables Claude proposed. The short form and the long-form material are in the unit's folder, `torah-weave\Exodus\exodus-unit-3\`. It is a unit of five rows whose first and last rows have two cells, around three rows of three: the nine signs. Its plan was already his, Chapter 9 of *Before Chapter and Verse*.
+
+**What happened.** Claude headed the columns from the chapter's words on what they are like, "public" and "private", and the frame with a pair of its own making, "Moses is raised / Pharaoh is brought low". He went back to who is in them: "because Moses appears in all 3 columns, he can be ignored. Havaya is active in C. Pharaoh is active … in A. And Pharaoh and Havaya meet in B." And of the frame: "The framework has to do with Moses and Pharaoh." Claude tried it in every cell, said where it resisted, and saw that Moses in the frame stands where YHWH stands in the centre (7:1). He: "Yes, I think we have to be aware that this is a concentric structure." From there he went to the whole, that everything is done to make YHWH known, and to its centre, one word: "in column B of row 3, there's something which appears nowhere else in the Torah, an actual spelling out of the name Havaya" (הויה, 9:3). Claude brought the cell that still resisted, Pharaoh bargaining after the darkness. He: "That calling to Moses after the darkness is an epilogue. It's not part of the sign proper." Three other cells had been worded from such an epilogue, and were changed. Then "Yes."
+
+**What this case teaches.**
+
+- Leave out whoever is in every column, and see who remains. Persons can head columns before any category is looked for.
+- A chapter of his can hold two sets of headings. Take the one that says who acts, and put the one that says what it is like in the second line.
+- A frame can have a pair of its own. Ask which person or thing the two pairs share.
+- See the shape of the whole before the rows one by one: which row goes with which, and which stands alone. Then look at the centre of the centre, in the Hebrew, for something found nowhere else.
+- When he points to a word, search the whole Torah for it and say what was found.
+- A cell may hold the thing itself and what is said after it. Word it from the thing itself.
+- When one resistance is answered, try the answer on the other cells. It may show that they were worded wrongly.
+
 ## 8. Where the fuller material is
 
 - *Before Chapter and Verse*, the text without the Torah: `plan\commentary\sources\esoteric-woven-torah-2022.md`. Its four worked units are the best models of a full reading: Genesis 12, Leviticus 22, Genesis 1, Exodus 3.
@@ -559,5 +575,5 @@ He stopped twice on the writing, not on the table. Of a line above the table, "I
 - His closer correction of section 3. He read it on 29 November 2026 and said of it: "Yes, I think this is a pretty good way to start."
 - His older writings on the principles of the Torah's composition, other than the two read for this draft.
 - The charts of Leviticus and Numbers.
-- More worked cases. There are nineteen, of Exodus Units 4 (two), 5 (two, the columns in November and the cells and the voice in December), 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, Unit 12, its pair, the clothes, Unit 13, the priests made holy, four rows as a frame and a centre, Unit 14, the daily service, three rows and a fourth that gathers them, Unit 15, the tablets, five rows whose columns see the same events from above and from below, Unit 16, the people giving, three rows as heaven, the means and the world below, Unit 17, the house made, whose columns hide and reveal, Unit 18, the count and the clothes, two rows and a middle sub-row, and Unit 19, the tabernacle set up and filled, a frame around one row of three; and of Deuteronomy Unit 7, a unit of law. The page needs several more, of different kinds of unit.
+- More worked cases. There are twenty, of Exodus Units 3, the nine signs, a concentric unit with a frame of its own, 4 (two), 5 (two, the columns in November and the cells and the voice in December), 6 and 7, units of story, Units 8 and 9, the two units of law, Unit 10, the covenant at the middle of the book, Unit 11, the first plan of the tabernacle, with single frame rows, Unit 12, its pair, the clothes, Unit 13, the priests made holy, four rows as a frame and a centre, Unit 14, the daily service, three rows and a fourth that gathers them, Unit 15, the tablets, five rows whose columns see the same events from above and from below, Unit 16, the people giving, three rows as heaven, the means and the world below, Unit 17, the house made, whose columns hide and reveal, Unit 18, the count and the clothes, two rows and a middle sub-row, and Unit 19, the tabernacle set up and filled, a frame around one row of three; and of Deuteronomy Unit 7, a unit of law. The page needs several more, of different kinds of unit.
 - A trial on a unit Claude has not seen.
