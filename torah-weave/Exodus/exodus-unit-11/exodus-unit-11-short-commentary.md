@@ -4,7 +4,7 @@
 
 *Exodus 25:1–27:21 | Short form*
 
-**The unit's place in the Torah.** Unit 11 is the first unit after the covenant. It is also the first of the four units that give the plan of the tabernacle (Units 11–14). Moses has gone into the cloud for forty days (24:18), and YHWH speaks to him there. One speech runs from 25:1 to 30:10, and no one answers it. Unit 11 forms a pair with Unit 12, the priests' clothes. The house that is planned here is made in Unit 17. On the map Unit 11 stands across from Unit 3, in the same row. In Unit 3 a creation is taken apart, and here a house is put together.
+**The unit's place in the Torah.** Unit 11 is the first unit after the covenant. It is also the first of the four units that give the plan of the tabernacle (Units 11–14). Moses has gone into the cloud for forty days (24:18), and YHWH speaks to him there. One speech runs from 25:1 to 30:10, and no one answers it. Unit 11 forms a pair with Unit 12, the priests' clothes. The house that is planned here is made in Unit 17. On the map Unit 11 stands in the first long column, directly below Unit 3. In Unit 3 a creation is taken apart, and here a house is put together.
 
 **The one concept.** The unit is the plan of a house. YHWH took the people out of a house, and now they are to build one for him to enter. "Let them make me a sanctuary, and I will dwell in their midst" (25:8). At the two ends of the unit the children of Israel give. Between the two ends the house is laid out, from the ark outward to the court.
 
