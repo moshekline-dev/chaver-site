@@ -60,7 +60,7 @@ The unit is the covenant between YHWH and the people, "the joining of the separa
 
 ## Part 3. Left open
 
-- Whether Row 2 keeps the heading "the leaders" when its centre cell is the covenant with all the people beneath the mountain (asked with the first proposal, 8 Dec; he turned to his own writings and did not answer).
+- Whether Row 2 keeps the heading "the leaders" when its centre cell is the covenant with all the people beneath the mountain (asked with the first proposal, 8 Dec; he turned to his own writings and did not answer). **Answered 23 Dec 2026, 13:29 (M):** "Well, the center of a unit often has special characteristics that are associated with it being in the center of the unit. However, since it's Moses who is carrying out all the actions here, and we're focusing as well on the elders who are called up and see the vision, I think that the description of it being leaders is still satisfactory." (C) In the Hebrew every act of 24:4–8 is Moses' own, or done by those he sends: he writes, rises early, builds, sends, takes, throws, reads and speaks.
 - Whether Column A is Moses' leadership narrowing until it reaches the one who will follow him (asked 8 Dec, 22:01; he closed the unit).
 - Whether the word heard and the deity seen belong as second lines of the outer columns (in the study file of 14 Oct 2026 and his 2011 class; not put to him in this chat).
 - The pair of the human side and the deity's side running both down the rows (the published introduction) and across the columns (2025; 12 Oct 2026); his question of 17 Oct 2026, whether the unit's columns produce the same relations as its rows.
