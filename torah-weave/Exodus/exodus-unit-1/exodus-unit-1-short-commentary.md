@@ -1,0 +1,34 @@
+<!-- Exodus Unit 1, short form. Closed 23 December 2026 at Moshe's word (11:39: "Yes."). The short form is the unit's table with its categories and a few lines above it: the short summary that will stand at the beginning of the commentary. What is whose. Moshe's: the columns as "Communal (Israel)" / "Individual (Moses)" (his Hebrew tables with comments, 2017) and "Macro-Israel" / "Micro-Moses" (2008), here in the unit's own words; "the details of the people's redemption is laid out" / "the hands of the redeemer" (16 Nov 2026); Row 1 "Israel without its deity" and Row 3 "the revelation of Havaya as Israel's deity" (29 Nov 2026); Row 2 "Israel calls out to God / God calls out to Moses" (2017); the second lines of the rows (16 Nov 2026); the sub-rows of Row 3, signs, words, representation, conclusion (2008); the one concept, from his words of 16 Nov 2026. His on 23 December 2026: that YHWH "has not been revealed yet" when the midwives fear the deity (1:17), so that Row 1 is without him; that the midwives may be Egyptian. Claude's: "the many" and "the one" as second lines; the headings of the sub-rows of Row 1, from his horizontal links; "the going", from his links at 3:21 and 4:18; from and to; the lines above the table; the wording of every cell, each read in the Hebrew. He accepted the table whole. Divisions: the same in the site's data, on the site's English and Hebrew pages, in his Hebrew tables of 2008, 2011 and 2017 and in English Torah Text.docx. The title is the unit's description on the map of Exodus; the site's data has "Oppression and Call of Moses". The published commentary, exodus-unit-1-commentary.html, is not changed; it is to be rewritten from this short form (his decision of 14 December 2026). Markdown, not yet a page of the site and not linked from anywhere. Beside it, exodus-unit-1-long-form-material.md. In the plan folder, exodus-commentary: the prepared page, the page of collected sources and the record of the chevruta, all of 2026-12-23. -->
+
+# Exodus Unit 1: The people in Egypt, and one man at the bush
+
+*Exodus 1:1–4:18 | Short form*
+
+**The unit's place in the Torah.** Unit 1 opens the book of Exodus. It is the first of the four units in Egypt, and it forms a pair with Unit 2. Genesis ended in Joseph's Egypt, where Elohim was known and YHWH was not. YHWH has not spoken since he told Jacob to return to the land of his fathers (Gen 31:3). In this unit he speaks again. Here too the word "holy" is heard for the first time since the seventh day of creation (3:5).
+
+**The one concept.** YHWH is revealed to one man, so that a whole people will come to know him. The deity speaks to an individual, and it is then that man's task to bring back what he has heard. So the unit first makes Moses the equivalent of the whole people. It sets Israel and Moses side by side, and it tells his life in the words that it uses for theirs.
+
+**The categories.**
+- *Columns:* Israel / Moses, the many and the one. The marked words down each column say the same. Israel is "many and mighty" in all three parts of Row 1 (1:7, 9, 20). In Moses' column one child grows up and is named, and he names his son (2:10, 11, 22).
+- *Rows:* three stages of revelation. Row 1 tells of Israel and of Moses, before YHWH has been revealed to either of them. In Row 2 Israel calls out to the deity, and the deity calls out to Moses. In Row 3 the deity and Moses speak together.
+- *Sub-rows:* in Row 1, a man and his house, their burdens, sons and daughters. In Row 3, signs, words, representation, and the going that concludes them. Row 2 is not divided.
+- *From and to:* In Rows 1 and 3 the fixed point is Egypt, and the two columns move in opposite directions. In Row 1 Israel comes to Egypt and Moses flees from it. In Row 3 Israel is to go up out of Egypt and Moses goes back to it. In Row 2 the fixed point is the deity: the cry goes up to him, and the call comes from him. This holds for each cell as a whole, and not for every part of it.
+
+| | **Column A: Israel**<br>*The many*<br>Read down: the redemption of the people is laid out | **Column B: Moses**<br>*The one*<br>Read down: how he becomes the hands of the redeemer |
+|---|---|---|
+| **Row 1: Israel without its deity**<br>*Before revelation* | | |
+| a. A man and his house | **1Aa:** The sons of Israel come to Egypt, each man and his house, and become a people that fills the land; no deity is named<br>1:1–7 | **1Ba:** Moses is born to a man of the house of Levi, and becomes the son of Pharaoh's daughter; no deity is named<br>2:1–10 |
+| b. Their burdens | **1Ab:** Israel is given burdens, and officers over it; the only voice heard is that of a king who did not know Joseph<br>1:8–14 | **1Bb:** Moses sees their burdens and strikes an Egyptian, though no one has sent him; asked who set him as an officer, he has no answer, and flees<br>2:11–15 |
+| c. Sons and daughters | **1Ac:** The king orders Israel's sons killed and its daughters left alive; the midwives, who fear the deity, keep the sons alive<br>1:15–22 | **1Bc:** Moses is given a daughter of Midian and has a son, and names him for what he has been, a stranger in a foreign land<br>2:16–22 |
+| **Row 2: Israel calls out to the deity, and the deity calls out to Moses**<br>*The source of revelation* | **2A:** The cry of Israel goes up out of its labour, and Elohim hears, remembers his covenant, sees and knows<br>2:23–25 | **2B:** Elohim calls to Moses by name out of the burning bush, and the ground on which he stands is holy<br>3:1–5 |
+| **Row 3: YHWH revealed as Israel's deity**<br>*The revelation* | | |
+| a. Signs | **3Aa:** YHWH has seen Israel's affliction and will bring it up out of Egypt; the sign is still to come, when the people serve the deity on this mountain<br>3:6–12 | **3Ba:** Moses fears that he will not be believed, and is given signs to show that YHWH has appeared to him<br>4:1–9 |
+| b. Words | **3Ab:** Israel will ask his name, and is to be told two: Ehyeh, and YHWH, the deity of its fathers<br>3:13–15 | **3Bb:** Moses is not a man of words, and YHWH, who sets a mouth for man, will be with his mouth<br>4:10–12 |
+| c. Representation | **3Ac:** Moses and the elders are to speak for Israel before the king, who will refuse until YHWH sends out his own hand<br>3:16–21a | **3Bc:** Moses asks that someone else be sent, and is given Aaron to be his mouth; he will be to Aaron as a deity<br>4:13–17 |
+| d. Conclusion: the going | **3Ad:** Israel will go out of Egypt, and not empty-handed<br>3:21b–22 | **3Bd:** Moses asks leave of Jethro to go back to his brothers in Egypt<br>4:18 |
+
+**Figure 1.** Unit 1 in its two columns and three rows. One verse is divided between two cells: 3:21, before "and it shall be, when you go".
+
+---
+
+**Read the structured text:** [Exodus Unit 1 with color-coded patterns](/torah-weave/Exodus/exodus-unit-1/exodus-unit-1)

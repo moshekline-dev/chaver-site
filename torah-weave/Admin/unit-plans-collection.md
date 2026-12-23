@@ -62,9 +62,57 @@ The short commentary to read in full as the model of the form is the most recent
 
 *Note of 21 December 2026, on Exodus Unit 3.* Exodus Unit 3 is entered below, closed by him on this day ("Yes"), on the third table and in under half an hour. Five things for the next unit. First, leave out whoever is in every column: "because Moses appears in all 3 columns, he can be ignored." What is left names the columns: Pharaoh, YHWH and Pharaoh, YHWH. It stood in his own Figure 29, and Claude had passed it over for "public" and "private", which tell what the columns are like and not who is in them. Second, a frame can have a pair of its own, other than the pair of the centre: "The framework has to do with Moses and Pharaoh." This settles how the two cells of a frame row are headed. Third, look at the whole before the rows: "we have to be aware that this is a concentric structure", 1 with 5, 2 with 4, and 3 alone. Then ask what stands at the centre of the centre. Fourth, a sign or a case may be followed by an epilogue that is "not part of the sign proper". Word the cell from the thing itself, not from what comes after it. Fifth, the resistance Claude brought in one cell (Pharaoh in the darkness) was answered in a line, and showed that three other cells had been worded from the wrong part.
 
+*Note of 23 December 2026, on Exodus Unit 2.* Exodus Unit 2 is entered below, closed by him on this day: "Yes, it's okay." Unit 3 stays the model of the form. One thing for the next unit. Claude opened with a question left in the record of 21 December, on the beating of the officers (5:14), without having read the unit in that chat. He: "I really don't understand what the problem is. Have you read the whole unit, or are you just bringing up a question which you found?" Read whole, the unit answered it at once: the beating and the officers' plea before Pharaoh (5:14–19) are one scene. So a question carried over from a record is not put to him until the whole unit has been read in the Hebrew in the same chat, and the question still stands.
+
+*Note of 23 December 2026, on Exodus Unit 1.* Exodus Unit 1 is entered below, closed by him on this day ("Yes"). All nineteen units of Exodus now have a short form. Unit 3 stays the model of the form. Four things for the next unit. First, open every file of his that has the unit's table. His Hebrew tables of 2017 have headings of his own over the columns and beside the rows of this unit, and two preparation sheets had missed them. Second, his answer to a question is not always for the cell. Asked about the midwives, he said that YHWH had not yet been revealed; Claude wrote it into the cell, and he had it taken out. Third, do not say of a person what the text does not say. The midwives are nowhere said to be of Israel, and he had pointed this out on 18 November. Fourth, that correction showed a pair across the sub-row which nobody had seen (1:17 / 2:19). It went into the long-form material as a note, at his word.
+
 (The short description of Exodus Unit 1 in the plan folder was a first trial of the form and is not part of the collection. Moshe, 29 Nov 2026: "I would leave out Unit 1. We just did that as a test.")
 
 ## The entries
+
+### Exodus Unit 1: The people in Egypt, and one man at the bush (1:1–4:18)
+
+*Three rows, two columns; three sub-rows in Row 1, none in Row 2, four in Row 3. Short form: `torah-weave\Exodus\exodus-unit-1\exodus-unit-1-short-commentary.md`, with `exodus-unit-1-long-form-material.md` beside it. Closed by Moshe on 23 December 2026: "Yes." The record, with his words and their times: `plan\exodus-commentary\exodus-unit-1-plan-RECORD-2026-12-23.md`. The published long commentary is to be rewritten from it.*
+
+- **What the unit is.** YHWH is revealed to one man, so that a whole people will come to know him. The deity speaks to an individual, whose task is to bring back what he has heard, and so the unit first makes Moses "the equivalent of the whole people" (16 Nov).
+- **The columns.** Israel / Moses, the many and the one: his "Communal (Israel)" / "Individual (Moses)" (2017). Read down, "the details of the people's redemption is laid out" / "the hands of the redeemer" (16 Nov). His vertical links say the same: a people many and mighty (1:7, 9, 20) / one child who grows and is named (2:10, 11, 22).
+- **The rows.** Israel without its deity / Israel calls out to the deity, and the deity calls out to Moses / YHWH revealed as Israel's deity (his, 29 Nov and 2017); before revelation / its source / the revelation (his, 16 Nov).
+- **Row 1 and the midwives.** They fear the deity (1:17), but "Havaya has not been revealed yet at that point" (23 Dec). They "might be Egyptian midwives".
+- **The sub-rows.** Row 1: a man and his house / their burdens / sons and daughters (Claude's, from his horizontal links). Row 3: signs / words / representation / conclusion, the going (his, 2008).
+- **From and to.** In Rows 1 and 3 the fixed point is Egypt, and the columns move in opposite directions: Israel comes and Moses flees; Israel is to go up and Moses goes back. In Row 2 it is the deity: the cry goes up to him, the call comes from him. For each cell as a whole. (Claude's, accepted with the table.)
+- **Its place.** The first unit of the book and of the four in Egypt; the pair of Unit 2.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | The many and the one, a people and the man who stands for it (as in Exodus 7, with the sides exchanged) |
+| Rows | Stages of revelation (as in Exodus 6 and 15), with a middle in which the two call to each other |
+| What decides the rows | Who speaks to whom: people among themselves; each calling out; the deity with Moses |
+| Sub-rows | One subject shared across the two columns |
+| From and to | A place, Egypt, in the outer rows; the deity in the middle row |
+| The unit as a whole | From a people without its deity to the deity's name, given to one man to carry back |
+
+### Exodus Unit 2: Before Pharaoh: the refusing begins (4:19–6:28)
+
+*Three rows, two columns; three sub-rows in Row 1, two in Row 2, four in Row 3. Short form: `torah-weave\Exodus\exodus-unit-2\exodus-unit-2-short-commentary.md`, drawn from the published long commentary beside it. Closed by Moshe on 23 December 2026: "Yes, it's okay." The record: `plan\exodus-commentary\exodus-units-5-3-2-1-tables-RECORD-2026-12-18.md`.*
+
+- **What the unit is.** YHWH's authority is brought before Pharaoh, who has an authority of his own. Pharaoh refuses it, and YHWH answers by saying who he is (6:2). (Claude's wording.)
+- **The columns.** The source of authority / those who speak for it, from his "source of authority" and "a representation of authority" (26 Nov). On the same columns the physical / the spoken (his, 26 Nov), the hand and the mouth of 4:16–17. "Moses alone / Moses with Aaron" holds in Rows 1 and 3 only.
+- **The rows.** YHWH's word is sent / Pharaoh's answer / YHWH's answer (the published table; his "That sounds pretty accurate", 26 Nov). In Row 2 neither brother appears and YHWH does not speak.
+- **The sub-rows.** In each, the two columns share one subject. 1c is a danger no one expected, on both sides (his, 26 Nov). Row 3: a complaint, an answer, who he is and who they are, how it ends. (Headings Claude's.)
+- **From and to.** The fixed point is the one who commands. His command goes out from him / the word is brought to those who are to hear it. Clear in Row 1, and only in part in Rows 2 and 3. (Claude's.)
+- **Its place.** The second unit in Egypt and the pair of Unit 1, where Aaron is promised. Here he comes.
+
+What kind of thing each of these is, for setting beside other units:
+
+| | In this unit |
+|---|---|
+| Columns | The one who has authority and those who represent it; what is done and what is said |
+| Rows | A word and its answers, with the other side's answer in the middle |
+| What decides the rows | Who commands: YHWH, Pharaoh, YHWH |
+| Sub-rows | One subject shared across the two columns |
+| The unit as a whole | One message, sent, refused and answered |
 
 ### Exodus Unit 3: Nine plagues (6:29–11:10)
 
@@ -659,4 +707,4 @@ How the session went, for the next Genesis unit. The first table held to the siz
 
 ## What the collection shows so far
 
-Twenty-five units are entered: Exodus 3, the nine plagues (21 December 2026), Exodus 4 and 6, the units on the two sides of the sea, Exodus 5, the sea (21 December 2026), Exodus 19 (17 December 2026), Exodus 7 (7 December 2026), Exodus 8 and 9, the two units of law (7 and 8 December 2026), Exodus 10, the covenant (8 December 2026), Exodus 11, the house (9 December 2026), Exodus 12, the priests' clothes (9 December 2026), Exodus 13, the priests made holy (10 December 2026), Exodus 14, the daily service (10 December 2026), Exodus 15, the tablets (11 December 2026), Exodus 16, the people give (16 December 2026), Exodus 17, the house is made (16 December 2026), Exodus 18, the count and the clothes (17 December 2026), Genesis 1 (6 December 2026), Genesis 2 (7 December 2026), Genesis 3 (7 December 2026), Genesis 5 (9 December 2026, closed for now), Genesis 6 (9 December 2026), Genesis 7 (9 December 2026), Genesis 8 (9 December 2026) and Genesis 9 (10 December 2026). This section was to be written when there were three entries; it is not yet written.
+Twenty-seven units are entered, among them all nineteen of Exodus: Exodus 1 (23 December 2026), Exodus 2 (23 December 2026), Exodus 3, the nine plagues (21 December 2026), Exodus 4 and 6, the units on the two sides of the sea, Exodus 5, the sea (21 December 2026), Exodus 19 (17 December 2026), Exodus 7 (7 December 2026), Exodus 8 and 9, the two units of law (7 and 8 December 2026), Exodus 10, the covenant (8 December 2026), Exodus 11, the house (9 December 2026), Exodus 12, the priests' clothes (9 December 2026), Exodus 13, the priests made holy (10 December 2026), Exodus 14, the daily service (10 December 2026), Exodus 15, the tablets (11 December 2026), Exodus 16, the people give (16 December 2026), Exodus 17, the house is made (16 December 2026), Exodus 18, the count and the clothes (17 December 2026), Genesis 1 (6 December 2026), Genesis 2 (7 December 2026), Genesis 3 (7 December 2026), Genesis 5 (9 December 2026, closed for now), Genesis 6 (9 December 2026), Genesis 7 (9 December 2026), Genesis 8 (9 December 2026) and Genesis 9 (10 December 2026). This section was to be written when there were three entries; it is not yet written.
