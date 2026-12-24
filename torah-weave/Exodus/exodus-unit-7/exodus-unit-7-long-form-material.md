@@ -127,3 +127,24 @@ Row 1 fits the two columns: the reader is in the fog with Jethro coming out of n
 - The headings of the two middle rows say nothing of law, in a unit he calls revelation through law. (C)
 - The name of the unit. The names of the cells are Claude's.
 - Not opened in these chats: Unit 15 (33:18–23); the units after this one; his Exodus files of 2011 and 2017 other than his table of the altar law.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 7 tells of the revelation at Mount Sinai. It is the second of the four units between the sea and the covenant (Units 6–9), and it stands beside Unit 6. In Unit 4 Israel received its calendar, and here it receives its law. A people needs both in order to be a nation. At the end of the unit YHWH gives the law of the altar. With it he begins one long speech to Moses, which goes on through the laws of Units 8 and 9 and ends in Unit 10.
+
+**What the unit is about.** The unit is about revelation through law, and also about the revelation of YHWH directly to the people. Row by row the deity comes nearer. First he is heard of, then he sends word, then he comes down, and at the end he speaks. Elohim speaks the Ten Words, and he speaks them in the voice of YHWH: "I am YHWH your deity" (20:2). The people see the cloud and stand far off. The reader is given the words.
+
+- *Columns:* from the deity / to the people. Moses stands between the two. A second pair lies on the same columns. Column A is what takes place behind the cloud, and Column B is the cloud that the people see. The cloud and the smoke are named only in Column B.
+- *Rows:* a frame around a core. Row 1 is human law, the order of judges that prepares the way. Row 4 is divine law. One movement also runs through all four rows, as the deity comes nearer.
+- *Sub-rows:* in Row 3, first the people are made holy, and then comes the mountain. In Row 4, first there is standing apart, and then there are the words.
+- *From and to:* here the pair is the columns themselves, and the fixed point is the deity. Each row runs across from him to the people. The last sub-row is different, because the Ten Words go to the reader. The people are given the altar, through Moses.
+- *The order of the telling:* some things in the unit are told out of the order in which they happened. All of them stand in Column A. They are part of the smoke around the revelation.
+
+**The cells that were worded again, as they were:**
+
+- **3Bb:** He comes down before the people at the foot of the mountain: cloud, smoke, horn, a voice
+- **4Aa:** YHWH speaks from the top of the mountain: the people are to be kept back
+- **4Ab:** Elohim speaks to the reader: the Ten Words
+- **4Bb:** YHWH speaks to the people through Moses: the altar

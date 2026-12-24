@@ -74,3 +74,29 @@ The unit is the daily service, the fourth unit of the plan and "a summation Unit
 - Whether "תיקון הנפש, הגוף, והעולם" falls on the centre and the frame (A, not put to him); since 12:17 the rows are Shana, Nefesh, Olam.
 - Whether the "Two Unique Creators" of 2019 are Bezalel and Oholiab, or Bezalel and YHWH (asked 12:12, not answered).
 - That Row 4 sums up the three in one verse, 31:17 (C, not answered).
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 14 is the last of the four units that give the plan of the tabernacle (Units 11–14), and it forms a pair with Unit 13. The two units open with almost the same words: "and this is the thing that you shall do" (29:1), "and this is what you shall do" (29:38). The first row ends the one speech of YHWH to Moses that began at 25:1. From 30:11 on, every cell opens a speech of its own. On the map the unit stands at the foot of the second long column, with Units 2, 4 and 12. All the units of that column carry the risk of death, and here Aaron and his sons wash "so that they do not die" (30:20–21). The plan ends with the Sabbath, and after the tablets the building begins with the Sabbath (35:1–3).
+
+**What the unit is about.** The unit is the daily service, which goes on continually and "for your generations". It is also the summation of the three units before it. Its first three rows go back to those units, one row to each. The three rows are time, person and world. The last row is wisdom, which combines the three for the sake of the work.
+
+- *Columns:* the children of Israel / and you shall make. They are persons and things, the pair of Unit 13 with its sides exchanged. In Column A YHWH speaks of what concerns the children of Israel (29:43; 30:12, 31). In Column B he says "and you shall make" (30:1, 18). In Row 4 the two meet in the work, which the makers do and which the Sabbath stops.
+- *Rows:* three rows, and a fourth that gathers them. Row 1 is time (Shana): the day, the morning and the evening, and once in the year. Row 2 is the person (Nefesh): the ransom that each man gives for his life, and the washing of hands and feet. Row 3 is the world (Olam), and here it is the made world of the tabernacle. Row 4 is wisdom. It is put into the heart, it makes the whole tabernacle, and through the Sabbath it becomes knowing (31:3, 6, 13).
+- *Back to the three units:* the rows go back to the house, the priests' clothes and the seven days, in the order of Units 11, 12 and 13.
+- *The close:* Row 4 returns to Row 1. "And they shall know that I am YHWH" (29:46) comes back as "to know that I am YHWH who makes you holy" (31:13).
+- *Sub-rows:* none.
+- *From and to:* not found. The unit is about what goes on without ceasing, and nothing in it sets out or arrives.
+
+**The cells that were worded again, as they were:**
+
+- **1A:** Time, for the children of Israel: the altar's lamb every day, morning and evening, "a continual burnt offering for your generations", where YHWH meets them
+- **1B:** Time, in a thing made: the incense altar, its incense morning and evening, "continual", and atonement on it once in the year
+- **2A:** Nefesh, of each of the children of Israel: his half shekel, "a ransom for his life" (כפר נפשו), "for a remembrance before YHWH"
+- **2B:** Nefesh, in a thing made: the basin, hands and feet washed "so that they do not die"
+- **3A:** The made world, for the children of Israel: the oil laid on the tent, the ark and every vessel, and on Aaron and his sons; not on the flesh of a man
+- **3B:** The made world, in a thing made: the incense of spices, set before the testimony in the tent; none made like it
+- **4A:** Wisdom for the work: Bezalel filled with the spirit of Elohim "in wisdom, in understanding and in knowledge", and wisdom in every wise heart, to make all of it
+- **4B:** Wisdom as knowing, "to know that I am YHWH who makes you holy": the Sabbath a sign, the work stopped; in six days he made heaven and earth, and rested

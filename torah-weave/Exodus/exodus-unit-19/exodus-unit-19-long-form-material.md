@@ -93,3 +93,25 @@ The last table of that file sets the three cells side by side, piece by piece. I
 - **The garments' verse is the same in the list and in 2A:** "את בגדי השרד לשרת בקדש את בגדי הקדש לאהרן הכהן ואת בגדי בניו לכהן" (35:19 / 39:41).
 - **Only in 2C:** the testimony put into the ark (40:20; commanded in 25:16, 21); north and south (40:22, 24; commanded in 26:35); "before YHWH" (40:23, 25); the burnt offering and the grain offering (40:29); the washing (40:31–32; commanded in 30:19–20).
 - **Left out of 2C, though commanded in 2B:** all of 40:9–15: the oil, the anointing, "holy", Aaron and his sons clothed. Left out of 2B: the parts of the tabernacle, the poles, the cover.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 19 is the last unit of Exodus. It is also the last of the four units in which the tabernacle is built (Units 16–19), and it forms a pair with Unit 18. In Unit 16 each person brought what his heart lifted him to bring. Here the whole of the nation comes together to bring the formed parts of the tabernacle to Moses. Nothing more is made. In the plan YHWH promised to dwell in the midst of the children of Israel (25:8; 29:45), and the promise is kept in the last row of this unit.
+
+**What the unit is about.** The unit completes a second creation. It is framed by the words that close the first creation (Gen 2:1–2): the work "was finished" (39:32), and "Moses finished" the work (40:33). Between these two the tabernacle is assembled. What the children of Israel made lies in pieces. The word of YHWH gives each piece its place, and Moses joins the pieces into one house. Then the glory of YHWH fills it.
+
+- *Columns:* the pieces / the word / the house. This is the pair of separate and connected, as in Unit 11, with a middle that joins the two. The pieces have no place of their own until the word gives a place to each.
+- *Rows:* a frame around one row. In Row 1 the children of Israel have finished the work. In Row 3 Moses finishes it, and the glory fills the house. Row 2 stands between them. It is the assembling, in three stages, and each stage has a column.
+- *Sub-rows:* none.
+- *The layout:* Rows 1 and 3 run across the whole page. The headings of the columns belong only to Row 2, and so they stand under Row 1.
+- *From and to:* the fixed point is Moses. The pieces come to him from the people, and the word comes to him from YHWH. Then the house goes up from his hands. It holds in the three cells of Row 2.
+
+**The cells that were worded again, as they were:**
+
+- **1:** All the work is finished: the children of Israel have done all that YHWH commanded Moses
+- **2A:** The pieces, every one made and none yet in its place, are brought to Moses, who sees them and blesses the makers
+- **2B:** The word gives each piece its day and its place, and the oil that will make it holy
+- **2C:** The house stands, each piece in its place beside the others, "as YHWH commanded Moses"
+- **3:** The work is finished, and the glory of YHWH fills it; Moses cannot come in, and the cloud will lead Israel in all their journeys

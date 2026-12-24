@@ -85,3 +85,30 @@ The house is made, by hands (M, 2019: "Hands"; "The raw materials turn into the 
 - (C) The bread of the face: "לחם פנים לפני תמיד" (25:30); set out in Unit 19 (40:23). The making names the table and its vessels (37:10–16).
 - (C) From and to, tried as the method asks. No fixed point was found from which one column goes out and to which the other comes; nothing in the unit moves. The direction is down the rows. Beside what he received from Manitou: not tried in the table; the thought on the order of telling inside the cells is above, under "Not put to him".
 - (C) For the pair 16–17, to be written at the end of the long commentary on this unit: the heart, then the hands (2019); the private gifts made public (30 Oct 2026); the mirrors as the one gift whose giver is named in this unit.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 17 is the second of the four units in which the tabernacle is built (Units 16–19), and it forms a pair with Unit 16. The private gifts of Unit 16 are turned here into the materials of the public tabernacle. The unit carries out the plan of the house in Unit 11. It also makes the incense altar, the oil, the incense and the basin of Unit 14. The order is not the order of the plan, because here the dwelling is made first and the ark after it. The unit tells only the making. It does not say what anything is used for, and no deity is named in it.
+
+**What the unit is about.** The unit is about hands and what they make. The raw materials turn into the physical centre of the nation and the seat of the divinity. The house that the hands make hides and reveals at the same time. The most hidden thing in it is also the most revealing, because that is where the deity reveals himself.
+
+- *Columns:* hides / reveals. The pair says what each side does, and not what its things are. The screens mask and hide, while the lampstand gives light and reveals. Some of the things reveal by their use, and the use is known from the plan. YHWH speaks from between the cherubim (25:22), and the bread of the face is set out on the table (25:30).
+- *Rows:* from within outward. Row 1 is the dwelling, which is inside. Row 2 is the altar, and there are two of them, one within and one without. Row 3 is the court, which is outside. The revealing moves outward too, from the place where it is most hidden to the place where all can see.
+- *Sub-rows:* Row 1 has four parts. In each of them a layer of the dwelling hides what stands beside it.
+- *From and to:* not found for the columns. The movement is down the rows, from the ark outward, as in Unit 11.
+
+**The cells that were worded again, as they were:**
+
+- **1Aa:** The dwelling's own covering: the curtains, joined into one
+- **1Ba:** The ark: the most hidden thing, and where the deity reveals himself
+- **1Ab:** The tent over the dwelling, and the coverings of skins above
+- **1Bb:** The cover and its cherubim, the place he speaks from
+- **1Ac:** The boards, standing, a wall joined by bars
+- **1Bc:** The table of the bread of the face, which is shown
+- **1Ad:** The veil and the screen of the door mask
+- **2A:** The altar within, of incense, gold, out of sight
+- **2B:** The altar without, of burnt offering, bronze, where all can see
+- **3A:** The basin: the women's mirrors made into it, and what they showed hidden
+- **3B:** The court around, open ground outside, where all can see

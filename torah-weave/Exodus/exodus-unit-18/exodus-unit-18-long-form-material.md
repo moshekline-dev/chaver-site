@@ -78,3 +78,21 @@ The rows of the plan are the columns of the making, and the plan's columns (oute
 - (C) 39:3 is not in the plan (28:6): the gold beaten into sheets and cut into threads, "to work it in the midst of the blue and in the midst of the purple and in the midst of the scarlet and in the midst of the linen". The account tells what the silver and the bronze became (38:27–28, 30–31) and does not tell what the gold became (38:24). So Row 1's gold (1B) and yarn (39:1) are woven together at the head of Row 2 (2Aa), across the diagonal.
 - (C) One thread runs through all eight parts: YHWH's command to Moses.
 - (C) Against it: the silver and the bronze of Row 1 go into the house and not into the clothes.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 18 is the third of the four units in which the tabernacle is built (Units 16–19), and it forms a pair with Unit 19. It counts what was given in Unit 16, together with the half shekel of Unit 14, and it makes the clothes that were planned in Unit 12. No deity was named in the making of the house in Unit 17. Here the command of YHWH is named in every part of the table, and through the commandments YHWH becomes realized in the unit.
+
+**What the unit is about.** What the people gave and made becomes clothes, and the clothes carry two writings. Each of the two is engraved like a seal (39:14, 30). One is the names of the children of Israel, and the other is "Holy to YHWH". The unit tells how the clothes are woven, and its own text is a weave as they are.
+
+- *Columns:* the names of the children of Israel / Holy to YHWH. Column A is Israel, by name and by tribe. Column B is what is set apart for YHWH, and what serves. In Unit 12, where the clothes are planned, the same two writings belong to the two middle rows.
+- *Rows:* an account and a making. Row 1 counts and weighs the materials, and Row 2 tells what is made of them. The last verse of the account (39:1) already opens the making.
+- *Sub-rows:* Row 2 has three parts, and the second is a middle between the other two. The first part is woven. The third part is engraved, and it is tied with a thread of blue. The middle has one of each, the engraved stones in Column A and the woven linen in Column B. It also says for whom they are: "for the children of Israel" (39:7), "for Aaron and for his sons" (39:27).
+- *From and to:* not found. The pair is one of belonging and not of movement.
+
+**The cells that were worded again, as they were:**
+
+- **1A:** The account by name: Ithamar for the Levites, Bezalel of Judah, Oholiab of Dan
+- **1B:** The account of what is made holy: gold, silver and bronze for the sockets of the holy place, and yarn for the holy garments

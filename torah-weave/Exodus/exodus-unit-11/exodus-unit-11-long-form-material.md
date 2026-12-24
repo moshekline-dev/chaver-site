@@ -60,3 +60,21 @@ The unit is the house: "YHWH takes them out of a house and they build one for hi
 - (C) His marks down Column A are the names of the vessels; down Column B, "tent" (26:7; 26:36).
 - (C) Of one piece: the cherubim with the cover (25:19), the lampstand (25:36), the altar's horns (27:2). Joined: the curtains "each to the other" (26:3, 5, 6), "and the tabernacle shall be one" (26:6), the tent "and it shall be one" (26:11), the boards (26:17), the middle bar "from end to end" (26:28).
 - (C) Weak points: the table is not of one piece; the veil is a hanging, like Column B's, and stands in A because the vessels are placed by it; the screen at the door is a way in, not a joining.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 11 is the first unit after the covenant. It is also the first of the four units that give the plan of the tabernacle (Units 11–14). Moses has gone into the cloud for forty days (24:18), and YHWH speaks to him there. One speech runs from 25:1 to 30:10, and no one answers it. Unit 11 forms a pair with Unit 12, the priests' clothes. The house that is planned here is made in Unit 17. On the map Unit 11 stands in the first long column, directly below Unit 3. In Unit 3 a creation is taken apart, and here a house is put together.
+
+**What the unit is about.** The unit is the plan of a house. YHWH took the people out of a house, and now they are to build one for him to enter. "Let them make me a sanctuary, and I will dwell in their midst" (25:8). At the two ends of the unit the children of Israel give. Between the two ends the house is laid out, from the ark outward to the court.
+
+- *Columns:* its vessels / the tabernacle. The unit names this pair itself: "the pattern of the tabernacle and the pattern of all its vessels" (25:9). Behind it stands the pair of separate and connected. In Column A each vessel is made by itself and set in its own place, and the veil divides. In Column B many parts are joined into one, "and the tabernacle shall be one" (26:6).
+- *Rows:* a frame around three steps. In Rows 1 and 5 the children of Israel give, first the offering for the making (25:2), and then the oil for the lamp (27:20). Rows 2 to 4 go outward from the ark. The tent is inside, the veil and the screen are between, and the court is outside.
+- *Sub-rows:* Row 2 has three parts. First comes the innermost, then what is over it and before it, and last what was shown on the mountain.
+- *The layout:* Rows 1 and 5 run across the whole page. The headings of the columns belong only to Rows 2 to 4, and so they stand under Row 1.
+- *From and to:* not found for the columns. The movement is down the rows, from the ark outward. In the frame the gifts come from the people: "from every man whose heart moves him" (25:2), and "from the children of Israel" (27:21).
+
+**The cells that were worded again, as they were:**
+
+- **1:** From every heart that moves them, the offering "for me", to make a sanctuary for YHWH to dwell among them, the tabernacle and all its vessels by the pattern shown to Moses

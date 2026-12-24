@@ -47,3 +47,23 @@ From his Chapter 9, put here in terms of from and to. The fixed point is YHWH. I
 - 5Ba raises Moses as well as bringing Pharaoh low: "והשתחוו לי" (11:8).
 - YHWH acts as directly in 3A, Pharaoh's column, as in 3B.
 - 5Bc opens with Moses and Aaron (11:10) and ends with Pharaoh.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 3 is the third of the four units in Egypt. It forms a pair with Unit 4, which tells the tenth plague. Behind it stands the Egypt that Joseph organized. There the blessing that Elohim gave at the creation, to be fruitful and to master the earth, was carried out most fully. But YHWH is not known there. In this unit he takes that world apart, and through this he becomes known.
+
+**What the unit is about.** Everything in the unit is done so that YHWH will be known. He says this to Moses before the eighth sign: the signs are to be told to sons and grandsons, "and you shall know that I am YHWH" (10:1–2). This is why there are many signs and not one. Sign by sign they undo the world that Elohim created in six days. The unit is built around a centre, and at the centre YHWH acts by his own hand.
+
+- *Columns:* Pharaoh / YHWH and Pharaoh meet / YHWH. These belong to the nine signs, in Rows 2 to 4. They are also the public, the place where public and private meet, and the private. The six days of creation are answered in the two outer columns. The middle column, of living creatures, is what the signs add.
+- *The frame:* Rows 1 and 5 have two cells each, and a pair of their own: Moses / Pharaoh. In the frame Moses stands where YHWH stands in the centre, for he has been set as "a deity to Pharaoh" (7:1).
+- *Rows:* a frame within a frame, around a centre. Rows 1 and 5 go together: the threat to Pharaoh is made in symbols, and then it is real. Rows 2 and 4 go together: Aaron brings signs from the ground, and Moses brings signs from the sky. Row 3 stands alone. In it YHWH acts himself, and the two brothers act together.
+- *Sub-rows:* the word, and then the deed. Column C has no word to Pharaoh, so in Rows 2 and 4 its first part is empty. Row 3 is not divided, and Row 5 has three parts.
+- *After the signs:* five times Pharaoh calls for Moses when the sign has come: after the frogs, the mixture, the hail, the locust and the darkness. These talks are an epilogue to the sign and not part of it.
+- *From and to:* The fixed point is YHWH, who speaks to Moses. In Column A he sends Moses out from him to Pharaoh. In Column B he tells Moses to come to Pharaoh, and so he is there himself. In Column C Moses is sent to no one and stays with YHWH. This holds in the three rows of signs.
+
+**The cells that were worded again, as they were:**
+
+- **2Ca:** (none)
+- **4Ca:** (none)

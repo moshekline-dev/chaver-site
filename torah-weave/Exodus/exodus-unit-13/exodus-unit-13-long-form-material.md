@@ -87,3 +87,30 @@ The unit is the priests made holy. Its rows are a frame and a centre (M, 9 Dec, 
 - Whether the altar at the end of 4B is one of the anointed in Column B or stands beside it; he accepted the columns with it standing beside them (18:11).
 - Row 3 reaches past the seven days ("for ever", "after him"): an element of the consecration that lasts beyond its result (C, 18:13; not answered).
 - Whether things and persons (the offerings / Aaron and his sons) is the category of the columns, and whether Unit 14 reflects it, with "the children of Israel" down its Column A and "and you shall make" down its Column B (C; to be seen when Unit 14 is worked).
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 13 is the third of the four units that give the plan of the tabernacle (Units 11–14), and it forms a pair with Unit 14. Units 11 and 12 tell what is to be made. Units 13 and 14 tell of the service, which begins when the tabernacle has been built. Unit 13 is part of the one speech of YHWH to Moses that runs from 25:1 to 30:10. The clothes of Unit 12 are put on in it (29:5), and the seven days that it commands are carried out in Leviticus (Lev 8:33). On the map it stands at the foot of the first long column.
+
+**What the unit is about.** The priests are made holy. They will represent the people in the tabernacle. The Hebrew idiom for making a priest holy is "to fill the hand". It is named already in the first row (29:9), but it is not complete until everything in Rows 2 and 3 has been done. The last row is what it makes possible, because the priests had to be consecrated in order to eat (29:32–33). The altar is made holy together with them, and "whoever touches the altar shall become holy" (29:37).
+
+- *Columns:* the offerings / Aaron and his sons. They are things and persons. Column A says what each thing is: "it is a sin offering" (29:14), "it is a burnt offering" (29:18), "it is a contribution" (29:28), "it is holy" (29:34). Column B says what is done to Aaron and his sons, and in every row it speaks of their hand. At the end the altar stands beside them, and it is anointed as Aaron was (29:7, 36).
+- *Rows:* a frame and a centre. Row 1 is the preparation for consecration, Rows 2 and 3 are its elements, and Row 4 is its result. The words "to make them holy" stand at the beginning and at the end (29:1, 33). The words "before YHWH" stand only in the centre.
+- *Alternate rows:* on the same four rows, every second row takes up the same subject, as the rows of Abraham and Lot do in Genesis Unit 8. Rows 1 and 3 are about the priests and their garments. Rows 2 and 4 are about the altar and the offerings that atone.
+- *Sub-rows:* Row 2 has two parts, first the blood and then the smoke.
+- *From and to:* not found between the columns. It lies between the two rows of the centre. The fixed point is Aaron and his sons. In Row 2 the offerings go up from them to YHWH, and in Row 3 a portion is given to them, "for ever" (29:28).
+
+**The cells that were worded again, as they were:**
+
+- **1A:** The offerings prepared: a bull, two rams, and the bread in one basket, brought near
+- **1B:** Aaron and his sons prepared: brought to the door of the tent, washed, clothed, anointed; the filling of their hand named, to follow
+- **2Aa:** The bull's blood on the altar's horns, its fat on the altar, its flesh burnt outside the camp: "it is a sin offering"
+- **2Ba:** The second ram's blood on their right ear, thumb and toe, and thrown on the altar; and from the altar, with the oil, sprinkled on them and their garments: "and he shall be holy"
+- **2Ab:** The first ram, all of it made to smoke on the altar: "it is a burnt offering to YHWH"
+- **2Bb:** The fat, the thigh and the bread set on their palms, waved before YHWH, made to smoke: "it is a ram of filling"
+- **3A:** The breast and the thigh, waved and lifted, theirs "for ever from the children of Israel": "it is a contribution"
+- **3B:** Aaron's holy garments to his sons after him, "to fill their hand in them", seven days
+- **4A:** The offering holy: eaten by them at the door of the tent, "a stranger shall not eat, for they are holy"; the rest burnt, "it is holy"
+- **4B:** Aaron and his sons holy, their hand filled seven days, and with them the altar, "most holy; whoever touches the altar shall become holy"

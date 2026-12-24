@@ -187,3 +187,22 @@ The people poured out their gold for the calf, and now they pour it out again (M
 - (C) The two columns are then one movement: what comes down to the people (Column A) goes back up from them (Column B).
 - (C) The order of the cells does not stand against it. The makers are filled in Row 3, after the people have given in Row 2, but it is told as already done, and it was said on the mountain: "ואמלא אתו רוח אלהים" (31:3), "ובלב כל חכם לב נתתי חכמה" (31:6).
 - (C) The gold too had come to them. They left Egypt with "כלי כסף וכלי זהב" because "ויהוה נתן את חן העם בעיני מצרים" (12:35–36). Unit 16 does not say that this is the same gold; that is an inference.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 16 is the first of the four units in which the tabernacle is built (Units 16–19), and it forms a pair with Unit 17. It comes straight after the tablets. The plan of the tabernacle ended with the Sabbath (31:12–17), and the building begins with the Sabbath (35:1–3). On the mountain YHWH told Moses that the children of Israel should "take for me a contribution" (25:2). Here the contribution is asked for and given. In Unit 17 these private gifts are turned into the materials of the public tabernacle.
+
+**What the unit is about.** The unit is about giving from the heart. The people poured out their gold for the calf, and now they pour it out again. For the calf they gathered against Aaron, and they took the gold from their ears at his order (32:1–3). Here Moses gathers them, and each one brings what his heart lifts him to bring. YHWH commands the work, and he commands that a contribution be asked for, but the giving itself is left to the heart. By the last row the two have changed places. The makers come to the work because their hearts lift them (36:2), and the giving has to be stopped by a command (36:6).
+
+- *Columns:* the work / the contribution. These are the unit's own two words. Column A is what comes to the people from YHWH, and Column B is what the people lift up to be his. A second pair lies on the same columns. The work is commanded, and the contribution is freely given.
+- *Rows:* heaven and earth, with the means between them. Row 1 is the divine will. It is spoken as a command, and nothing happens yet. Row 2 is the means by which the will is carried into the world, and the means are all who come. Row 3 is the fullness of it in the world below. At the end everything is ready for the making, which begins in the next unit.
+- *Across:* the first and last rows are tied crosswise. The work that is forbidden on the Sabbath (35:2) answers to the work that is stopped when enough has been given (36:6). The willing heart that is asked for in the contribution (35:5) answers to the hearts that lift the makers to the work (36:2).
+- *Sub-rows:* none.
+- *From and to:* the fixed point is the people. In Column A the work comes down to them, in the command, the calling and the wisdom. In Column B the contribution goes up from them. It is taken "from among you" (35:5), and it is given by an act of lifting (35:22). It holds in all three rows.
+
+**The cells that were worded again, as they were:**
+
+- **2A:** The means of the work: every wise heart, told to come and make everything, from the tabernacle to the priests' garments
+- **2B:** The means of the contribution: men and women, whose hearts lift them, come and bring themselves, with gold, silver and bronze

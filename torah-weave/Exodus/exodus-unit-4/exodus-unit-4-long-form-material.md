@@ -64,3 +64,16 @@ The time is the calendar with which the unit began. Row 1 names a first month. R
 ## The Unit in the Book
 
 Unit 4 is the last of the four units in Egypt, and it stands beside Unit 3. The two share the ten plagues, nine in Unit 3 and the tenth here, told inside the night of the Passover. Unit 4 also answers the first unit of the book. What Moses is given at the bush, every Israelite is given on this night: holy ground becomes holy days, the sign in his hand becomes a sign on every hand, and the promise to his mouth becomes the teaching in every mouth.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 4 is the last of the four units in Egypt, and it forms a pair with Unit 3. The two units share the ten plagues. Nine are told in Unit 3, and the tenth is told here, inside the night of the Passover. Until now the Torah has told of Jacob's descendants. In this unit they are called "the congregation of Israel" for the first time (12:3), and they leave Egypt as a nation.
+
+**What the unit is about.** This is the birth of a nation. A nation is born when it receives its own calendar, and so the unit begins with the calendar: "This month is for you the head of months" (12:2). The unit then shows how divine will becomes a historical event, and how the event becomes part of the nation. It is one descent. It begins with YHWH's will and ends with a sign on one person's hand and between his eyes (13:16).
+
+- *Columns:* YHWH's perspective / Israel's perspective. Every row tells one thing twice. Read down, Column A is the revelation of YHWH, and Column B is the redemption of Israel.
+- *Rows:* divine will / historical event / YHWH's nation. Row 1 holds two Passovers, the one in Egypt and the one for the generations. Row 2 holds only the first, and Row 3 holds only the second.
+- *Sub-rows:* in Row 1, the two Passovers. In Row 2, what YHWH does, who leaves, and the dough. Row 3 goes down step by step, from the whole people to the congregation, to the sons, and to the firstborn.
+- *From and to:* The fixed point is YHWH. In Column A his word and his blow go out from him. In Column B the word is brought to the people, and favour is given to them. This is clear in Row 1 and at the head of Row 2. In Row 3 it holds only in part, because in both columns the firstborn are given to YHWH (13:2, 13:12).

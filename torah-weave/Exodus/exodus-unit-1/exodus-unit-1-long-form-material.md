@@ -51,3 +51,22 @@ To say with it: the traditional vowels read "the Hebrew midwives", so this is of
 ## 9. "Who am I" in Israel's column (C, told to him 23 Dec)
 
 Moses asks about himself (3:11), but the answer goes from the one to the many inside a single verse: "אהיה עמך", "בהוציאך", singular, and then "תעבדון", plural (3:12). The sign is Israel's, that the people will serve on this mountain. So the sub-part ends where its column is.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 1 opens the book of Exodus. It is the first of the four units in Egypt, and it forms a pair with Unit 2. Genesis ended in Joseph's Egypt, where Elohim was known and YHWH was not. YHWH has not spoken since he told Jacob to return to the land of his fathers (Gen 31:3). In this unit he speaks again. Here too the word "holy" is heard for the first time since the seventh day of creation (3:5).
+
+**What the unit is about.** YHWH is revealed to one man, so that a whole people will come to know him. The deity speaks to an individual, and it is then that man's task to bring back what he has heard. So the unit first makes Moses the equivalent of the whole people. It sets Israel and Moses side by side, and it tells his life in the words that it uses for theirs.
+
+- *Columns:* Israel / Moses, the many and the one. The marked words down each column say the same. Israel is "many and mighty" in all three parts of Row 1 (1:7, 9, 20). In Moses' column one child grows up and is named, and he names his son (2:10, 11, 22).
+- *Rows:* three stages of revelation. Row 1 tells of Israel and of Moses, before YHWH has been revealed to either of them. In Row 2 Israel calls out to the deity, and the deity calls out to Moses. In Row 3 the deity and Moses speak together.
+- *Sub-rows:* in Row 1, a man and his house, their burdens, sons and daughters. In Row 3, signs, words, representation, and the going that concludes them. Row 2 is not divided.
+- *From and to:* In Rows 1 and 3 the fixed point is Egypt, and the two columns move in opposite directions. In Row 1 Israel comes to Egypt and Moses flees from it. In Row 3 Israel is to go up out of Egypt and Moses goes back to it. In Row 2 the fixed point is the deity: the cry goes up to him, and the call comes from him. This holds for each cell as a whole, and not for every part of it.
+
+**The cells that were worded again, as they were:**
+
+- **1Ab:** Israel is given burdens, and officers over it; the only voice heard is that of a king who did not know Joseph
+- **1Bb:** Moses sees their burdens and strikes an Egyptian, though no one has sent him; asked who set him as an officer, he has no answer, and flees
+- **1Bc:** Moses is given a daughter of Midian and has a son, and names him for what he has been, a stranger in a foreign land

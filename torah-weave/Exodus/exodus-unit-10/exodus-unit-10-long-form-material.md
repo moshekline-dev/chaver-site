@@ -65,3 +65,22 @@ The unit is the covenant between YHWH and the people, "the joining of the separa
 - Whether the word heard and the deity seen belong as second lines of the outer columns (in the study file of 14 Oct 2026 and his 2011 class; not put to him in this chat).
 - The pair of the human side and the deity's side running both down the rows (the published introduction) and across the columns (2025; 12 Oct 2026); his question of 17 Oct 2026, whether the unit's columns produce the same relations as its rows.
 - The cells are worded by Claude; he accepted the table whole.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 10 stands alone at the middle of Exodus. There is no tabernacle in Units 1 to 9, which come before it. The tabernacle belongs to the half that follows, Units 11 to 19. Unit 10 is also the second of the three units that stand alone in the middle column of the map, between the sea (Unit 5) and the tablets (Unit 15). Its first row ends the long speech of YHWH that began with the law of the altar (20:18). In its last row Moses goes up the mountain, where the plan of the tabernacle will be given to him (25:1).
+
+**What the unit is about.** The unit is the covenant between YHWH and the people. A covenant joins what is separate. In the centre cell, which is also the centre of the book, the blood is divided. Half of it is thrown on the altar and half on the people, and between the two Moses reads the book of the covenant. Around this centre are three levels of the mountain. The nation is at the foot, the leaders are partway up, and Moses is at the top. Each level is turned to the deity in its own degree.
+
+- *Columns:* from the human perspective / where the human meets the divine / turned to the deity. In Column A human leadership grows from row to row. In Column C the deity is seen, in the degree that belongs to each level.
+- *Rows:* three levels, from below to above. They are the nation, the leaders, and Moses. They are also the earth, what is between heaven and earth, and heaven. Row 1 is the foot of the mountain, so the reader who goes down the page is going up.
+- *The same pair both ways:* the rows also go from the people's side to YHWH's side. Row 1 is the road of the people, in Row 2 the covenant is made, and in Row 3 the glory rests on the mountain.
+- *Sub-rows:* none.
+- *From and to:* the fixed point is the place to which each level is called. Column A is the call and the setting out, and Column C is the arrival. In Row 1 the people are on the road (23:20), and then they have the land and its borders (23:31). In Row 2 the leaders are told to come up (24:1), and then they go up and see (24:9–10). In Row 3 Moses is told to come up (24:12), and then he comes into the cloud (24:18). It holds in all three rows.
+
+**The cells that were worded again, as they were:**
+
+- **1C:** The nation sees the deity's work through nature: the hornet, the land emptied little by little, its borders
+- **3B:** Moses goes up between the elders left below and the cloud covering the mountain

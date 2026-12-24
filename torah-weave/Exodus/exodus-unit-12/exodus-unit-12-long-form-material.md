@@ -94,3 +94,27 @@ The unit is the priests' clothes: "no 12 is not about priests, it is about objec
 - Whether the glory of "for glory and for beauty" is the glory that fills the tabernacle (M, 22 Nov 2026: "I'm not sure yet").
 - What he takes the inner face of the book to be (Units 4, 8, 12, 16; 10 Nov 2026).
 - Unit 12 with Unit 8: "these are the judgments" (21:1) and the breastpiece "of judgment".
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 12 is the second of the four units that give the plan of the tabernacle (Units 11–14), and it forms a pair with Unit 11, the house. The house and the clothes both need life in them in order to come alive. The unit is part of the one speech of YHWH to Moses that runs from 25:1 to 30:10. The clothes that are planned here are put on in Unit 13 (29:5) and made in Unit 18. On the map Unit 12 stands in the second long column, with Units 2, 4 and 14. All the units of that column carry the risk of death. Here it is said of the robe, "and he shall not die" (28:35).
+
+**What the unit is about.** The unit is about the clothes. It is not about the priests themselves, but about objects, clothing and accoutrements. They are "holy garments … for glory and for beauty" (28:2, 40), and this is what the tent is created for. Between the two ends of the unit the clothes are laid out on one man, from his centre to his edges. Unit 12 reflects Unit 11. In both, the objects are within and the coverings are without, but the columns are exchanged.
+
+- *Columns:* outer / inner. Column A holds the ephod and the robe of the ephod. They go around the man, and they are seen and heard. Column B holds the breastpiece and the plate. They too face outward, but they are called inner because of what they rest on and what they carry. They rest on the heart and on the forehead, and they carry the judgment and the holy gifts of the children of Israel "continually" (28:29–30, 38).
+- *Rows:* a frame around two rows. Rows 1 and 4 are the holy garments "for glory and for beauty", first for Aaron and then for his sons. Row 2 is the centre of the man, his shoulders and his heart. Row 3 is his edges, the hem and the forehead. The words "before YHWH" stand in all four cells of the two middle rows, and nowhere in the frame.
+- *Across:* the two middle rows are also tied crosswise. "And you shall engrave" is said only of the names on the shoulders (28:9) and of the plate (28:36). "When he comes into the holy place" is said only of the breastpiece (28:29) and of the robe (28:35).
+- *Sub-rows:* none.
+- *The layout:* Rows 1 and 4 run across the whole page. The headings of the columns belong only to Rows 2 and 3, and so they stand under Row 1.
+- *From and to:* not found for the columns. The movement is down the rows, from the centre of the man to his edges, as in Unit 11 it goes from the ark outward.
+
+**The cells that were worded again, as they were:**
+
+- **1:** Aaron brought near "from among the children of Israel", "to be priest to me"; holy garments made for him by the wise of heart
+- **2A:** At the centre, outer: their names engraved on two stones, six and six, on the ephod's two shoulders, "for remembrance before YHWH"
+- **2B:** At the centre, inner: their names on his heart in the breastpiece, a stone to each, with their judgment, "continually"
+- **3A:** At the edge, outer: pomegranates and bells on the robe's hem, heard as he comes into the holy place and goes out, "and he shall not die"
+- **3B:** At the edge, inner: "Holy to YHWH" on his forehead, that their holy gifts be accepted, "continually"
+- **4:** Garments for his sons; Moses clothes and makes them holy; linen over the flesh, "so that they do not bear iniquity and die", a statute for his seed after him

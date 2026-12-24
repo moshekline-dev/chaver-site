@@ -89,3 +89,34 @@ All of Row 4 is about courts, so all of it has to do with Unit 7; and with the f
 - What makes the middle cell of Row 1 a middle between the mundane and the divine.
 - The cells were worded from the article's prose and read in the Hebrew; the article's own set-out tables of each thread were jumbled in the converted copy and the offprint was not opened.
 - The wording of the cells is Claude's; he accepted the table whole.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 9 is the second half of the Covenant Code. It is the last of the four units between the sea and the covenant (Units 6–9). On the map it stands below Unit 7 and beside Unit 8. It belongs to the long speech of YHWH to Moses that began with the law of the altar (20:18). Unit 8 gave the cases that arise between one person and another. This unit gives the society that those cases need. No person is named in it, and it tells no story.
+
+**What the unit is about.** The unit is a picture of a state, the state of YHWH's people. YHWH himself is an element within the state, because he speaks in the first person. Row by row the people are built into a nation. The unit says who is shut out, who is protected, and who has authority. Then it says how justice is done, and at the end it gives the nation its own time.
+
+- *Columns:* mundane / between the mundane and the divine / divine. This is the scale of immanent and transcendent, laid across the unit as in Unit 5, with a middle column between the two ends. The voice of the lawgiver shows the scale. He never says "I" in Column A, and from Row 2 down he says it in every cell of Column C.
+- *Rows:* a frame around three stages. Row 1 is outsiders, and Row 5 is YHWH's nation. Between them come the disenfranchised, societal authority, and the justice system. They are the stages by which the people becomes a society.
+- *Sub-rows:* in Row 3, the general law and then the specific one. In Row 4, the persons of the court and then the balance of justice.
+- *Across:* Rows 1 and 5 are joined down Columns A and C. Rows 2 and 4 are joined crosswise. The stranger stands in Column A in Row 2 and in Column C in Row 4, and the poor man stands the other way round.
+- *From and to:* it holds only in part. In Rows 1, 3 and 5 what stands in Column C is turned toward YHWH. Sacrifice is to be to him alone (22:19), the people are to be holy "to me" (22:30), and the feasts are kept "to me" (23:14). In Rows 2 and 4 no such direction was found, and nothing in Column A answers to it as "from".
+
+**The cells that were worded again, as they were:**
+
+- **1A:** Shut out for a practice wrong in itself: the sorceress
+- **1B:** Shut out for joining what is to be kept apart: one who lies with a beast
+- **1C:** Shut out for where the worship is turned: one who sacrifices to the deities and not to YHWH alone
+- **2A:** The stranger is not to be oppressed, for a reason from the people's own history: "you were strangers in the land of Egypt"
+- **2B:** The widow and the orphan are not to be afflicted, for both reasons: "I will surely hear his cry", and your own wives become widows and your sons orphans
+- **2C:** The poor of "my people" are not to be pressed for a debt or a pledge, for a reason from YHWH's nature: "for I am compassionate"
+- **3Aa:** Civil authority, the class: judges (אלהים) are not to be cursed
+- **3Ab:** Civil authority, the one: a leader among your people is not to be cursed
+- **3Cb:** Divine authority, in one act: torn flesh in the field is not eaten
+- **4Aa–b:** Witnesses: no false report, no hand with the wicked, no following the many
+- **4Ca–b:** Judges: far from a false matter, no killing of the clear and the righteous, "for I will not justify the wicked", and no bribe
+- **5A:** The nation's time on its land: six years of sowing, and the seventh released for the poor and the wild animal
+- **5B:** The nation's time between: six days of work and the seventh at rest, for your ox and your ass, the son of your maidservant and the stranger; and "all that I have said to you", with no name of other deities
+- **5C:** The nation's time before YHWH: three feasts in the year, his sacrifice, and the first fruits brought to his house

@@ -35,6 +35,8 @@ Two readings of his show how the pair is meant. Of the pit: "The pit is dug by h
 ### A. How the text writes the table
 
 - **The order of the text.** The first line (cases 1, 2) and the last three lines (15, 16; 17, 18; 19, 20) are written across. Between them the text goes down Column A for two cases and then down Column B for two, three times, each time taking the second line of one row with the first line of the next. (M, 23 Nov, 10:49: "like deut 8 this unit was also deconstructed in a unique way that forces the scholar to arrange the seven row structure to see that it is actually five paired rows".)
+- **To be expanded in the full commentary.** (M, 23 Dec 2026, 19:37: "The unique character of Unit 8 in terms of the flow of verses has to be mentioned. I think even in the short form, although it has to be expanded in the full commentary.") (C) Read by the verses of the nineteen short forms, Unit 8 is the only unit of Exodus whose text begins a row before it has finished the one before it. The order of the cells is 1Aa 1Ba; 1Ab 2Aa 1Bb 2Ba; 2Ab 3Aa 2Bb 3Ba; 3Ab 4Aa 3Bb 4Ba; 4Ab 4Bb; 5Aa 5Ba; 5Ab 5Bb.
+- **The connection with Deuteronomy Unit 8.** (M, 23 Dec 2026, 19:40: "The strange format connects this unit with Deuteronomy Unit 8, which also has a unique format and also has some of the same laws.") (C) In Deuteronomy Unit 8 the text goes down the whole of each of its three columns; here it goes down the columns two cases at a time, in the middle of the unit only. Laws in both: one who steals a man and sells him (21:16; Deut 24:7); the virgin who is not betrothed, בתולה אשר לא ארשה (22:15–16; Deut 22:28–29). Near to each other: the woman who is not to be sold (21:8; Deut 21:14); the son against father and mother (21:15, 17; Deut 21:18–21). See also F below, and the page of 16 October 2026 in the plan folder.
 - **What each written block holds.** (C, 23 Nov) The three blocks are each one subject: the four cases that end "shall surely be put to death" (21:12–17); blows (21:18–27); the ox (21:28–36, with the pit and the thief). Each block is the outside line of one row and the inside line of the next, the "cascade" of his Deuteronomy Unit 8.
 - **The four death cases** are the only cases that open with no "when": "he who strikes", "he who steals", "he who curses". They are lines 1b and 2a. (C)
 - **The two open paragraph breaks** come after 21:27 and after 22:12, each after the first line of a row, in Column B (Rows 3 and 5). The first is the turn from persons to property. (C)
@@ -92,3 +94,40 @@ The article of 2025 with Paul Hocking sets out the plan of Unit 9 (22:17–23:19
 - How the unit stands to Unit 9 row by row, and to the nine plagues (M, 11 Nov: "YHWH damages Elohim's creation"; 15 Nov, the plagues beside the Covenant Code).
 - The wording of the cells is Claude's; he accepted the table whole.
 - Not opened in this chat: his two files of the table (`ParshatMishpatimforWeb.docx`, 2022; `Unit VIII Eng Rearranged.docx`, 2020), which may say more about the columns than the status file records.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 8 is the first unit made up entirely of laws. It is the third of the four units between the sea and the covenant (Units 6–9). On the map it stands below Unit 6 and beside Unit 9. Units 8 and 9 are the two halves of the Covenant Code. The unit is part of the long speech of YHWH to Moses that began with the law of the altar (20:18), and it has a heading of its own: "And these are the judgments that you shall set before them" (21:1). The judges who will hear such cases were already set over the people in Unit 7. No person is named in the unit, and it tells no story.
+
+**What the unit is about.** The unit is the law of damage between one person and another. It goes down in five steps, from another person's life to another person's goods. At each step it says what a man answers for. It says this for harm that comes straight from him, and again for harm that comes by way of something between.
+
+- *Columns:* direct / indirect. In Column A the harm is done by a man's own hand, and nothing stands between. In Column B something stands between him and the harm. It may be another person, a word, a sale, a part of the body, or a thing.
+- *Rows:* a frame around three steps. In Row 1 another's life is in a man's power, and in Row 5 another's property has been handed over to him. The three steps between them lead from persons to property. Row 2 is strife between persons, Row 3 is a man with his slave and his ox, and Row 4 is harm to another's property. The turn from persons to property comes inside Row 3.
+- *Sub-rows:* the same two in every row, inside and then outside.
+- *The frame:* the judges stand at the head and at the foot of Column A (21:6; 22:7–8). Daughters stand at the head and at the foot of Column B (21:7–11; 22:15–16).
+- *From and to:* not found. In both columns the harm goes from one man to another. The columns differ in whether the way between them is straight.
+
+**The cells that were worded again, as they were:**
+
+- **1Aa:** Power over a man who is bought himself: he serves six years, and stays for ever only by his own word before the judges
+- **1Ba:** Power over a daughter that comes through her father's sale: she is held by what is due to daughters, or goes out for nothing
+- **1Ab:** A life taken directly, by a blow: death, or a place to flee for the one who did not lie in wait
+- **1Bb:** A life taken indirectly, by theft and sale: death
+- **2Aa:** Strife with father or mother, direct: a blow
+- **2Ba:** Strife with father or mother, indirect: a curse
+- **2Ab:** Strife between men, direct: the blow lands on the other man, and the striker makes good his lost time and his healing
+- **2Bb:** Strife between men, indirect: the blow lands on a woman with child, and the fine is set by her husband; beyond that, life in place of life
+- **3Aa:** His slave struck directly: the slave dies under his hand, and is avenged
+- **3Ba:** His slave struck in a part of him, an eye or a tooth: the slave goes free in place of it
+- **3Ab:** His ox, as if it were his hand, strikes the person himself: the ox is stoned, and the owner who had been warned answers with his own life or its ransom
+- **3Bb:** His ox strikes a person through that person's ox: the loss is halved between the two, or ox in place of ox
+- **4Aa:** Another's animal harmed directly: a man digs a pit with his own hand, and the animal dies inside it
+- **4Ba:** Another's animal stolen, and each outcome goes by something else: what the thief pays, by what he did with it afterwards; whether there is blood for the thief struck down, by whether the sun had risen
+- **4Ab:** Another's field harmed directly: a man sends his beast into it
+- **4Bb:** Another's field harmed indirectly: a man's fire goes out, catches in thorns and reaches it
+- **5Aa:** Goods handed over and lost inside the keeper's own house: did he put out his hand? He stands before the judges
+- **5Ba:** An animal handed over and lost by no hand, dead, hurt or carried off with no one seeing: an oath of YHWH between the two
+- **5Ab:** A thing got directly from its owner, by asking: he answers for it, unless the owner was with it
+- **5Bb:** A daughter got indirectly, by enticing her and not by her father's giving: the bride-price of virgins

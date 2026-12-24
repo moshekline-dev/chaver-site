@@ -118,3 +118,33 @@ On it his horizontal link 32:9 / 32:25 stands across one sub-row (1d), and 33:3 
 - "There is another book in 15" (13–14 Oct): YHWH's book (32:32–33) in 1Bc.
 - Who wrote the second tablets: "meant to be ambiguous" (14 Oct) against the article's "both written by God".
 - Moses' face as what the people see in place of the tablets (put on 12 Nov; not taken up).
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 15 is the third of the three units that stand alone in the middle column of the map, after the sea (Unit 5) and the covenant (Unit 10). The sea divides, and the tablets connect. The unit stands between the plan of the tabernacle (Units 11–14) and its building (Units 16–19), with the Sabbath on either side of it (31:12–17; 35:1–3). It opens and closes with the tablets (31:18; 34:29). They are broken and given again, and the covenant of Unit 10 is made a second time (24:8; 34:10, 27). The messenger who goes before the people comes back from the first row of Unit 10 (23:20; 33:2), and the feasts of the year come back from the last row of Unit 9 (23:14–19; 34:18–26).
+
+**What the unit is about.** The unit shows stages of revelation, and it shows them from above and from below. The people want a figure that can go before them and lead them. They are not yet capable of dealing with an abstract deity. By the end Moses takes the place of that figure, with a shining face that cannot be seen.
+
+- *Columns:* the deity's perspective / the human perspective, from above and from below. This is the pair of Unit 6. The same events are seen from both sides. On the mountain YHWH says, "I have seen this people" (32:9), and in the camp "Moses saw the people" (32:25). The making of the calf stands in Column A because it is told while Moses is still above, before he has seen it for himself.
+- *Rows:* stages of revelation, as in Unit 6, inside a frame. Rows 1 and 5 are the frame. In the first the people ask for a figure, and in the last Moses becomes one. Between them the presence is withdrawn (Row 2), it is asked for (Row 3), and it is given in two forms (Row 4). Rows 2 and 4 face each other. YHWH says, "I will not go up in your midst" (33:3), and Moses asks, "let my Lord go in our midst" (34:9).
+- *Sub-rows:* Row 1 has three parts, the tablets, the calf, and the anger.
+- *From and to:* the fixed point is the deity, as in Unit 7. In Column A Moses is with YHWH, and in Column B what comes from YHWH reaches the people. This holds in Rows 1, 2, 4 and 5. It does not hold in Row 3, where Moses is alone with YHWH in both columns.
+
+**The cells that were worded again, as they were:**
+
+- **1Aa:** From above, not a figure but writing: the tablets "written with the finger of Elohim"
+- **1Ba:** From below: the tablets brought down in Moses' hand
+- **1Ab:** From above, while Moses is still on the mountain: the people ask for deities "who will go before us", and the calf is made
+- **1Bb:** From below: the calf seen, and the tablets broken
+- **1Ac:** From above: "I have seen this people"; YHWH's anger, and Moses turns it
+- **1Bc:** From below: "Moses saw the people"; the sword, the atonement sought, the plague
+- **2A:** From above: "I will not go up in your midst"; a messenger to go before them
+- **2B:** From below: Moses takes the tent "far from the camp"; the people see the cloud from their doors
+- **3A:** From above: YHWH answers that he will go himself, "my face will go"; Moses had asked, "make me know your ways"
+- **3B:** From below: Moses asks, "show me your glory", and is told what a man can see: "no man shall see me and live"; the back
+- **4A:** To Moses directly: YHWH comes down, passes before him and proclaims the name
+- **4B:** To the people through nature, history and laws: wonders "not created in all the earth", "all the people shall see the work of YHWH", the nations driven out, the feasts of the year
+- **5A:** From above: forty days with YHWH, the words written; his face shines "as he spoke with him"
+- **5B:** From below: the people fear to come near; he veils his face

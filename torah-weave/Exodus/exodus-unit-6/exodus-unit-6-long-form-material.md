@@ -91,3 +91,24 @@ So both sides climb the same way: the people, Moses, YHWH. Across each part the 
 - The inner ring of Leviticus, the ring of the person, was not set beside Row 3.
 - The name of the unit, and the names of the ten cells, which are Claude's.
 - Not opened in this chat: the map of Exodus on the site, and his Exodus charts of 2008 and later.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 6 is the first unit after the sea. It is also the first of the four units between the sea and the covenant (Units 6–9), and it stands beside Unit 7. In these four units Israel receives its laws. The first statute and ordinance after the sea are set here, at Marah (15:25), and the last laws are given in Unit 9. The Sabbath is also named here for the first time in the Torah (16:23).
+
+**What the unit is about.** The unit shows stages of revelation. It shows them from the perspective of the people and from the perspective of YHWH. The stages go inward. They begin with the world outside the people, pass through time, and reach the person. At the end the people ask, "Is YHWH among us or not?" (17:7), and they learn that he is present among them through leaders who hold authority from him. This is a first form of YHWH's dwelling among the people, which is the subject of Exodus as a whole. In Units 6 to 9 it is brought about through law.
+
+- *Columns:* the perspective of the people / the perspective of YHWH. This is the pair of Unit 4, on the other side of the sea, with the sides exchanged. Phrases that the text repeats show what each column holds: the bread in Column A, and the word in Column B. The testing stands in Column A (15:25; 16:4; 17:2, 7), because it belongs to the people's perspective.
+- *Rows:* two sets lie on the same three rows. The first is world, time and person (Olam, Shana, Nefesh). They also mark the three rings of Leviticus, in the same order. The second is heaven and earth, with an interface between them. Row 1 is the leadership of the deity alone, and Row 3 is human leadership. In Row 2 the two meet, and here the meeting is a conflict.
+- *The law:* it goes with the rows. In Row 1 it is set, in Row 2 it is learned, and in Row 3 it is carried by the leaders.
+- *Sub-rows:* Row 2 has three parts, the people, Moses, and YHWH. They are the three levels of the rows again, in the opposite order.
+- *From and to:* The fixed point is the people. In Column A their voice goes up from them, and YHWH hears it. In Column B his word comes down to them. This holds in all three rows for what is said. It does not hold for the bread, which comes down to the people in Column A.
+
+**The cells that were worded again, as they were:**
+
+- **1B:** The voice of YHWH himself; twelve springs of water at Elim
+- **2Ba:** The word, an omer for each; the people do so, but some do not listen
+- **2Bb:** The word, kept "as Moses commanded"; the holy day, and some go out to gather on it
+- **2Bc:** The word, kept "as YHWH commanded Moses"; the jar

@@ -102,3 +102,22 @@ Unit 5 stands between the four units in Egypt and the four units of the road and
 - **Miriam's song.** Claude had counted 15:20–21 against from and to, as looking back at the horse and its rider, and as weak because it nearly repeats 15:1, which stands in Column A. Moshe: "Miriam's song looks back at the song that was sung before she began" (21 Dec, 06:03). In the Hebrew she answers them, "ותען להם" (15:21).
 - **Small resistances not taken further.** Egypt's end is told in Column C too (14:26–28; 15:19). "מסכת" (13:20) is a setting out from a place in Egypt, in Column C.
 - **Received from Manitou, for ourselves only.** Right, from above to below; left, from below to above. Column A ends with Pharaoh brought down, and Column C with the people brought up to the mountain; but Column C opens with YHWH going before them. It holds only in how each column ends. Not put to him.
+
+## What stood in the short form until 24 December 2026
+
+*The lines above the table before they were written again in Moshe's voice (23–24 December 2026), word for word, with from and to and the other notes that were taken out for the reader. Kept for the long commentary. Nothing here is a ruling.*
+
+**The unit's place in the Torah.** Unit 5 stands between the four units in Egypt and the four units in the wilderness. It belongs to neither. It is one of three units that stand alone in the middle column of the map of Exodus. The other two are the covenant (Unit 10) and the tablets (Unit 15). Of the three, the sea is the one that divides. With this unit the Torah leaves a world ruled by power that comes from Elohim. It turns to an order based on holiness and divine law.
+
+**What the unit is about.** The sea divides Israel from Egypt. The unit goes from the deity speaking only to himself ("for Elohim said", 13:17) to the people singing to YHWH (15:21).
+
+- *Columns:* immanent / between immanent and transcendent / transcendent: the scale from above to below laid on its side, as the two walls of water (14:22).
+- *Rows:* the perspective of the deity / the meeting of the two, with Moses the mediator / the perspective of Israel.
+- *Sub-rows:* speech and deed. Row 3 reflects Row 2; Row 1, the deity unto himself, is not reflected.
+- *From and to:* The fixed point is the sea. Column A is what lies behind it: Egypt, which Israel sees only when it looks back from the shore. Column C is what lies ahead: the way through the sea to the mountain. Column B holds both. It holds in all three rows. Miriam's song looks back only at the song sung before it, which is already on this side of the sea.
+
+**The cells that were worded again, as they were:**
+
+- **1A:** Elohim, speaking to himself, weighs war and the people's fear of it, and turns them from the near way
+- **1B:** The time has come for Elohim to remember them, as Joseph said he would; Joseph's bones go up from Egypt with the people
+- **3Ba:** Israel sings of two hands, the enemy's, "my hand", and YHWH's right hand, "majestic in power"
