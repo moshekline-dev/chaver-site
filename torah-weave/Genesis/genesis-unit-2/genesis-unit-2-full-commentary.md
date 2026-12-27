@@ -1,8 +1,16 @@
-<!-- Genesis Unit 2, the full commentary. The text approved by Moshe on 25 December 2026 (15:43). It is not yet the page on the website, which is genesis-unit-2-commentary.html. -->
+<!-- Genesis Unit 2, the full commentary. The text approved by Moshe on 25 December 2026 (15:43). The map (Figure 1) and the names of the rows of the book were added on 27 December 2026. It is not yet the page on the website, which is genesis-unit-2-commentary.html. -->
 
 # Genesis Unit 2: Generations of Heaven and Earth
 
 *Genesis 2:4–4:26*
+
+| | | | | | | | |
+|---|---|---|---|---|---|---|---|
+| First row | 1 |  | 5 | 6 | 11 | 12 | 17 |
+| Second row | **2** | 4 | 7 | 8 | 13 | 14 | 18 |
+| Third row | 3 |  | 9 | 10 | 15 | 16 | 19 |
+
+**Figure 1.** The nineteen units of Genesis as a map in three rows. Unit 2 is marked.
 
 ## The Unit's Place in the Torah
 
@@ -157,7 +165,7 @@ The second day divides the waters. "Let there be an expanse in the midst of the 
 
 The comparison should not be pressed too far, since on the second day it is the expanse in the middle that is called Heaven (1:8). But the word "good" supports it. The second day is the only one of the six on which nothing is called good, and the second unit is the first place in the Torah where something is called "not good" (2:18).
 
-The two units also go through the same three steps, one in each row. In Unit 1 Elohim and the world are at first bound together, then he separates from it, and at the end the two are apart. In Unit 2 the man is at first joined to his place and to his fellow, then these bonds are broken, and at the end people are apart, and so are the two names. In both the deity does less as we go down. In Unit 1 Elohim creates in the first row and rests in the last. In Unit 2 YHWH Elohim builds in the first row, and in the last it is people who build. The second unit brings into the lives of people the separation that began in the first.
+The two units also go through the same three steps, one in each row. In Unit 1 Elohim and the world are at first bound together, then he separates from it, and at the end the two are apart. In Unit 2 the man is at first joined to his place and to his fellow, then these bonds are broken, and at the end people are apart, and so are the two names. In both the deity does less as we go down. In Unit 1 Elohim creates in Row 1 and rests in Row 3. In Unit 2 YHWH Elohim builds in Row 1, and in Row 3 it is people who build. The second unit brings into the lives of people the separation that began in the first.
 
 ### Dialogue in the Middle
 

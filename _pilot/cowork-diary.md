@@ -2434,3 +2434,26 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 10 is the next table; its prompt is `plan\genesis-commentary\genesis-unit-10-START-PROMPT-2026-12-10.md`.
+
+### 2026-12-27 — Genesis Unit 1: the approved commentary becomes the website page
+
+**What was done:**
+- The page of the Unit 1 commentary was replaced, at the same address, by the approved new commentary. It was made from `genesis-unit-1-full-commentary.md` with `plan\commentary\tools\site\build_genesis_unit_page.py`, on `_templates/Academic-Content-EN.html`.
+- Rules for the unit's table, the small tables, the captions and the map of the book were added at the end of `main.css`. They reach only `.short-form-table`, `.figure-table`, `.book-map` and `.cap`, names that no other page uses.
+
+**Files modified:**
+- `torah-weave/Genesis/genesis-unit-1/genesis-unit-1-commentary.html`
+- `torah-weave/Admin/Assets/CSS/main.css`
+- Copies of both as they were: `plan\genesis-commentary\website-pages\old-pages-from-the-site\`
+
+**Decisions locked:**
+- Moshe, 2026-12-27, 11:07: "Yes" (this page and the style lines). 11:05: "if a caption runs to more than one line, it should not be centered."
+
+**NOT modified:**
+- The Hebrew commentary on Unit 1, `genesis-complete-commentary.html` and the book file, which still have the old text; the pages of the other units; the captions of Exodus Unit 1.
+
+**Current state:**
+- In the working tree, NOT committed. No git command was run. The record: `plan\genesis-commentary\genesis-unit-3-commentary-RECORD-2026-12-27.md`.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Then Genesis Unit 2 in the same way.

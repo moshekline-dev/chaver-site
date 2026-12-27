@@ -4297,3 +4297,49 @@ html[lang="he"] .matrix-table.small-table td { font-family: var(--font-hebrew); 
 .tapestry-outline .tap-leviticus { grid-area: le; background: var(--bar); color: var(--on-bar); border-color: var(--bar); }
 .tapestry-outline .tap-deuteronomy { grid-area: de; }
 .tapestry-outline .tap-numbers { grid-area: nu; }
+
+/* ==========================================================
+   GENESIS UNIT COMMENTARIES (Dec 2026): the unit's table, the small tables
+   in the text, and the map of the book with the names of its three rows.
+   Only .short-form-table, .figure-table, .book-map and .cap; no other page is touched.
+   ========================================================== */
+html body .matrix-table.short-form-table { width: 100%; font-size: 18px; line-height: 1.5; margin: 0; background: transparent; }
+html body .matrix-table.short-form-table td { text-align: left; vertical-align: top; padding: 12px 16px; }
+html body .matrix-table.short-form-table th { text-align: center; vertical-align: top; padding: 12px 16px; }
+html body .matrix-table.short-form-table small { font-size: .889em; }
+html body .matrix-table.short-form-table caption { caption-side: bottom; font-size: 17px; line-height: 1.45; padding: 12px; }
+html body .table-scroll-wrapper:has(> .short-form-table) { max-width: 62rem; margin: 1.5rem auto 2rem; }
+html body .table-scroll-wrapper.figure-table:has(> .short-form-table) { max-width: 48rem; }
+html body .figure-table .short-form-table td.row-header { white-space: nowrap; }
+/* captions: one line stands in the middle; a caption that runs to more than one line begins at the left (Moshe, 27 Dec 2026) */
+html body :is(.short-form-table caption, .map-line) .cap { display: inline-block; max-width: 100%; text-align: left; }
+html body .book-map ~ article .commentary-section ul { padding-left: 1.4rem; margin-bottom: 1.5rem; }
+html body .book-map ~ article .commentary-section ul li { margin-bottom: .8rem; line-height: 1.65; }
+html body .book-map { margin: 0 auto 2.5rem; }
+html body .book-map .structure-box { padding: 12px; margin: 0; }
+html body .book-map .matrix-table { width: auto; margin: 0 auto; table-layout: fixed; border-collapse: separate; border-spacing: 0; line-height: 1; }
+html body .book-map .matrix-table td { width: 46px; min-width: 46px; height: 46px; padding: 0; box-sizing: border-box; vertical-align: middle; text-align: center; }
+html body .book-map .matrix-table td small { font-size: 17px; line-height: 1; }
+html body .book-map .matrix-table td a { display: block; padding: 13px 0; color: inherit; text-decoration: none; border: 0; }
+html body .book-map .matrix-table td a:hover { color: var(--accent); text-decoration: underline; border: 0; }
+html body .book-map > div > table > tbody > tr > td { padding: 6px; vertical-align: middle; }
+html body .book-map .row-names { border-collapse: collapse; }
+html body .book-map .row-names td { height: 46px; padding: 0 8px 0 0; text-align: right; vertical-align: middle; white-space: nowrap; font-size: 17px; line-height: 1; }
+html body .book-map .map-line { font-size: 17px; padding: 8px 12px 0; }
+@media (max-width: 768px) {
+  html body .matrix-table.short-form-table { font-size: 16px; }
+  html body .table-scroll-wrapper:not(.figure-table) .short-form-table { min-width: 680px; }
+  html body .table-scroll-wrapper.figure-table .short-form-table { min-width: 560px; }
+  html body .matrix-table.short-form-table :is(th, td) { padding: 8px 10px !important; font-size: 16px; }
+  html body .matrix-table.short-form-table small { font-size: .9375em; }
+  html body .book-map .structure-box { padding: 4px; border-width: 1px; }
+  html body .book-map .matrix-table td { width: 27px; min-width: 27px; height: 34px; }
+  html body .book-map .matrix-table td small { font-size: 14px; }
+  html body .book-map .matrix-table td a { padding: 9px 0; }
+  html body .book-map > div > table > tbody > tr > td { padding: 2px; }
+  html body .book-map .row-names td { height: 34px; font-size: 14px; padding-right: 4px; }
+}
+@media print {   /* the Print button: the type of the tables is not small, and the names of the rows stand beside their rows */
+  html body.print-plain .matrix-table.short-form-table { font-size: 15px !important; }
+  html body.print-plain .book-map .matrix-table td { padding: 0 !important; }
+}

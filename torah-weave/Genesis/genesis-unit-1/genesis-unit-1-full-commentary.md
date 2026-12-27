@@ -1,8 +1,16 @@
-<!-- Genesis Unit 1, the full commentary. The text approved by Moshe on 25 December 2026 (15:49). It is not yet the page on the website, which is genesis-unit-1-commentary.html. -->
+<!-- Genesis Unit 1, the full commentary. The text approved by Moshe on 25 December 2026 (15:49). The map (Figure 1) and the names of the rows of the book were added on 27 December 2026. It is not yet the page on the website, which is genesis-unit-1-commentary.html. -->
 
 # Genesis Unit 1: Creation
 
 *Genesis 1:1–2:3*
+
+| | | | | | | | |
+|---|---|---|---|---|---|---|---|
+| First row | **1** |  | 5 | 6 | 11 | 12 | 17 |
+| Second row | 2 | 4 | 7 | 8 | 13 | 14 | 18 |
+| Third row | 3 |  | 9 | 10 | 15 | 16 | 19 |
+
+**Figure 1.** The nineteen units of Genesis as a map in three rows. Unit 1 is marked.
 
 ## The Unit's Place in the Torah
 
@@ -149,9 +157,9 @@ On the map at the head of this commentary Genesis has three units at its beginni
 
 | | The days | At the beginning of the row | At the end of the row |
 |---|---|---|---|
-| Row 1 | The light and the lights | Unit 1: Elohim separates the light from the darkness (1:4) | Unit 17: the sun, the moon and eleven stars bow down to Joseph (37:9) |
-| Row 2 | The waters divided, and the creatures that cross between | Unit 2: the man is sent out of the garden (3:23–24) | Unit 18: Joseph's brothers go down to Egypt and come back, and go down again (42:3; 43:15) |
-| Row 3 | The land and its plants, the animals and the human | Unit 3: the waters of the flood dry up, and the earth is dry (8:14) | Unit 19: Israel is fruitful and multiplies greatly (47:27) |
+| First row | The light and the lights | Unit 1: Elohim separates the light from the darkness (1:4) | Unit 17: the sun, the moon and eleven stars bow down to Joseph (37:9) |
+| Second row | The waters divided, and the creatures that cross between | Unit 2: the man is sent out of the garden (3:23–24) | Unit 18: Joseph's brothers go down to Egypt and come back, and go down again (42:3; 43:15) |
+| Third row | The land and its plants, the animals and the human | Unit 3: the waters of the flood dry up, and the earth is dry (8:14) | Unit 19: Israel is fruitful and multiplies greatly (47:27) |
 
 **Figure 5.** The three pairs of days beside the units that begin and end the rows of Genesis.
 
