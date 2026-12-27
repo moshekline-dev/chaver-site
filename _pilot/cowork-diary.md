@@ -2457,3 +2457,26 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Then Genesis Unit 2 in the same way.
+
+### 2026-12-27 — Genesis Unit 2: the approved commentary becomes the website page
+
+**What was done:**
+- The page of the Unit 2 commentary was replaced, at the same address, by the approved new commentary, made from `genesis-unit-2-full-commentary.md` in the same way as Unit 1 (entry above). No new style lines were needed.
+- One place in the first paragraph of `genesis-unit-2-full-commentary.md` was reworded at his word ("people cross" taken out; the fish and the birds, and the going up and down, put in).
+- The title in the browser tab is now "The Garden of Eden, and Cain and Abel" (was "Eden, the Fall, and Cain and Abel").
+
+**Files modified:**
+- `torah-weave/Genesis/genesis-unit-2/genesis-unit-2-commentary.html` (copy of the old page: `plan\genesis-commentary\website-pages\old-pages-from-the-site\`)
+- `torah-weave/Genesis/genesis-unit-2/genesis-unit-2-full-commentary.md`
+
+**Decisions locked:**
+- Moshe, 2026-12-27, 11:30, to the new wording: "Yes, that sounds right now." 11:32: "Yes, with one page, 2 also on the repo."
+
+**NOT modified:**
+- The Hebrew commentary on Unit 2, `genesis-complete-commentary.html` and the book file, which still have the old text; the page of Unit 3.
+
+**Current state:**
+- In the working tree, NOT committed. No git command was run.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 3 (draft 5) waits for his approval.

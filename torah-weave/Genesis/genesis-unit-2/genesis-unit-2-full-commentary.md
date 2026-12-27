@@ -14,7 +14,7 @@
 
 ## The Unit's Place in the Torah
 
-This is the second unit of the Torah, and it stands at the head of the second row of Genesis. This row belongs to the second day of creation, which divides the waters, and to the fifth, whose creatures cross between them. Unit 2, like the second day, is a unit of division. The man is sent out of the garden, and the way back is guarded (3:23–24). At the other end of the row, in Unit 18, people cross. Joseph's brothers go down to Egypt and come back, and Elohim says to Jacob, "I will go down with you to Egypt, and I will surely bring you up" (46:4). Here YHWH is named for the first time, joined to Elohim. The deity is called YHWH Elohim twenty times, the last of them as the man is sent out (3:23), and nowhere else in Genesis.
+This is the second unit of the Torah, and it stands at the head of the second row of Genesis. This row belongs to the second day of creation, which divides the waters above from the waters below, and to the fifth, when the fish and the birds go up and down between them. Unit 2, like the second day, is a unit of division. The man is sent out of the garden, and the way back is guarded (3:23–24). Unit 18, at the other end of the row, is like the fifth day. Joseph's brothers go down to Egypt and come up again, and Elohim says to Jacob, "I will go down with you to Egypt, and I will surely bring you up" (46:4). Here YHWH is named for the first time, joined to Elohim. The deity is called YHWH Elohim twenty times, the last of them as the man is sent out (3:23), and nowhere else in Genesis.
 
 ## What the Unit Is About
 
