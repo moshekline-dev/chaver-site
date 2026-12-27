@@ -1,4 +1,4 @@
-<!-- Genesis Unit 2, the full commentary. The text approved by Moshe on 25 December 2026 (15:43). The map (Figure 1) and the names of the rows of the book were added on 27 December 2026. It is not yet the page on the website, which is genesis-unit-2-commentary.html. -->
+<!-- Genesis Unit 2, the full commentary. Approved by Moshe on 25 December 2026; revised, with the section "The Two Names", and approved again on 27 December 2026. The website page genesis-unit-2-commentary.html is made from this file. -->
 
 # Genesis Unit 2: Generations of Heaven and Earth
 
@@ -18,7 +18,7 @@ This is the second unit of the Torah, and it stands at the head of the second ro
 
 ## What the Unit Is About
 
-What was joined comes apart in this unit. The man is bound to the ground from which he was formed, to the garden in which he is set, and to the woman who was taken from him. He and his wife eat from the tree that was forbidden, and he is sent out. Outside the garden a brother kills his brother. The names of the deity come apart as well. In the garden YHWH and Elohim are one name, and afterwards they are named separately. Among people, we might say, the unit tells of the separation of the self from the other.
+What was joined comes apart in this unit. In the garden the deity is called YHWH Elohim, and the two names are one. The man is bound to the ground from which he was formed and to the woman taken from him. They eat from the forbidden tree, he is sent out, and we do not hear the double name again. Outside the garden YHWH speaks to Cain, who killed his brother, and Elohim gives another son. Among people, we might say, the unit tells of the separation of the self from the other.
 
 ## The Columns and the Rows
 
@@ -43,7 +43,7 @@ After the man and his wife have eaten from the tree, they hide among the trees o
 
 As long as we read the stories one after the other, we may say that each man is being given the chance to speak for himself before he is judged. This is surely part of the answer. But the two questions can also be read side by side. In the table they stand opposite each other, in the second part of Row 2, and the passages in which they are asked follow the same order. In Hebrew both questions use the same word for "where." In both there is a second question about what was done, "What is this you have done?" (3:13) and "What have you done?" (4:10). In both there is a curse that concerns the ground (3:17; 4:11), and both end on the east side of Eden (3:24; 4:16).
 
-Since so much is the same, we can see what is different. The first question is about the man himself, and so is his answer: "I heard your voice in the garden, and I was afraid, because I was naked, and I hid" (3:10). The second question is about someone else, and Cain refuses it: "I do not know. Am I my brother's keeper?" (4:9). The first asks a man to answer for himself, and the second asks a man to answer for his brother. These are the two columns of the unit, the self and the other.
+Since so much is the same, we can see what is different. The first question is about the man himself, and so is his answer: "I heard your voice in the garden, and I was afraid, because I was naked, and I hid" (3:10). The second question is about someone else, and Cain refuses it: "I do not know. Am I my brother's keeper?" (4:9). The first asks a man to answer for himself, and the second asks a man to answer for his brother. These are the two columns of the unit, the self and the other. The one who asks is also named differently. In the garden the question comes from YHWH Elohim, and outside it the question comes from YHWH.
 
 The questions belong to Row 2, because it is there that the deity and people speak to each other. With the two questions in mind we can also look at the rows above and below. In Row 1 the deity acts, and no one has to ask. The man is in the garden, where he was put (2:8, 15), and his fellow is beside him, one flesh with him (2:24). In Row 3 people act by themselves and no one asks them any longer, but each column still has something that belongs to its question. In Column A Cain has made a place of his own, a city (4:17). In Column B a child is born "in place of Abel" (4:25).
 
@@ -107,8 +107,6 @@ Row 2 stands between a row in which the deity acts alone and a row in which peop
 
 **The bond broken: the garden and the field.** In the garden people begin to act for themselves. The woman "saw that the tree was good for food," and she took, and ate, and gave to her husband (3:6). Then "the eyes of the two of them were opened, and they knew that they were naked" (3:7). They were naked before this and were not ashamed (2:25). What has changed, we might say, is that each of them now sees himself as another would see him. They were one flesh, and now each covers himself. This is where the self is first separated from the other. In the opposite cell the separation goes as far as it can go. Two brothers bring offerings, YHWH turns to the one and not to the other, and Cain kills his brother (4:3–8).
 
-We have seen the names joined in Row 1 and separate in Row 3. In Row 2 we can see them come apart, and it happens first in speech. The narrator still says YHWH Elohim, but the serpent asks, "Did Elohim really say?" and the woman answers in the same way (3:1–5). When the commandment was given the deity was called YHWH Elohim, and those who speak about it call him Elohim alone. In the opposite cell the other name is heard. When the woman bears Cain she says, "I have acquired a man with YHWH" (4:1), and from there to the end of Row 2 the deity is named only YHWH, nine times in all. Between the two stands the sending out from the garden, where the narrator says YHWH Elohim for the last time (3:23). The same action that changes the future of people also changes the future of the deity, as the Torah presents him.
-
 **Called to answer: the two questions.** We have already seen how alike the two questions are. The answers have something more in common. The first two people in the Torah who say the separate Hebrew word for "I," *anokhi*, are the man and Cain. Both say it when they are asked "Where?" and in both expressions the Hebrew puts it last. The man says *erom anokhi*, "naked was I" (3:10), and Cain says *ha-shomer achi anokhi*, "the keeper of my brother am I?" (4:9). What the man says about himself is that he was naked. What Cain asks about himself is whether he is his brother's keeper. So a person first says "I" when he is asked where he is, and the second time when he is asked where his brother is.
 
 Cain's word "keeper" comes from the garden. The man was put there "to work it and to keep it" (2:15). When he is sent out the cherubim are placed there "to keep the way to the tree of life" (3:24), and he is left with the first half of his task, "to work the ground" (3:23). Cain is also a worker of the ground (4:2). When he is asked about his brother, he takes up the other half of the task and refuses it.
@@ -132,6 +130,26 @@ The third word is "good." In Row 1 YHWH Elohim says what is good and what is not
 | Row 3 | Lamech takes two wives (4:19) | Cain builds a city (4:17) | *not used* |
 
 **Figure 4.** Three words in the three rows. "Good" is also said of the gold of the land of Havilah (2:12), and the tree of the knowledge of good and bad is named in Row 1 (2:9, 17).
+
+### The Two Names
+
+The name of the deity changes from row to row, as the lives of people change. In Unit 1 he was called only Elohim. In the first verse of this unit the name YHWH is heard for the first time, joined to the name we already know, and through all of Row 1 the narrator uses the two as one name.
+
+In Row 2 the names come apart, and it happens first in speech. The narrator still says YHWH Elohim, but the serpent asks, "Did Elohim really say?" and the woman answers in the same way (3:1–5). When the commandment was given the deity was called YHWH Elohim, and those who speak about it call him Elohim alone. In the opposite cell the other name is heard. When the woman bears Cain she says, "I have acquired a man with YHWH" (4:1), and from there to the end of Row 2 the deity is named only YHWH, nine times in all. Between the two stands the sending out from the garden, where the narrator says YHWH Elohim for the last time (3:23). The same action that changes the future of people also changes the future of the deity, as the Torah presents him.
+
+In Row 3 the names are apart, and it is people who say them. The woman who acquired her first son "with YHWH" now says that Elohim has given her "another seed in place of Abel" (4:25). She is the only one in the unit who uses both names, and she uses them of two different births. One son she acquires together with YHWH, and the other is given to her by Elohim. In the next verse people begin to call on the name of YHWH.
+
+The heading of the unit says that it will tell the generations of the heaven and of the earth (2:4), and what comes from them is a separation. The garden is the place where the deity and people are together, and there his names are one. When the man is sent out, the names are divided as well.
+
+Once YHWH is named by himself we learn things about him that were not said of Elohim in Unit 1. The woman says that she has acquired a man "with" him, and so he has a part in a birth. Cain and Abel bring him offerings, and he turns to one of them and not to the other (4:3–5). He speaks to Cain about his anger, about doing good, and about sin (4:6–7). Elohim saw that the world was good. YHWH speaks to a man about whether he himself will do good. In Unit 3 the two names will be set side by side, and we will learn more of what distinguishes them. Figure 5 follows them through this one.
+
+| | Column A | Column B |
+|---|---|---|
+| Row 1 | YHWH Elohim, said by the narrator | YHWH Elohim, said by the narrator |
+| Row 2 | YHWH Elohim, said by the narrator; Elohim, said by the serpent and the woman (3:1–5) | YHWH, said by the woman and by the narrator (4:1–16) |
+| Row 3 | *not named* | Elohim, said by the mother of Seth (4:25); YHWH, on whose name people call (4:26) |
+
+**Figure 5.** The names of the deity in the three rows.
 
 ## The Columns Read Down
 
@@ -179,13 +197,9 @@ The story of Babel, which follows these three units, has the same order in its c
 | The rows of Unit 2 | Row 1: joined | Row 2: separating | Row 3: apart |
 | The columns of Unit 4 | One language (11:1, 6) | "Each to his neighbor" (11:3, 7) | Scattered (11:4, 8–9) |
 
-**Figure 5.** Dialogue in the middle of the three units, the rows of Unit 2, and the columns of Babel.
+**Figure 6.** Dialogue in the middle of the three units, the rows of Unit 2, and the columns of Babel.
 
 In Unit 2, however, the dialogue does not bring the two sides together. Each conversation that the deity holds ends with someone being sent away. The middle is where the two can meet and where they can part.
-
-### What We First Learn of YHWH
-
-In the first unit we came to know the deity as Elohim, who creates by speaking, separates, names and blesses. After the garden he is called YHWH alone for the first time, and we learn different things about him. The woman says that she has acquired a man "with YHWH" (4:1), and so he has a part in a birth. Cain and Abel bring him offerings, and he turns to one of them and not to the other (4:3–5). He speaks to Cain about his anger, about doing good, and about sin (4:6–7). None of this was said of Elohim in Unit 1. Elohim saw that the world was good. YHWH speaks to a man about whether he himself will do good.
 
 ### Unit 2 and Unit 18
 
@@ -203,7 +217,9 @@ We began with two questions, "Where are you?" and "Where is Abel your brother?" 
 
 Now that we have read the whole table, we can see that the questions stand at its center. Above them is a world in which the deity acts, and no one needs to be asked where he is. Below them is a world in which people act, and no one asks them. Only in the middle do the deity and people speak to each other, and there the deity asks one question about the self and one about the other. Both are answered with the word "I." The man says that he was afraid and hid, and Cain asks whether he is his brother's keeper.
 
-The unit does not end with these answers. In its last two verses a woman remembers the son who was killed and receives another in his place, and people begin "to call on the name of YHWH." The verb is the one that was used when YHWH Elohim "called to the man" (3:9). In the middle row it was the deity who called to people. At the end it is people who call.
+The two questions also stand on the two sides of the place where the names come apart. The first is asked by YHWH Elohim in the garden, and the second by YHWH outside it. The one who is asked about himself has not yet been sent away, and the deity who asks him still has one name. By the time a man is asked about his brother, everything that was joined in Row 1 has been separated, and so have the names.
+
+The unit does not end with these answers. In its last two verses a woman remembers the son who was killed and receives another in his place, and people begin "to call on the name of YHWH." The verb is the one that was used when YHWH Elohim "called to the man" (3:9). In the middle row it was the deity who called to people. At the end it is people who call, and the name on which they call is no longer the name of the garden.
 
 ## For Further Reflection
 

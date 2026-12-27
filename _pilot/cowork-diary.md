@@ -2480,3 +2480,21 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 3 (draft 5) waits for his approval.
+
+### 2026-12-27 (noon) — Genesis Unit 2: revised, with "The Two Names"
+
+**What was done:**
+- The commentary on Unit 2 (text and page) was replaced by a revised version. The names YHWH and Elohim have again the place that they had in the older commentary: on the first page, in a new section "The Two Names" with its table (Figure 5), and in the close. It follows the version put in this morning.
+
+**Files modified:**
+- `torah-weave/Genesis/genesis-unit-2/genesis-unit-2-full-commentary.md`
+- `torah-weave/Genesis/genesis-unit-2/genesis-unit-2-commentary.html`
+
+**Decisions locked:**
+- Moshe, 2026-12-27, 11:57: "Yes, this version of Unit 2 is better."
+
+**Current state:**
+- In the working tree. No git command was run.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Genesis Unit 3, draft 7, waits for his reading.
