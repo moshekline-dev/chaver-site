@@ -2498,3 +2498,25 @@ EN files: 5 `.has-dropdown` items + 5 `.submenu` blocks (Torah/Insights/Mishnah/
 
 **Next step:**
 - Moshe: review in GitHub Desktop, commit, push. Genesis Unit 3, draft 7, waits for his reading.
+
+### 2026-12-28 — Genesis Unit 3: the approved commentary becomes the website page
+
+**What was done:**
+- The full commentary on Unit 3 was written again in Moshe's voice and approved. The text is in `genesis-unit-3-full-commentary.md`, with the map of the book. The page of the Unit 3 commentary was replaced, at the same address, by a page made from it, in the same way as Units 1 and 2. No new style lines were needed.
+- The title in the browser tab is the old one, "The Flood Narrative as Unified Text". The description for search engines is new.
+
+**Files modified:**
+- `torah-weave/Genesis/genesis-unit-3/genesis-unit-3-commentary.html` (copy of the old page: `plan\genesis-commentary\website-pages\old-pages-from-the-site\`)
+- `torah-weave/Genesis/genesis-unit-3/genesis-unit-3-full-commentary.md` (new)
+
+**Decisions locked:**
+- Moshe, 2026-12-28, 15:40: "Yes, I think that's enough for this unit. We can put it in its different formats and close it up for now." 17:10, on two sentences of his (8:20; 9:9, 11) and the repo: "Put them back and also prepare a copy for the repo."
+
+**NOT modified:**
+- The Hebrew commentary on Unit 3, `genesis-complete-commentary.html` and the book file, which still have the old text. The introduction to Genesis, which says that YHWH and Elohim "act" in the rows, where Unit 3 now says "speak to people".
+
+**Current state:**
+- In the working tree, NOT committed. No git command was run.
+
+**Next step:**
+- Moshe: review in GitHub Desktop, commit, push. Units 1 and 2 are to be written again in the same voice, each in a chat of its own.
